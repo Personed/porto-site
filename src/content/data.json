@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T15:02:18.772Z",
+  "syncedAt": "2026-11-30T15:35:08.738Z",
   "lastMerge": {
-    "at": "2026-11-30T15:02:18Z",
-    "repo": "moesuito-dev/porto",
-    "number": 118,
-    "title": "M15: build turns in the harness queue (task file and ADR 0039)",
-    "url": "https://github.com/moesuito-dev/porto/pull/118"
+    "at": "2026-11-30T15:35:01Z",
+    "repo": "moesuito-dev/victory-native",
+    "number": 38,
+    "title": "M15 PR 1: a run no longer waits on an idle cargo.exe inside MEASURING.lock (class A)",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/38"
   },
   "tasks": [
     {
@@ -185,7 +185,7 @@
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "E1",
