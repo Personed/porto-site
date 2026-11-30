@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T17:17:37.073Z",
+  "syncedAt": "2026-11-30T17:42:40.656Z",
   "lastMerge": {
-    "at": "2026-11-30T17:17:39Z",
-    "repo": "moesuito-dev/victory-native",
-    "number": 42,
-    "title": "M15 PR 2: one machine queue for runs, builds and warm jobs; gates queues (class A)",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/42"
+    "at": "2026-11-30T17:42:38Z",
+    "repo": "moesuito-dev/porto",
+    "number": 114,
+    "title": "SYMBOLS: E3 and E13 names, with their reservations",
+    "url": "https://github.com/moesuito-dev/porto/pull/114"
   },
   "tasks": [
     {
