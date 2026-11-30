@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T04:53:40.520Z",
+  "syncedAt": "2026-11-30T05:05:59.349Z",
   "lastMerge": {
-    "at": "2026-11-30T04:49:13Z",
-    "repo": "moesuito-dev/victory-native",
-    "number": 23,
-    "title": "docs/native: ESTUDO-GDKX-PC-16-8, the 64 KiB tile result and where its steps went",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/23"
+    "at": "2026-11-30T05:02:05Z",
+    "repo": "moesuito-dev/porto",
+    "number": 81,
+    "title": "E11 — keep_ref conditions (study, class A)",
+    "url": "https://github.com/moesuito-dev/porto/pull/81"
   },
   "tasks": [
     {
@@ -124,7 +124,7 @@
       "feeds": [
         "G1"
       ],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "E3",
@@ -157,7 +157,7 @@
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "E6",
@@ -219,11 +219,11 @@
       "title": "keep_ref conditions",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "E12a",
