@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T14:48:38.501Z",
+  "syncedAt": "2026-11-30T15:02:18.772Z",
   "lastMerge": {
-    "at": "2026-11-30T14:48:37Z",
+    "at": "2026-11-30T15:02:18Z",
     "repo": "moesuito-dev/porto",
-    "number": 116,
-    "title": "Tasks: bind V08, N03, N03b, N06, V07a/c/d, V11, N10, E12d to ADRs 0036/0037",
-    "url": "https://github.com/moesuito-dev/porto/pull/116"
+    "number": 118,
+    "title": "M15: build turns in the harness queue (task file and ADR 0039)",
+    "url": "https://github.com/moesuito-dev/porto/pull/118"
   },
   "tasks": [
     {
@@ -175,6 +175,17 @@
         "G8"
       ],
       "state": "in-progress"
+    },
+    {
+      "id": "M15",
+      "title": "Build turns in the harness queue",
+      "track": "bench",
+      "stage": 0,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
     },
     {
       "id": "E1",
