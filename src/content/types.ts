@@ -21,6 +21,7 @@ export interface Content {
     htmlTitle: string
     description: string
     updated: string
+    lastMerge: string
     tabs: { simple: { label: string; hint: string }; advanced: { label: string; hint: string } }
     language: string
     skip: string
