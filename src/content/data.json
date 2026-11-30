@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T17:49:18.799Z",
+  "syncedAt": "2026-11-30T17:58:09.828Z",
   "lastMerge": {
-    "at": "2026-11-30T17:49:19Z",
+    "at": "2026-11-30T17:58:12Z",
     "repo": "moesuito-dev/victory-native",
-    "number": 40,
-    "title": "fix: timeline stamps placed by a stamp of our own, not the driver's calibration (gate 5 red since 30/11 14:20)",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/40"
+    "number": 41,
+    "title": "FSR 4K: check the upscaler DLL's Authenticode signature before loading it (ADR 0034)",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/41"
   },
   "tasks": [
     {
