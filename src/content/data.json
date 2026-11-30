@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T12:24:41.033Z",
+  "syncedAt": "2026-11-30T14:18:51.807Z",
   "lastMerge": {
-    "at": "2026-11-30T12:24:28Z",
+    "at": "2026-11-30T14:18:27Z",
     "repo": "moesuito-dev/porto",
-    "number": 112,
-    "title": "E1 part 3: the street passes G1 under the library rule",
-    "url": "https://github.com/moesuito-dev/porto/pull/112"
+    "number": 113,
+    "title": "E13: ray tracing, engine side of the BVH builder (static part)",
+    "url": "https://github.com/moesuito-dev/porto/pull/113"
   },
   "tasks": [
     {
