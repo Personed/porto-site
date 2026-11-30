@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T15:40:08.315Z",
+  "syncedAt": "2026-11-30T15:45:47.932Z",
   "lastMerge": {
-    "at": "2026-11-30T15:40:09Z",
-    "repo": "moesuito-dev/porto",
-    "number": 119,
-    "title": "M13: arm (e) on a DIRECT queue, its gate, stall definition, isolation, hard stop",
-    "url": "https://github.com/moesuito-dev/porto/pull/119"
+    "at": "2026-11-30T15:44:58Z",
+    "repo": "moesuito-dev/victory-native",
+    "number": 36,
+    "title": "M13: a load generator of our own and the boot-stall arm runner",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/36"
   },
   "tasks": [
     {
