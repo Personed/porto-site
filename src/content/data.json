@@ -1,0 +1,883 @@
+{
+  "syncedAt": "2026-11-30",
+  "tasks": [
+    {
+      "id": "M1",
+      "title": "Local gates before every PR",
+      "track": "bench",
+      "stage": 0,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "M2",
+      "title": "The fmt decision",
+      "track": "bench",
+      "stage": 0,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "M3",
+      "title": "List of flaky tests",
+      "track": "bench",
+      "stage": 0,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "M4",
+      "title": "Portable harness",
+      "track": "bench",
+      "stage": 0,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "M5",
+      "title": "Load crash rate",
+      "track": "bench",
+      "stage": 0,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "G8"
+      ],
+      "state": "free"
+    },
+    {
+      "id": "M6",
+      "title": "Task board",
+      "track": "bench",
+      "stage": 0,
+      "status": "done",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "done"
+    },
+    {
+      "id": "M7",
+      "title": "F3.2 verdict",
+      "track": "bench",
+      "stage": 0,
+      "status": "done",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "G7"
+      ],
+      "state": "done"
+    },
+    {
+      "id": "M8",
+      "title": "Multi-machine protocol",
+      "track": "bench",
+      "stage": 0,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "M9",
+      "title": "Measurement scenes beyond the street",
+      "track": "bench",
+      "stage": 0,
+      "status": "open",
+      "blockedBy": [
+        "M4"
+      ],
+      "gates": [],
+      "feeds": [],
+      "state": "blocked"
+    },
+    {
+      "id": "E1",
+      "title": "Caller probe",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "G1"
+      ],
+      "state": "free"
+    },
+    {
+      "id": "E3",
+      "title": "Resource object and resources at the same address",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "E4",
+      "title": "Batched barriers",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "E5",
+      "title": "Queues, fences, submission and watchdog",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "E6",
+      "title": "Frame loop and presentation",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "E7",
+      "title": "ExecuteIndirect and bundles",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "E8",
+      "title": "Tiling and layout",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "E9",
+      "title": "Link between the UI and the draws",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "E10",
+      "title": "Break down the submission thread (~43 ms)",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "E11",
+      "title": "keep_ref conditions",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "E12a",
+      "title": "Memory probe: page pool live set",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "G6"
+      ],
+      "state": "free"
+    },
+    {
+      "id": "E12b",
+      "title": "Memory probe: the mapping's 2 MB flag",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "G6"
+      ],
+      "state": "free"
+    },
+    {
+      "id": "E12c",
+      "title": "Memory probe: faults per block in the CPU-only reservation",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "G6"
+      ],
+      "state": "free"
+    },
+    {
+      "id": "E12d",
+      "title": "Memory probe: the ReBAR Map pointer",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "G6"
+      ],
+      "state": "free"
+    },
+    {
+      "id": "E12e",
+      "title": "Memory probe: RAM ledger per pool on a 16 GB machine",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "G6"
+      ],
+      "state": "free"
+    },
+    {
+      "id": "E13",
+      "title": "Ray tracing reverse engineering",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "R1"
+      ],
+      "state": "free"
+    },
+    {
+      "id": "E14",
+      "title": "Measure emulated ray tracing",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "R3"
+      ],
+      "state": "free"
+    },
+    {
+      "id": "E15",
+      "title": "The maintainer's RAM test",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "E16",
+      "title": "Samplers and per-frame descriptor versions",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "E17",
+      "title": "Shared symbols",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "E18",
+      "title": "Vulkan probe",
+      "track": "study",
+      "stage": 4,
+      "status": "open",
+      "blockedBy": [
+        "N8"
+      ],
+      "gates": [],
+      "feeds": [],
+      "state": "blocked"
+    },
+    {
+      "id": "V1",
+      "title": "Minimal hook engine",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "G3"
+      ],
+      "state": "in-progress"
+    },
+    {
+      "id": "V2",
+      "title": "Pass-through hooks",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [
+        "V1",
+        "E1"
+      ],
+      "gates": [],
+      "feeds": [
+        "G3"
+      ],
+      "state": "blocked"
+    },
+    {
+      "id": "V3",
+      "title": "Game floor",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [
+        "V2",
+        "E5"
+      ],
+      "gates": [],
+      "feeds": [
+        "G4"
+      ],
+      "state": "blocked"
+    },
+    {
+      "id": "V4",
+      "title": "Differential context oracle",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [
+        "V2",
+        "E2"
+      ],
+      "gates": [],
+      "feeds": [
+        "G2"
+      ],
+      "state": "blocked"
+    },
+    {
+      "id": "V5",
+      "title": "One compute pass recorded by us",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [
+        "V4",
+        "E3"
+      ],
+      "gates": [],
+      "feeds": [
+        "G5"
+      ],
+      "state": "blocked"
+    },
+    {
+      "id": "V6",
+      "title": "One graphics pass recorded by us",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [
+        "V5",
+        "V4"
+      ],
+      "gates": [],
+      "feeds": [
+        "G5"
+      ],
+      "state": "blocked"
+    },
+    {
+      "id": "V7a",
+      "title": "Memory: ST pool without RAM pages",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "G6"
+      ],
+      "state": "needs-maintainer"
+    },
+    {
+      "id": "V7b",
+      "title": "Memory: garlic per machine class",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [
+        "V7a",
+        "E12d"
+      ],
+      "gates": [],
+      "feeds": [
+        "G6"
+      ],
+      "state": "blocked"
+    },
+    {
+      "id": "V7c",
+      "title": "Memory: our own tile heap and UpdateTileMappings on the queue",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [
+        "V7b",
+        "E12b"
+      ],
+      "gates": [],
+      "feeds": [
+        "G6"
+      ],
+      "state": "blocked"
+    },
+    {
+      "id": "V7d",
+      "title": "Memory: 64 KiB sparse heap as private memory",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [
+        "V7c"
+      ],
+      "gates": [],
+      "feeds": [
+        "G6"
+      ],
+      "state": "blocked"
+    },
+    {
+      "id": "V8",
+      "title": "Descriptors",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [
+        "M7",
+        "E16"
+      ],
+      "gates": [],
+      "feeds": [
+        "G7"
+      ],
+      "state": "blocked"
+    },
+    {
+      "id": "V9",
+      "title": "Pacing at 30 fps",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [
+        "E6"
+      ],
+      "gates": [],
+      "feeds": [],
+      "state": "blocked"
+    },
+    {
+      "id": "V10",
+      "title": "Black skin",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "V11",
+      "title": "Bring the DXR track into victory-native",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "blocked"
+    },
+    {
+      "id": "V12",
+      "title": "PC features in VIctory's presentation",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [
+        "V9",
+        "M5"
+      ],
+      "gates": [],
+      "feeds": [],
+      "state": "blocked"
+    },
+    {
+      "id": "V13",
+      "title": "Second vendor",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [
+        "G3",
+        "G5"
+      ],
+      "feeds": [
+        "G9"
+      ],
+      "state": "blocked"
+    },
+    {
+      "id": "V14",
+      "title": "Mode without RT",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "N0",
+      "title": "The cut",
+      "track": "core",
+      "stage": 3,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G8"
+      ],
+      "feeds": [],
+      "state": "blocked"
+    },
+    {
+      "id": "N1",
+      "title": "Measurement in Porto",
+      "track": "core",
+      "stage": 3,
+      "status": "open",
+      "blockedBy": [
+        "N0"
+      ],
+      "gates": [],
+      "feeds": [],
+      "state": "blocked"
+    },
+    {
+      "id": "N2",
+      "title": "Final hooks and engine model",
+      "track": "core",
+      "stage": 3,
+      "status": "open",
+      "blockedBy": [
+        "N0"
+      ],
+      "gates": [],
+      "feeds": [],
+      "state": "blocked"
+    },
+    {
+      "id": "N3",
+      "title": "Hybrid mode per whole list or context",
+      "track": "core",
+      "stage": 3,
+      "status": "open",
+      "blockedBy": [
+        "N2"
+      ],
+      "gates": [],
+      "feeds": [],
+      "state": "blocked"
+    },
+    {
+      "id": "N3b",
+      "title": "Recorder and player at the hook boundary",
+      "track": "core",
+      "stage": 3,
+      "status": "open",
+      "blockedBy": [
+        "N2"
+      ],
+      "gates": [],
+      "feeds": [],
+      "state": "blocked"
+    },
+    {
+      "id": "N4",
+      "title": "Native resources",
+      "track": "core",
+      "stage": 3,
+      "status": "open",
+      "blockedBy": [
+        "N3",
+        "E3",
+        "E11"
+      ],
+      "gates": [
+        "G6"
+      ],
+      "feeds": [],
+      "state": "blocked"
+    },
+    {
+      "id": "N5",
+      "title": "Native descriptors",
+      "track": "core",
+      "stage": 3,
+      "status": "open",
+      "blockedBy": [
+        "N4",
+        "E16"
+      ],
+      "gates": [
+        "G7"
+      ],
+      "feeds": [],
+      "state": "blocked"
+    },
+    {
+      "id": "N6",
+      "title": "Command recorder",
+      "track": "core",
+      "stage": 3,
+      "status": "open",
+      "blockedBy": [
+        "N5"
+      ],
+      "gates": [
+        "G2"
+      ],
+      "feeds": [],
+      "state": "blocked"
+    },
+    {
+      "id": "N7",
+      "title": "Real barriers and queues",
+      "track": "core",
+      "stage": 3,
+      "status": "open",
+      "blockedBy": [
+        "N6",
+        "E4",
+        "E5"
+      ],
+      "gates": [],
+      "feeds": [],
+      "state": "blocked"
+    },
+    {
+      "id": "N8",
+      "title": "Migration per list or context",
+      "track": "core",
+      "stage": 3,
+      "status": "open",
+      "blockedBy": [
+        "N6",
+        "N7"
+      ],
+      "gates": [],
+      "feeds": [],
+      "state": "blocked"
+    },
+    {
+      "id": "N9",
+      "title": "Final memory",
+      "track": "core",
+      "stage": 3,
+      "status": "open",
+      "blockedBy": [
+        "N4"
+      ],
+      "gates": [
+        "G6"
+      ],
+      "feeds": [],
+      "state": "blocked"
+    },
+    {
+      "id": "N10",
+      "title": "Native ray tracing",
+      "track": "core",
+      "stage": 4,
+      "status": "open",
+      "blockedBy": [
+        "N2",
+        "V11"
+      ],
+      "gates": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "feeds": [],
+      "state": "blocked"
+    },
+    {
+      "id": "N11",
+      "title": "PC features on the native backend",
+      "track": "core",
+      "stage": 4,
+      "status": "open",
+      "blockedBy": [
+        "N8"
+      ],
+      "gates": [],
+      "feeds": [],
+      "state": "blocked"
+    },
+    {
+      "id": "N12",
+      "title": "User tool",
+      "track": "core",
+      "stage": 4,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "blocked"
+    },
+    {
+      "id": "N13",
+      "title": "Vulkan",
+      "track": "core",
+      "stage": 4,
+      "status": "open",
+      "blockedBy": [
+        "E18"
+      ],
+      "gates": [],
+      "feeds": [],
+      "state": "blocked"
+    }
+  ],
+  "gates": [
+    {
+      "id": "G1",
+      "name": "Hook coverage",
+      "state": "not started"
+    },
+    {
+      "id": "G2",
+      "name": "Context model",
+      "state": "not started"
+    },
+    {
+      "id": "G3",
+      "name": "Stable hooks",
+      "state": "not started"
+    },
+    {
+      "id": "G4",
+      "name": "Game floor",
+      "state": "not started"
+    },
+    {
+      "id": "G5",
+      "name": "One pass end to end",
+      "state": "not started"
+    },
+    {
+      "id": "G6",
+      "name": "Memory",
+      "state": "not started"
+    },
+    {
+      "id": "G7",
+      "name": "Descriptors",
+      "state": "in progress"
+    },
+    {
+      "id": "G8",
+      "name": "Bench stability",
+      "state": "at risk"
+    },
+    {
+      "id": "G9",
+      "name": "Second vendor",
+      "state": "not started"
+    },
+    {
+      "id": "R1",
+      "name": "Static structures without a partial builder",
+      "state": "not started"
+    },
+    {
+      "id": "R2",
+      "name": "Structures accepted",
+      "state": "not started"
+    },
+    {
+      "id": "R3",
+      "name": "Target written",
+      "state": "not started"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+import { useCallback, useEffect, useRef, useState, type KeyboardEvent } from 'react'
+import { content, links, syncedAt } from './content'
+import type { Lang } from './content/types'
+import { Advanced } from './components/Advanced'
+import { Simple } from './components/Simple'
+import { Inline } from './components/ui'
+
+type Tab = 'simple' | 'advanced'
+const tabIds: Tab[] = ['simple', 'advanced']
+
+function tabFromHash(): Tab {
+  const h = window.location.hash
+  return h === '#advanced' || h === '#avancado' ? 'advanced' : 'simple'
+}
+function initialLang(): Lang {
+  const q = new URLSearchParams(window.location.search).get('lang')
+  if (q === 'pt' || q === 'en') return q
+  try {
+    const saved = window.localStorage.getItem('porto-lang')
+    if (saved === 'pt' || saved === 'en') return saved
+  } catch {
+    /* storage can be blocked; fall through */
+  }
+  return navigator.language?.toLowerCase().startsWith('pt') ? 'pt' : 'en'
+}
+function formatDate(iso: string, lang: Lang) {
+  const d = new Date(`${iso}T12:00:00Z`)
+  return d.toLocaleDateString(lang === 'pt' ? 'pt-BR' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' })
+}
+
+export default function App() {
+  const [tab, setTab] = useState<Tab>(tabFromHash)
+  const [lang, setLang] = useState<Lang>(initialLang)
+  const refs = useRef<Record<Tab, HTMLButtonElement | null>>({ simple: null, advanced: null })
+  const c = content[lang]
+
+  useEffect(() => {
+    const onHash = () => setTab(tabFromHash())
+    window.addEventListener('hashchange', onHash)
+    return () => window.removeEventListener('hashchange', onHash)
+  }, [])
+
+  useEffect(() => {
+    document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en'
+    document.title = c.meta.htmlTitle
+    document.querySelector('meta[name="description"]')?.setAttribute('content', c.meta.description)
+    try {
+      window.localStorage.setItem('porto-lang', lang)
+    } catch {
+      /* ignore */
+    }
+  }, [lang, c])
+
+  const select = useCallback((next: Tab, focus = false) => {
+    setTab(next)
+    const url = next === 'advanced' ? '#advanced' : window.location.pathname + window.location.search
+    window.history.replaceState(null, '', url)
+    window.scrollTo({ top: 0 })
+    if (focus) refs.current[next]?.focus()
+  }, [])
+
+  const onKey = (e: KeyboardEvent<HTMLButtonElement>) => {
+    if (!['ArrowRight', 'ArrowLeft', 'Home', 'End'].includes(e.key)) return
+    e.preventDefault()
+    const idx = tabIds.indexOf(tab)
+    const next =
+      e.key === 'Home' ? 0 : e.key === 'End' ? tabIds.length - 1 : (idx + (e.key === 'ArrowRight' ? 1 : tabIds.length - 1)) % tabIds.length
+    select(tabIds[next], true)
+  }
+
+  return (
+    <>
+      <a href="#content" className="sr-only z-50 rounded-lg bg-accent px-4 py-2 font-semibold text-accent-ink focus:not-sr-only focus:fixed focus:left-4 focus:top-4">
+        {c.meta.skip}
+      </a>
+
+      <div className="border-b border-line-soft bg-panel/60 text-xs text-muted">
+        <div className="wrap flex flex-wrap items-center justify-between gap-x-4 gap-y-1 py-2">
+          <p>
+            {c.meta.updated} <time dateTime={syncedAt} className="font-medium text-ink-2">{formatDate(syncedAt, lang)}</time>
+          </p>
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+            <a href={links.prd} target="_blank" rel="noopener noreferrer" className="transition hover:text-ink">{c.meta.prd} ↗</a>
+            <a href={links.discord} target="_blank" rel="noopener noreferrer" className="font-medium text-ink-2 underline decoration-[#5865f2] decoration-2 underline-offset-4 transition hover:text-ink">
+              {c.meta.discord} ↗
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <header className="sticky top-0 z-40 border-b border-line-soft bg-void/85 backdrop-blur-md">
+        <div className="wrap flex h-16 items-center gap-2 sm:gap-6">
+          <a href="./" onClick={(e) => { e.preventDefault(); select('simple') }} className="flex items-center gap-2.5 font-semibold tracking-tight text-ink">
+            <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="size-7" />
+            <span className="hidden sm:inline">Porto</span>
+          </a>
+
+          <div role="tablist" aria-label="Porto" className="flex rounded-xl border border-line bg-panel p-1">
+            {tabIds.map((id) => (
+              <button
+                key={id}
+                ref={(el) => { refs.current[id] = el }}
+                role="tab"
+                type="button"
+                id={`tab-${id}`}
+                aria-selected={tab === id}
+                aria-controls="content"
+                tabIndex={tab === id ? 0 : -1}
+                onClick={() => select(id)}
+                onKeyDown={onKey}
+                className={`rounded-lg px-2.5 py-1.5 text-sm font-medium transition sm:px-4 ${tab === id ? 'bg-accent text-accent-ink' : 'text-muted hover:text-ink'}`}
+              >
+                {c.meta.tabs[id].label}
+                <span className={`ml-1.5 hidden text-xs font-normal lg:inline ${tab === id ? 'text-accent-ink/70' : 'text-muted/70'}`}>· {c.meta.tabs[id].hint}</span>
+              </button>
+            ))}
+          </div>
+
+          <div className="ml-auto flex rounded-lg border border-line bg-panel p-0.5 text-xs" role="group" aria-label={c.meta.language}>
+            {(['pt', 'en'] as Lang[]).map((l) => (
+              <button
+                key={l}
+                type="button"
+                aria-pressed={lang === l}
+                onClick={() => setLang(l)}
+                className={`rounded-md px-2.5 py-1 font-semibold uppercase transition ${lang === l ? 'bg-line text-ink' : 'text-muted hover:text-ink'}`}
+              >
+                {l}
+              </button>
+            ))}
+          </div>
+        </div>
+      </header>
+
+      <main id="content" role="tabpanel" aria-labelledby={`tab-${tab}`} tabIndex={-1}>
+        {tab === 'simple' ? <Simple c={c} lang={lang} onAdvanced={() => select('advanced')} /> : <Advanced c={c} />}
+      </main>
+
+      <footer className="border-t border-line-soft bg-panel/40">
+        <div className="wrap grid gap-6 py-10 text-sm text-muted md:grid-cols-[1.5fr_1fr]">
+          <div className="space-y-3">
+            <p className="flex items-center gap-2 font-semibold text-ink">
+              <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="size-5" /> Porto
+            </p>
+            <p className="max-w-xl leading-relaxed">{c.meta.footer}</p>
+            <p className="max-w-xl leading-relaxed"><Inline text={c.meta.disclaimer} /></p>
+          </div>
+          <div className="flex flex-col gap-2 md:items-end">
+            <a href={links.discord} target="_blank" rel="noopener noreferrer" className="text-ink-2 hover:text-ink">{c.meta.discord} ↗</a>
+            <a href={links.prd} target="_blank" rel="noopener noreferrer" className="text-ink-2 hover:text-ink">{c.meta.prd} ↗</a>
+            <p className="text-xs">GPL-3.0 · {formatDate(syncedAt, lang)}</p>
+          </div>
+        </div>
+      </footer>
+    </>
+  )
+}

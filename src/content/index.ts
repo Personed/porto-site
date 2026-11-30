@@ -1,0 +1,40 @@
+import data from './data.json'
+import { en } from './en'
+import { pt } from './pt'
+import type { Content, Lang, TaskState, Track } from './types'
+
+export const content: Record<Lang, Content> = { pt, en }
+
+export const links = {
+  discord: 'https://discord.gg/YefQaJUK4x',
+  prd: 'https://moesuito-dev.github.io/victory-native-prd/',
+}
+
+export interface Task {
+  id: string
+  title: string
+  track: Track
+  stage: number
+  state: TaskState
+  blockedBy: string[]
+  gates: string[]
+  feeds: string[]
+}
+export interface Gate {
+  id: string
+  name: string
+  state: string
+}
+
+export const tasks = data.tasks as Task[]
+export const gates = data.gates as Gate[]
+export const syncedAt = data.syncedAt
+
+export const stateOrder: TaskState[] = ['done', 'in-progress', 'free', 'blocked', 'needs-maintainer', 'open']
+export const trackOrder: Track[] = ['bench', 'study', 'poc', 'core']
+
+export function countBy(list: Task[]) {
+  const n = Object.fromEntries(stateOrder.map((s) => [s, 0])) as Record<TaskState, number>
+  for (const t of list) n[t.state]++
+  return n
+}
