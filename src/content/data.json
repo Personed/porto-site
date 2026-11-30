@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T18:39:12.828Z",
+  "syncedAt": "2026-11-30T18:44:12.551Z",
   "lastMerge": {
-    "at": "2026-11-30T18:39:13Z",
-    "repo": "moesuito-dev/porto",
-    "number": 121,
-    "title": "M15 done: the machine queue is in victory-native main (task file Outcome, AGENTS.md rule)",
-    "url": "https://github.com/moesuito-dev/porto/pull/121"
+    "at": "2026-11-30T18:44:15Z",
+    "repo": "moesuito-dev/victory-native",
+    "number": 45,
+    "title": "scripts: quick launchers for testers (Series S 1080p, Series X 4K with FSR 4 when available)",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/45"
   },
   "tasks": [
     {
