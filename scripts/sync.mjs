@@ -99,11 +99,13 @@ for (const line of readFileSync(join(porto, 'docs/STATUS.md'), 'utf8').split(/\r
 // Most recent merged PR across the public-facing repos; null when gh is unavailable.
 function lastMergedPr(repo) {
   try {
-    const [pr] = JSON.parse(
-      execFileSync('gh', ['pr', 'list', '--repo', repo, '--state', 'merged', '--limit', '1', '--json', 'number,title,mergedAt,url'], {
+    // `gh pr list` orders by creation, not by merge time: take a window and keep the latest merge.
+    const prs = JSON.parse(
+      execFileSync('gh', ['pr', 'list', '--repo', repo, '--state', 'merged', '--limit', '30', '--json', 'number,title,mergedAt,url'], {
         encoding: 'utf8',
       }),
     )
+    const pr = prs.sort((x, y) => Date.parse(y.mergedAt) - Date.parse(x.mergedAt))[0]
     return pr ? { at: pr.mergedAt, repo, number: pr.number, title: pr.title, url: pr.url } : null
   } catch {
     return null
