@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T10:57:36.536Z",
+  "syncedAt": "2026-11-30T12:24:41.033Z",
   "lastMerge": {
-    "at": "2026-11-30T10:57:09Z",
+    "at": "2026-11-30T12:24:28Z",
     "repo": "moesuito-dev/porto",
-    "number": 111,
-    "title": "G1: count the platform BVH library's calls only through named entries (#17)",
-    "url": "https://github.com/moesuito-dev/porto/pull/111"
+    "number": 112,
+    "title": "E1 part 3: the street passes G1 under the library rule",
+    "url": "https://github.com/moesuito-dev/porto/pull/112"
   },
   "tasks": [
     {
