@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T08:52:51.716Z",
+  "syncedAt": "2026-11-30T10:12:36.960Z",
   "lastMerge": {
-    "at": "2026-11-30T08:52:44Z",
+    "at": "2026-11-30T10:12:14Z",
     "repo": "moesuito-dev/victory-native",
-    "number": 28,
-    "title": "M12: watchdog hold switch, boot-stall probe and boot-trace script (class B)",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/28"
+    "number": 30,
+    "title": "M12 part 2: six boots with NDI on, no stall; sampler logs per-process CPU (class A)",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/30"
   },
   "tasks": [
     {
@@ -903,7 +903,7 @@
     {
       "id": "G8",
       "name": "Bench stability",
-      "state": "red (machine A)"
+      "state": "red (machine A, stream condition)"
     },
     {
       "id": "G9",
