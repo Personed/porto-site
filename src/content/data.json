@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T08:09:03.841Z",
+  "syncedAt": "2026-11-30T08:42:41.527Z",
   "lastMerge": {
-    "at": "2026-11-30T08:08:43Z",
+    "at": "2026-11-30T08:42:25Z",
     "repo": "moesuito-dev/porto",
-    "number": 92,
-    "title": "E1 batch 1: callers of the device, queues and lists on the street",
-    "url": "https://github.com/moesuito-dev/porto/pull/92"
+    "number": 93,
+    "title": "M12 interim: no boot stall on the cleaned machine (3 of 3); earlier G8 evidence confounded",
+    "url": "https://github.com/moesuito-dev/porto/pull/93"
   },
   "tasks": [
     {
