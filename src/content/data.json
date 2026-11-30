@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T05:32:25.925Z",
+  "syncedAt": "2026-11-30T05:42:32.761Z",
   "lastMerge": {
-    "at": "2026-11-30T05:32:06Z",
+    "at": "2026-11-30T05:42:27Z",
     "repo": "moesuito-dev/porto",
-    "number": 82,
-    "title": "E3: resource object layout, life cycle and texture birth (static part)",
-    "url": "https://github.com/moesuito-dev/porto/pull/82"
+    "number": 87,
+    "title": "E5: queues, fences, submission and the title's watchdogs",
+    "url": "https://github.com/moesuito-dev/porto/pull/87"
   },
   "tasks": [
     {
@@ -177,11 +177,11 @@
       "title": "Queues, fences, submission and watchdog",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "E6",
