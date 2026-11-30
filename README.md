@@ -18,13 +18,19 @@ npm run preview    # serves dist/ at http://localhost:4173/porto-site/
 ## Update the content
 
 - **Texts:** `src/content/pt.ts` and `src/content/en.ts`. Both follow `src/content/types.ts`, so the build fails if a text exists in one language and not in the other. Inside a text, `**bold**` and `` `code` `` are rendered.
-- **Progress (tasks and gates):** `src/content/data.json`, generated, never edited by hand. **Normally nobody touches it here:** whoever merges a PR into `porto` runs `pwsh tools/task.ps1 after-merge` there, which regenerates this file and pushes it (Porto ADR 0030). To do it by hand, with a checkout of the private `porto` repository next to this one and the `gh` CLI authenticated:
+- **Progress (tasks and gates): two generated files, never edited by hand.**
+  - `src/content/data.json`, the data behind the page;
+  - `public/progress.svg`, the progress image. It is served at https://moesuito-dev.github.io/porto-site/progress.svg, and the `porto` README shows it from there, so no `porto` PR carries generated progress.
+
+  **Normally nobody touches them here:** whoever merges a PR into `porto` runs `pwsh tools/task.ps1 after-merge` there (Porto ADR 0031). It regenerates both files, stamps the image "as of porto `<sha>` · `<date>`", and pushes them to `main`. If another merger pushed first, it fetches, resets to `origin/main`, regenerates and retries once.
+
+  To regenerate only the data by hand, with a checkout of the private `porto` repository next to this one and the `gh` CLI authenticated:
 
   ```bash
   PORTO_DIR=../porto npm run sync
   ```
 
-  It copies only task IDs, titles, tracks, stages and states, and the gate states. No people, no paths, no issue text.
+  It copies only task IDs, titles, tracks, stages and states, and the gate states. No people, no paths, no issue text. The image has one renderer, in `porto`'s `tools/task.ps1`: `pwsh tools/task.ps1 progress -Out <file>` writes a copy wherever you ask. Do not draw it a second time here.
 
 After a change, commit and push to `main`; the workflow in `.github/workflows/pages.yml` publishes the page.
 
