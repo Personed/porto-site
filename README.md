@@ -4,7 +4,7 @@ The public page of **Porto**, the native port that replaces VIctory's console em
 
 Live: https://moesuito-dev.github.io/porto-site/
 
-The project itself lives in private repositories; to contribute, join through the [Discord](https://discord.gg/YefQaJUK4x).
+The project itself lives in private repositories; to contribute, join through the [Discord](https://discord.gg/moesuito).
 
 ## Run
 
