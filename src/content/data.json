@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T10:12:36.960Z",
+  "syncedAt": "2026-11-30T10:30:33.001Z",
   "lastMerge": {
-    "at": "2026-11-30T10:12:14Z",
-    "repo": "moesuito-dev/victory-native",
-    "number": 30,
-    "title": "M12 part 2: six boots with NDI on, no stall; sampler logs per-process CPU (class A)",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/30"
+    "at": "2026-11-30T10:30:11Z",
+    "repo": "moesuito-dev/porto",
+    "number": 103,
+    "title": "M1: outcome, and the docs point at cargo xtask gates",
+    "url": "https://github.com/moesuito-dev/porto/pull/103"
   },
   "tasks": [
     {
