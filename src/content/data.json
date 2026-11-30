@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T20:21:35.805Z",
+  "syncedAt": "2026-11-30T20:54:14.712Z",
   "lastMerge": {
-    "at": "2026-11-30T20:21:34Z",
-    "repo": "moesuito-dev/victory-native",
-    "number": 48,
-    "title": "M3: measured list of flaky tests; two more in KNOWN_FLAKY",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/48"
+    "at": "2026-11-30T20:54:13Z",
+    "repo": "moesuito-dev/porto",
+    "number": 125,
+    "title": "E6 done: runtime answers from the probe (only one clock in gameplay; the step follows the flip)",
+    "url": "https://github.com/moesuito-dev/porto/pull/125"
   },
   "tasks": [
     {
@@ -238,11 +238,11 @@
       "title": "Frame loop and presentation",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "E7",
