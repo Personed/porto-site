@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T16:03:00.168Z",
+  "syncedAt": "2026-11-30T17:17:37.073Z",
   "lastMerge": {
-    "at": "2026-11-30T16:03:02Z",
+    "at": "2026-11-30T17:17:39Z",
     "repo": "moesuito-dev/victory-native",
-    "number": 37,
-    "title": "M14 item 4: the stream condition at boot in the load ledger (boot sampler, confounded rows apart)",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/37"
+    "number": 42,
+    "title": "M15 PR 2: one machine queue for runs, builds and warm jobs; gates queues (class A)",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/42"
   },
   "tasks": [
     {
@@ -39,7 +39,7 @@
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "M4",
