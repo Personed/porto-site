@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="294" viewBox="0 0 820 294" role="img" aria-label="Porto progress: 5 of 62 tasks done (8%), as of porto 385f9cf · 2026-11-30">
+<style>
+  .t { fill: #1f2328; font: 600 15px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .s { fill: #59636e; font: 13px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .big { fill: #1f2328; font: 700 30px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .g { fill: #ffffff; font: 600 11px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .bg { fill: #eaeef2; } .card { fill: #f6f8fa; stroke: #d1d9e0; }
+  @media (prefers-color-scheme: dark) {
+    .t, .big { fill: #f0f6fc; } .s { fill: #9198a1; } .bg { fill: #30363d; } .card { fill: #151b23; stroke: #3d444d; }
+  }
+</style>
+<rect class="card" x="0.5" y="0.5" width="819" height="293" rx="12"/>
+<text class="big" x="24" y="46">8%</text>
+<text class="t" x="116" y="32">Porto progress</text>
+<text class="s" x="796" y="32" text-anchor="end">as of porto 385f9cf · 2026-11-30</text>
+<text class="s" x="116" y="51">5 of 62 tasks done · 4 in progress · 22 free to claim</text>
+<rect class="bg" x="24" y="68" width="772" height="16" rx="8"/>
+<clipPath id="bar"><rect x="24" y="68" width="772" height="16" rx="8"/></clipPath>
+<g clip-path="url(#bar)">
+<rect x="24" y="68" width="62.3" height="16" fill="#8250df"/>
+<rect x="86.3" y="68" width="49.8" height="16" fill="#d4a72c"/>
+<rect x="136.1" y="68" width="273.9" height="16" fill="#2da44e"/>
+<rect x="410" y="68" width="373.5" height="16" fill="#8c959f"/>
+<rect x="783.5" y="68" width="12.5" height="16" fill="#e16f24"/>
+</g>
+<rect x="24" y="98" width="11" height="11" rx="3" fill="#8250df"/><text class="s" x="40" y="108">Done 5</text>
+<rect x="99" y="98" width="11" height="11" rx="3" fill="#d4a72c"/><text class="s" x="115" y="108">In progress 4</text>
+<rect x="219" y="98" width="11" height="11" rx="3" fill="#2da44e"/><text class="s" x="235" y="108">Free 22</text>
+<rect x="300" y="98" width="11" height="11" rx="3" fill="#8c959f"/><text class="s" x="316" y="108">Blocked 30</text>
+<rect x="400" y="98" width="11" height="11" rx="3" fill="#e16f24"/><text class="s" x="416" y="108">Needs maintainer 1</text>
+<text class="s" x="24" y="150">Bench (M)</text><rect class="bg" x="214" y="140" width="512" height="10" rx="5"/>
+<clipPath id="cbench"><rect x="214" y="140" width="512" height="10" rx="5"/></clipPath><g clip-path="url(#cbench)"><rect x="214" y="140" width="113.8" height="10" fill="#8250df"/><rect x="327.8" y="140" width="113.8" height="10" fill="#d4a72c"/></g>
+<text class="s" x="796" y="150" text-anchor="end">2/9</text>
+<text class="s" x="24" y="176">Studies (E)</text><rect class="bg" x="214" y="166" width="512" height="10" rx="5"/>
+<clipPath id="cstudy"><rect x="214" y="166" width="512" height="10" rx="5"/></clipPath><g clip-path="url(#cstudy)"><rect x="214" y="166" width="48.8" height="10" fill="#8250df"/><rect x="262.8" y="166" width="48.8" height="10" fill="#d4a72c"/></g>
+<text class="s" x="796" y="176" text-anchor="end">2/21</text>
+<text class="s" x="24" y="202">Proofs in VIctory (V)</text><rect class="bg" x="214" y="192" width="512" height="10" rx="5"/>
+<clipPath id="cpoc"><rect x="214" y="192" width="512" height="10" rx="5"/></clipPath><g clip-path="url(#cpoc)"><rect x="214" y="192" width="30.1" height="10" fill="#8250df"/></g>
+<text class="s" x="796" y="202" text-anchor="end">1/17</text>
+<text class="s" x="24" y="228">Porto core (N)</text><rect class="bg" x="214" y="218" width="512" height="10" rx="5"/>
+<clipPath id="ccore"><rect x="214" y="218" width="512" height="10" rx="5"/></clipPath><g clip-path="url(#ccore)"></g>
+<text class="s" x="796" y="228" text-anchor="end">0/15</text>
+<text class="s" x="24" y="266">Gates (0 of 12 green)</text>
+<rect x="214" y="252" width="40" height="20" rx="10" fill="#8c959f"><title>G1: not started</title></rect><text class="g" x="234" y="266" text-anchor="middle">G1</text>
+<rect x="260" y="252" width="40" height="20" rx="10" fill="#8c959f"><title>G2: not started</title></rect><text class="g" x="280" y="266" text-anchor="middle">G2</text>
+<rect x="306" y="252" width="40" height="20" rx="10" fill="#d4a72c"><title>G3: in progress</title></rect><text class="g" x="326" y="266" text-anchor="middle">G3</text>
+<rect x="352" y="252" width="40" height="20" rx="10" fill="#8c959f"><title>G4: not started</title></rect><text class="g" x="372" y="266" text-anchor="middle">G4</text>
+<rect x="398" y="252" width="40" height="20" rx="10" fill="#8c959f"><title>G5: not started</title></rect><text class="g" x="418" y="266" text-anchor="middle">G5</text>
+<rect x="444" y="252" width="40" height="20" rx="10" fill="#8c959f"><title>G6: not started</title></rect><text class="g" x="464" y="266" text-anchor="middle">G6</text>
+<rect x="490" y="252" width="40" height="20" rx="10" fill="#d4a72c"><title>G7: in progress</title></rect><text class="g" x="510" y="266" text-anchor="middle">G7</text>
+<rect x="536" y="252" width="40" height="20" rx="10" fill="#e16f24"><title>G8: at risk</title></rect><text class="g" x="556" y="266" text-anchor="middle">G8</text>
+<rect x="582" y="252" width="40" height="20" rx="10" fill="#8c959f"><title>G9: not started</title></rect><text class="g" x="602" y="266" text-anchor="middle">G9</text>
+<rect x="628" y="252" width="40" height="20" rx="10" fill="#8c959f"><title>R1: not started</title></rect><text class="g" x="648" y="266" text-anchor="middle">R1</text>
+<rect x="674" y="252" width="40" height="20" rx="10" fill="#8c959f"><title>R2: not started</title></rect><text class="g" x="694" y="266" text-anchor="middle">R2</text>
+<rect x="720" y="252" width="40" height="20" rx="10" fill="#8c959f"><title>R3: not started</title></rect><text class="g" x="740" y="266" text-anchor="middle">R3</text>
+</svg>
