@@ -10,7 +10,7 @@
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "M2",
@@ -56,7 +56,7 @@
       "feeds": [
         "G8"
       ],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "M6",
@@ -216,7 +216,7 @@
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "E12a",
@@ -336,11 +336,11 @@
       "title": "Shared symbols",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "free"
+      "state": "done"
     },
     {
       "id": "E18",
