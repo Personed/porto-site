@@ -10,6 +10,7 @@ export const pt: Content = {
     description:
       'Porto: a build de Xbox Series de um jogo de mundo aberto rodando nativa no PC, sem emular o console. O conceito, a proposta, o plano e o progresso.',
     updated: 'Atualizado em',
+    lastMerge: 'Último merge:',
     tabs: {
       simple: { label: 'Simples', hint: 'para todo mundo' },
       advanced: { label: 'Avançado', hint: 'para quem desenvolve' },

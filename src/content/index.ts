@@ -30,6 +30,15 @@ export const tasks = data.tasks as Task[]
 export const gates = data.gates as Gate[]
 export const syncedAt = data.syncedAt
 
+export interface LastMerge {
+  at: string
+  repo: string
+  number: number
+  title: string
+  url: string
+}
+export const lastMerge = (data.lastMerge ?? null) as LastMerge | null
+
 export const stateOrder: TaskState[] = ['done', 'in-progress', 'free', 'blocked', 'needs-maintainer', 'open']
 export const trackOrder: Track[] = ['bench', 'study', 'poc', 'core']
 

@@ -96,7 +96,26 @@ for (const line of readFileSync(join(porto, 'docs/STATUS.md'), 'utf8').split(/\r
   if (m) gates.push({ id: m[1], name: m[2].trim(), state: m[3].trim().replace(/\*/g, '') })
 }
 
-const data = { syncedAt: new Date().toISOString().slice(0, 10), tasks: out, gates }
+// Most recent merged PR across the public-facing repos; null when gh is unavailable.
+function lastMergedPr(repo) {
+  try {
+    const [pr] = JSON.parse(
+      execFileSync('gh', ['pr', 'list', '--repo', repo, '--state', 'merged', '--limit', '1', '--json', 'number,title,mergedAt,url'], {
+        encoding: 'utf8',
+      }),
+    )
+    return pr ? { at: pr.mergedAt, repo, number: pr.number, title: pr.title, url: pr.url } : null
+  } catch {
+    return null
+  }
+}
+let lastMerge = null
+for (const repo of ['moesuito-dev/porto', 'moesuito-dev/victory-native']) {
+  const pr = lastMergedPr(repo)
+  if (pr && (!lastMerge || Date.parse(pr.at) > Date.parse(lastMerge.at))) lastMerge = pr
+}
+
+const data = { syncedAt: new Date().toISOString(), lastMerge, tasks: out, gates }
 writeFileSync('src/content/data.json', JSON.stringify(data, null, 2) + '\n')
 const count = (s) => out.filter((t) => t.state === s).length
 console.log(

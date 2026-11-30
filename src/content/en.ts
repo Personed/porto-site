@@ -9,6 +9,7 @@ export const en: Content = {
     description:
       'Porto: the Xbox Series build of an open-world game running natively on the PC, without emulating the console. The concept, the proposal, the plan and the progress.',
     updated: 'Updated',
+    lastMerge: 'Last merge:',
     tabs: {
       simple: { label: 'Simple', hint: 'for everyone' },
       advanced: { label: 'Advanced', hint: 'for developers' },

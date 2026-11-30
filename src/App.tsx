@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState, type KeyboardEvent } from 'react'
-import { content, links, syncedAt } from './content'
+import { content, lastMerge, links, syncedAt } from './content'
 import type { Lang } from './content/types'
 import { Advanced } from './components/Advanced'
 import { Simple } from './components/Simple'
@@ -24,8 +24,19 @@ function initialLang(): Lang {
   return navigator.language?.toLowerCase().startsWith('pt') ? 'pt' : 'en'
 }
 function formatDate(iso: string, lang: Lang) {
-  const d = new Date(`${iso}T12:00:00Z`)
+  // Date-only values (YYYY-MM-DD) are pinned to noon UTC so no time zone shifts the day.
+  const d = iso.length === 10 ? new Date(`${iso}T12:00:00Z`) : new Date(iso)
   return d.toLocaleDateString(lang === 'pt' ? 'pt-BR' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' })
+}
+function formatDateTime(iso: string, lang: Lang) {
+  return new Intl.DateTimeFormat(lang === 'pt' ? 'pt-BR' : 'en-GB', {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+    hour: '2-digit',
+    minute: '2-digit',
+    timeZoneName: 'short',
+  }).format(new Date(iso))
 }
 
 export default function App() {
@@ -79,6 +90,15 @@ export default function App() {
           <p>
             {c.meta.updated} <time dateTime={syncedAt} className="font-medium text-ink-2">{formatDate(syncedAt, lang)}</time>
           </p>
+          {lastMerge && (
+            <p>
+              {c.meta.lastMerge}{' '}
+              <time dateTime={lastMerge.at} className="font-medium text-ink-2">{formatDateTime(lastMerge.at, lang)}</time>{' · '}
+              <a href={lastMerge.url} target="_blank" rel="noopener noreferrer" className="font-medium text-ink-2 underline underline-offset-4 transition hover:text-ink">
+                {lastMerge.repo.split('/')[1]}#{lastMerge.number}
+              </a>
+            </p>
+          )}
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
             <a href={links.prd} target="_blank" rel="noopener noreferrer" className="transition hover:text-ink">{c.meta.prd} ↗</a>
             <a href={links.discord} target="_blank" rel="noopener noreferrer" className="font-medium text-ink-2 underline decoration-[#5865f2] decoration-2 underline-offset-4 transition hover:text-ink">
