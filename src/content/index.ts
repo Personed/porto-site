@@ -6,7 +6,7 @@ import type { Content, Lang, TaskState, Track } from './types'
 export const content: Record<Lang, Content> = { pt, en }
 
 export const links = {
-  discord: 'https://discord.gg/YefQaJUK4x',
+  discord: 'https://discord.gg/moesuito',
   prd: 'https://moesuito-dev.github.io/victory-native-prd/',
 }
 
