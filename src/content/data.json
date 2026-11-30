@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T08:42:41.527Z",
+  "syncedAt": "2026-11-30T08:52:51.716Z",
   "lastMerge": {
-    "at": "2026-11-30T08:42:25Z",
-    "repo": "moesuito-dev/porto",
-    "number": 93,
-    "title": "M12 interim: no boot stall on the cleaned machine (3 of 3); earlier G8 evidence confounded",
-    "url": "https://github.com/moesuito-dev/porto/pull/93"
+    "at": "2026-11-30T08:52:44Z",
+    "repo": "moesuito-dev/victory-native",
+    "number": 28,
+    "title": "M12: watchdog hold switch, boot-stall probe and boot-trace script (class B)",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/28"
   },
   "tasks": [
     {
