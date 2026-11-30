@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T05:20:27.282Z",
+  "syncedAt": "2026-11-30T05:28:29.855Z",
   "lastMerge": {
-    "at": "2026-11-30T05:20:15Z",
+    "at": "2026-11-30T05:28:26Z",
     "repo": "moesuito-dev/porto",
-    "number": 85,
-    "title": "Move the progress image to the public site; the README block becomes static (ADR 0031)",
-    "url": "https://github.com/moesuito-dev/porto/pull/85"
+    "number": 84,
+    "title": "E11 follow-ups: three keep_ref conditions in the plan and N4, new tasks M10 and M11",
+    "url": "https://github.com/moesuito-dev/porto/pull/84"
   },
   "tasks": [
     {
@@ -108,6 +108,30 @@
       "status": "open",
       "blockedBy": [
         "M4"
+      ],
+      "gates": [],
+      "feeds": [],
+      "state": "blocked"
+    },
+    {
+      "id": "M10",
+      "title": "Probe for E11's open points",
+      "track": "bench",
+      "stage": 0,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "M11",
+      "title": "Fail loudly when the host wait fails",
+      "track": "bench",
+      "stage": 0,
+      "status": "open",
+      "blockedBy": [
+        "M10"
       ],
       "gates": [],
       "feeds": [],
@@ -686,7 +710,9 @@
       "blockedBy": [
         "N3",
         "E3",
-        "E11"
+        "E11",
+        "M10",
+        "M11"
       ],
       "gates": [
         "G6"
