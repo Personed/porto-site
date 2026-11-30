@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T14:18:51.807Z",
+  "syncedAt": "2026-11-30T14:43:57.787Z",
   "lastMerge": {
-    "at": "2026-11-30T14:18:27Z",
+    "at": "2026-11-30T14:43:44Z",
     "repo": "moesuito-dev/porto",
-    "number": 113,
-    "title": "E13: ray tracing, engine side of the BVH builder (static part)",
-    "url": "https://github.com/moesuito-dev/porto/pull/113"
+    "number": 115,
+    "title": "M13: interim report on reproducing the boot stall (6 arms, 0 stalls)",
+    "url": "https://github.com/moesuito-dev/porto/pull/115"
   },
   "tasks": [
     {
