@@ -360,13 +360,13 @@
       "title": "Minimal hook engine",
       "track": "poc",
       "stage": 2,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [
         "G3"
       ],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "V2",
@@ -832,7 +832,7 @@
     {
       "id": "G3",
       "name": "Stable hooks",
-      "state": "not started"
+      "state": "in progress"
     },
     {
       "id": "G4",
