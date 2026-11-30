@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T05:42:32.761Z",
+  "syncedAt": "2026-11-30T05:53:39.169Z",
   "lastMerge": {
-    "at": "2026-11-30T05:42:27Z",
+    "at": "2026-11-30T05:53:26Z",
     "repo": "moesuito-dev/porto",
-    "number": 87,
-    "title": "E5: queues, fences, submission and the title's watchdogs",
-    "url": "https://github.com/moesuito-dev/porto/pull/87"
+    "number": 88,
+    "title": "M5 partial outcome (machine A): G8 red, the load crash is a boot stall's tail",
+    "url": "https://github.com/moesuito-dev/porto/pull/88"
   },
   "tasks": [
     {
@@ -890,7 +890,7 @@
     {
       "id": "G8",
       "name": "Bench stability",
-      "state": "at risk"
+      "state": "red (machine A)"
     },
     {
       "id": "G9",
