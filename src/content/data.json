@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T19:35:47.476Z",
+  "syncedAt": "2026-11-30T20:21:35.805Z",
   "lastMerge": {
-    "at": "2026-11-30T19:35:46Z",
-    "repo": "moesuito-dev/porto",
-    "number": 122,
-    "title": "E6: frame loop and presentation, static half (lock point, 50 ms step, PR #3 section 4)",
-    "url": "https://github.com/moesuito-dev/porto/pull/122"
+    "at": "2026-11-30T20:21:34Z",
+    "repo": "moesuito-dev/victory-native",
+    "number": 48,
+    "title": "M3: measured list of flaky tests; two more in KNOWN_FLAKY",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/48"
   },
   "tasks": [
     {
