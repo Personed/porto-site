@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T05:53:39.169Z",
+  "syncedAt": "2026-11-30T05:57:28.473Z",
   "lastMerge": {
-    "at": "2026-11-30T05:53:26Z",
+    "at": "2026-11-30T05:56:05Z",
     "repo": "moesuito-dev/porto",
-    "number": 88,
-    "title": "M5 partial outcome (machine A): G8 red, the load crash is a boot stall's tail",
-    "url": "https://github.com/moesuito-dev/porto/pull/88"
+    "number": 89,
+    "title": "ADR 0032: test budget per PR, stability in batches at gate checkpoints (class A)",
+    "url": "https://github.com/moesuito-dev/porto/pull/89"
   },
   "tasks": [
     {
