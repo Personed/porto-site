@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T10:30:33.001Z",
+  "syncedAt": "2026-11-30T10:42:56.475Z",
   "lastMerge": {
-    "at": "2026-11-30T10:30:11Z",
+    "at": "2026-11-30T10:42:28Z",
     "repo": "moesuito-dev/porto",
-    "number": 103,
-    "title": "M1: outcome, and the docs point at cargo xtask gates",
-    "url": "https://github.com/moesuito-dev/porto/pull/103"
+    "number": 106,
+    "title": "Plan after M12: close M12, add M13 and M14, G8 counts averted crashes (class A)",
+    "url": "https://github.com/moesuito-dev/porto/pull/106"
   },
   "tasks": [
     {
@@ -13,11 +13,11 @@
       "title": "Local gates before every PR",
       "track": "bench",
       "stage": 0,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "M2",
@@ -142,13 +142,39 @@
       "title": "Root cause of the boot stall",
       "track": "bench",
       "stage": 0,
+      "status": "done",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "G8"
+      ],
+      "state": "done"
+    },
+    {
+      "id": "M13",
+      "title": "Reproduce the boot stall with a controlled load",
+      "track": "bench",
+      "stage": 0,
       "status": "open",
       "blockedBy": [],
       "gates": [],
       "feeds": [
         "G8"
       ],
-      "state": "in-progress"
+      "state": "free"
+    },
+    {
+      "id": "M14",
+      "title": "Boot-only watchdog hold as a mitigation",
+      "track": "bench",
+      "stage": 0,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "G8"
+      ],
+      "state": "free"
     },
     {
       "id": "E1",
@@ -650,7 +676,9 @@
       "track": "core",
       "stage": 3,
       "status": "open",
-      "blockedBy": [],
+      "blockedBy": [
+        "M13"
+      ],
       "gates": [
         "G1",
         "G2",
