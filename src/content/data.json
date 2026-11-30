@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T18:19:58.714Z",
+  "syncedAt": "2026-11-30T18:32:21.479Z",
   "lastMerge": {
-    "at": "2026-11-30T18:19:58Z",
-    "repo": "moesuito-dev/porto",
-    "number": 120,
-    "title": "task.ps1 claim: a 404 on the permission check means read access, not an error",
-    "url": "https://github.com/moesuito-dev/porto/pull/120"
+    "at": "2026-11-30T18:32:24Z",
+    "repo": "moesuito-dev/victory-native",
+    "number": 43,
+    "title": "M15 PR 3: batches in the queue, the 60 s quiesce, since_build_s in the ledger (class A)",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/43"
   },
   "tasks": [
     {
