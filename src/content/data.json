@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T14:43:57.787Z",
+  "syncedAt": "2026-11-30T14:48:38.501Z",
   "lastMerge": {
-    "at": "2026-11-30T14:43:44Z",
+    "at": "2026-11-30T14:48:37Z",
     "repo": "moesuito-dev/porto",
-    "number": 115,
-    "title": "M13: interim report on reproducing the boot stall (6 arms, 0 stalls)",
-    "url": "https://github.com/moesuito-dev/porto/pull/115"
+    "number": 116,
+    "title": "Tasks: bind V08, N03, N03b, N06, V07a/c/d, V11, N10, E12d to ADRs 0036/0037",
+    "url": "https://github.com/moesuito-dev/porto/pull/116"
   },
   "tasks": [
     {
