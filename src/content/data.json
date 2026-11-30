@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T22:43:34.211Z",
+  "syncedAt": "2026-11-30T23:08:53.402Z",
   "lastMerge": {
-    "at": "2026-11-30T22:43:36Z",
+    "at": "2026-11-30T23:08:57Z",
     "repo": "moesuito-dev/porto",
-    "number": 129,
-    "title": "M8: status done, Outcome; measurement links the protocol and adds machine C",
-    "url": "https://github.com/moesuito-dev/porto/pull/129"
+    "number": 132,
+    "title": "docs(re): trace UI path to indexed draw",
+    "url": "https://github.com/moesuito-dev/porto/pull/132"
   },
   "tasks": [
     {
@@ -271,11 +271,11 @@
       "title": "Link between the UI and the draws",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "E10",
