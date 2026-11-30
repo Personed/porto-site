@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T05:05:59.349Z",
+  "syncedAt": "2026-11-30T05:20:27.282Z",
   "lastMerge": {
-    "at": "2026-11-30T05:02:05Z",
+    "at": "2026-11-30T05:20:15Z",
     "repo": "moesuito-dev/porto",
-    "number": 81,
-    "title": "E11 — keep_ref conditions (study, class A)",
-    "url": "https://github.com/moesuito-dev/porto/pull/81"
+    "number": 85,
+    "title": "Move the progress image to the public site; the README block becomes static (ADR 0031)",
+    "url": "https://github.com/moesuito-dev/porto/pull/85"
   },
   "tasks": [
     {
