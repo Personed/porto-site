@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T20:54:14.712Z",
+  "syncedAt": "2026-11-30T21:01:30.496Z",
   "lastMerge": {
-    "at": "2026-11-30T20:54:13Z",
+    "at": "2026-11-30T21:01:34Z",
     "repo": "moesuito-dev/porto",
-    "number": 125,
-    "title": "E6 done: runtime answers from the probe (only one clock in gameplay; the step follows the flip)",
-    "url": "https://github.com/moesuito-dev/porto/pull/125"
+    "number": 126,
+    "title": "M13 re-scoped to the base condition; the OBS + Parsec condition in measurement, GLOSSARY and STATUS",
+    "url": "https://github.com/moesuito-dev/porto/pull/126"
   },
   "tasks": [
     {
@@ -942,7 +942,7 @@
     {
       "id": "G8",
       "name": "Bench stability",
-      "state": "red (machine A, stream condition)"
+      "state": "red (machine A, `stream-ndi`); not measured under `stream-obs-parsec`"
     },
     {
       "id": "G9",
