@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T22:14:56.402Z",
+  "syncedAt": "2026-11-30T22:38:51.394Z",
   "lastMerge": {
-    "at": "2026-11-30T21:45:10Z",
+    "at": "2026-11-30T22:38:53Z",
     "repo": "moesuito-dev/porto",
-    "number": 128,
-    "title": "E4: document barrier batches and state mappings",
-    "url": "https://github.com/moesuito-dev/porto/pull/128"
+    "number": 131,
+    "title": "Discord: use the fixed invite link",
+    "url": "https://github.com/moesuito-dev/porto/pull/131"
   },
   "tasks": [
     {
