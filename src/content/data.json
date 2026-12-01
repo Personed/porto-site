@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T18:49:45.279Z",
+  "syncedAt": "2026-12-01T18:57:19.635Z",
   "lastMerge": {
-    "at": "2026-12-01T18:49:33Z",
+    "at": "2026-12-01T18:57:23Z",
     "repo": "moesuito-dev/porto",
-    "number": 193,
-    "title": "E2c done: input assembly in gfx_flush_state, six names, task closed",
-    "url": "https://github.com/moesuito-dev/porto/pull/193"
+    "number": 196,
+    "title": "E2: two more groups, E2d (compute flushes) and E2e (remaining graphics state)",
+    "url": "https://github.com/moesuito-dev/porto/pull/196"
   },
   "tasks": [
     {
@@ -238,6 +238,32 @@
         "G2"
       ],
       "state": "done"
+    },
+    {
+      "id": "E2d",
+      "title": "Engine context: the compute context's flushes (E2 group)",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "G2"
+      ],
+      "state": "in-progress"
+    },
+    {
+      "id": "E2e",
+      "title": "Engine context: the remaining graphics state in the state flush (E2 group)",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "G2"
+      ],
+      "state": "in-progress"
     },
     {
       "id": "E3",
