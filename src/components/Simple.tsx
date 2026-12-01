@@ -34,6 +34,14 @@ export function Simple({ c, lang, onAdvanced }: { c: Content; lang: Lang; onAdva
               >
                 {s.hero.ctaDiscord} ↗
               </a>
+              <a
+                href={links.youtube}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-xl border border-line bg-panel px-5 py-3 text-sm font-semibold text-ink transition hover:border-[#ff0000] hover:text-white"
+              >
+                {s.hero.ctaYoutube} ↗
+              </a>
             </div>
           </div>
           <div className="enter enter-3">
@@ -161,6 +169,14 @@ export function Simple({ c, lang, onAdvanced }: { c: Content; lang: Lang; onAdva
             className="shrink-0 rounded-xl bg-[#5865f2] px-5 py-3 text-center text-sm font-semibold text-white transition hover:bg-[#4752c4]"
           >
             {c.meta.discord} ↗
+          </a>
+          <a
+            href={links.youtube}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="shrink-0 rounded-xl bg-[#ff0000] px-5 py-3 text-center text-sm font-semibold text-white transition hover:bg-[#cc0000]"
+          >
+            {c.meta.youtube} ↗
           </a>
         </div>
       </Section>

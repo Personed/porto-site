@@ -18,6 +18,7 @@ export const pt: Content = {
     language: 'Idioma',
     skip: 'Pular para o conteúdo',
     discord: 'Comunidade no Discord',
+    youtube: 'Assista ao vivo no YouTube',
     prd: 'PRD do VIctory',
     footer: 'Porto é um projeto da comunidade, GPL-3.0. Os repositórios são privados; quem quer contribuir entra pelo Discord.',
     disclaimer:
@@ -60,6 +61,7 @@ export const pt: Content = {
         'Hoje o jogo roda no PC através do **VIctory**, que imita o console peça por peça. Funciona, mas é lento. O **Porto** ensina o motor do próprio jogo a falar direto com o PC. A meta: **30 fps reais e travados**, em **qualquer placa de vídeo**, gastando **bem menos memória**.',
       ctaAdvanced: 'Ver o plano técnico',
       ctaDiscord: 'Entrar no Discord',
+      ctaYoutube: 'Assista ao vivo no YouTube',
     },
     analogy: {
       title: 'A ideia em uma imagem',

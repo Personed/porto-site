@@ -26,6 +26,7 @@ export interface Content {
     language: string
     skip: string
     discord: string
+    youtube: string
     prd: string
     footer: string
     disclaimer: string
@@ -46,7 +47,7 @@ export interface Content {
     note: string
   }
   simple: {
-    hero: { eyebrow: string; title: string; lead: string; ctaAdvanced: string; ctaDiscord: string }
+    hero: { eyebrow: string; title: string; lead: string; ctaAdvanced: string; ctaDiscord: string; ctaYoutube: string }
     analogy: { title: string; intro: string; today: Titled; porto: Titled; punch: string }
     why: { title: string; intro: string; stats: Stat[]; note: string }
     goals: { title: string; intro: string; items: (Titled & { evidence: Evidence })[] }
