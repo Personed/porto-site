@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T23:04:18.631Z",
+  "syncedAt": "2026-12-01T23:10:25.398Z",
   "lastMerge": {
-    "at": "2026-12-01T22:59:30Z",
+    "at": "2026-12-01T23:10:26Z",
     "repo": "moesuito-dev/porto",
-    "number": 178,
-    "title": "E12e: record the RAM attribution limit observed during load",
-    "url": "https://github.com/moesuito-dev/porto/pull/178"
+    "number": 220,
+    "title": "Close V7a and M9; add E2f (viewport and scissor)",
+    "url": "https://github.com/moesuito-dev/porto/pull/220"
   },
   "tasks": [
     {
@@ -105,13 +105,13 @@
       "title": "Measurement scenes beyond the street",
       "track": "bench",
       "stage": 0,
-      "status": "open",
+      "status": "done",
       "blockedBy": [
         "M4"
       ],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "M10",
@@ -264,6 +264,19 @@
         "G2"
       ],
       "state": "done"
+    },
+    {
+      "id": "E2f",
+      "title": "Engine context: viewport and scissor (E2 group)",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "G2"
+      ],
+      "state": "in-progress"
     },
     {
       "id": "E3",
@@ -632,13 +645,13 @@
       "title": "Memory: ST pool without RAM pages",
       "track": "poc",
       "stage": 2,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [
         "G6"
       ],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "V7b",
