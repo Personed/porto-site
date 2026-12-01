@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T22:20:00.308Z",
+  "syncedAt": "2026-12-01T22:31:58.068Z",
   "lastMerge": {
-    "at": "2026-12-01T22:20:04Z",
+    "at": "2026-12-01T22:32:01Z",
     "repo": "moesuito-dev/porto",
-    "number": 216,
-    "title": "measurement: the stream-ndi-parsec condition",
-    "url": "https://github.com/moesuito-dev/porto/pull/216"
+    "number": 210,
+    "title": "re(E2d): follow-up, close unknowns and correct section 6",
+    "url": "https://github.com/moesuito-dev/porto/pull/210"
   },
   "tasks": [
     {
