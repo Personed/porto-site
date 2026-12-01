@@ -48,10 +48,12 @@ export interface Content {
   }
   simple: {
     hero: { eyebrow: string; title: string; lead: string; ctaAdvanced: string; ctaDiscord: string; ctaYoutube: string }
+    now: { title: string; intro: string; items: (Titled & { tag: string })[] }
     analogy: { title: string; intro: string; today: Titled; porto: Titled; punch: string }
     why: { title: string; intro: string; stats: Stat[]; note: string }
     goals: { title: string; intro: string; items: (Titled & { evidence: Evidence })[] }
     road: { title: string; intro: string; stages: (Titled & { when: string })[] }
+    decisions: { title: string; intro: string; items: (Titled & { id: string })[] }
     expect: { title: string; intro: string; items: string[] }
     notIs: { title: string; items: string[] }
     help: { title: string; intro: string; items: Titled[]; cta: string }
