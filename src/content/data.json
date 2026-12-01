@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T22:12:49.784Z",
+  "syncedAt": "2026-12-01T22:20:00.308Z",
   "lastMerge": {
-    "at": "2026-12-01T22:12:51Z",
+    "at": "2026-12-01T22:20:04Z",
     "repo": "moesuito-dev/porto",
-    "number": 215,
-    "title": "E2a done: render targets in gfx_flush_state, two names, task closed",
-    "url": "https://github.com/moesuito-dev/porto/pull/215"
+    "number": 216,
+    "title": "measurement: the stream-ndi-parsec condition",
+    "url": "https://github.com/moesuito-dev/porto/pull/216"
   },
   "tasks": [
     {
