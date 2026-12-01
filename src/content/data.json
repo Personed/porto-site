@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T16:18:47.557Z",
+  "syncedAt": "2026-12-01T16:24:31.951Z",
   "lastMerge": {
-    "at": "2026-12-01T16:18:49Z",
+    "at": "2026-12-01T16:24:33Z",
     "repo": "moesuito-dev/porto",
-    "number": 182,
-    "title": "measurement: contributor machine E (rafaelrabaco)",
-    "url": "https://github.com/moesuito-dev/porto/pull/182"
+    "number": 183,
+    "title": "STATUS and M5: G8's second batch, 0 in 38 valid under stream-obs-parsec",
+    "url": "https://github.com/moesuito-dev/porto/pull/183"
   },
   "tasks": [
     {
@@ -975,7 +975,7 @@
     {
       "id": "G8",
       "name": "Bench stability",
-      "state": "in progress"
+      "state": "green (watched)"
     },
     {
       "id": "G9",
