@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T16:49:59.282Z",
+  "syncedAt": "2026-12-01T16:59:11.480Z",
   "lastMerge": {
-    "at": "2026-12-01T16:50:01Z",
+    "at": "2026-12-01T16:59:14Z",
     "repo": "moesuito-dev/porto",
-    "number": 184,
-    "title": "E1 part 6: the balcony passes G1 (5 of 5 automated); E1 done",
-    "url": "https://github.com/moesuito-dev/porto/pull/184"
+    "number": 188,
+    "title": "E2: the first three dirty-group sub-tasks (E2a, E2b, E2c)",
+    "url": "https://github.com/moesuito-dev/porto/pull/188"
   },
   "tasks": [
     {
@@ -199,6 +199,45 @@
         "G1"
       ],
       "state": "done"
+    },
+    {
+      "id": "E2a",
+      "title": "Engine context: render targets (E2 group)",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "G2"
+      ],
+      "state": "in-progress"
+    },
+    {
+      "id": "E2b",
+      "title": "Engine context: pipeline state and root bindings (E2 group)",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "G2"
+      ],
+      "state": "in-progress"
+    },
+    {
+      "id": "E2c",
+      "title": "Engine context: input assembly (E2 group)",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "G2"
+      ],
+      "state": "in-progress"
     },
     {
       "id": "E3",
@@ -496,7 +535,7 @@
       "feeds": [
         "G3"
       ],
-      "state": "blocked"
+      "state": "in-progress"
     },
     {
       "id": "V3",
