@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T18:57:19.635Z",
+  "syncedAt": "2026-12-01T19:19:21.618Z",
   "lastMerge": {
-    "at": "2026-12-01T18:57:23Z",
+    "at": "2026-12-01T19:19:20Z",
     "repo": "moesuito-dev/porto",
-    "number": 196,
-    "title": "E2: two more groups, E2d (compute flushes) and E2e (remaining graphics state)",
-    "url": "https://github.com/moesuito-dev/porto/pull/196"
+    "number": 153,
+    "title": "docs(specs): add N4 native resources design spec (class A)",
+    "url": "https://github.com/moesuito-dev/porto/pull/153"
   },
   "tasks": [
     {
