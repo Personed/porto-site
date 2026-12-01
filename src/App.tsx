@@ -104,6 +104,9 @@ export default function App() {
             <a href={links.discord} target="_blank" rel="noopener noreferrer" className="font-medium text-ink-2 underline decoration-[#5865f2] decoration-2 underline-offset-4 transition hover:text-ink">
               {c.meta.discord} ↗
             </a>
+            <a href={links.youtube} target="_blank" rel="noopener noreferrer" className="font-medium text-ink-2 underline decoration-[#ff0000] decoration-2 underline-offset-4 transition hover:text-ink">
+              {c.meta.youtube} ↗
+            </a>
           </div>
         </div>
       </div>
@@ -167,6 +170,7 @@ export default function App() {
           </div>
           <div className="flex flex-col gap-2 md:items-end">
             <a href={links.discord} target="_blank" rel="noopener noreferrer" className="text-ink-2 hover:text-ink">{c.meta.discord} ↗</a>
+            <a href={links.youtube} target="_blank" rel="noopener noreferrer" className="text-ink-2 hover:text-ink">{c.meta.youtube} ↗</a>
             <a href={links.prd} target="_blank" rel="noopener noreferrer" className="text-ink-2 hover:text-ink">{c.meta.prd} ↗</a>
             <p className="text-xs">GPL-3.0 · {formatDate(syncedAt, lang)}</p>
           </div>
