@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-01T22:31:58.068Z",
+  "syncedAt": "2026-12-01T22:52:11.103Z",
   "lastMerge": {
     "at": "2026-12-01T22:32:01Z",
     "repo": "moesuito-dev/porto",
@@ -506,11 +506,11 @@
       "title": "Memory map: readers the scenes cannot see",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "E19b",
