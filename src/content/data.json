@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T01:22:59.416Z",
+  "syncedAt": "2026-12-01T02:16:56.550Z",
   "lastMerge": {
-    "at": "2026-12-01T01:23:03Z",
-    "repo": "moesuito-dev/porto",
-    "number": 141,
-    "title": "STATUS: G8 green on one batch under stream-obs-parsec (weak evidence); OBS CPU bound at 40 %",
-    "url": "https://github.com/moesuito-dev/porto/pull/141"
+    "at": "2026-12-01T02:16:45Z",
+    "repo": "moesuito-dev/victory-native",
+    "number": 65,
+    "title": "M10: VICTORY_M10_PROBE, counters for E11's open points",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/65"
   },
   "tasks": [
     {
@@ -249,11 +249,11 @@
       "title": "ExecuteIndirect and bundles",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "E8",
@@ -388,7 +388,7 @@
       "feeds": [
         "R3"
       ],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "E15",
@@ -616,7 +616,7 @@
       ],
       "gates": [],
       "feeds": [],
-      "state": "blocked"
+      "state": "in-progress"
     },
     {
       "id": "V10",
@@ -627,7 +627,7 @@
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "V11",
@@ -675,11 +675,11 @@
       "title": "Mode without RT",
       "track": "poc",
       "stage": 2,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "N0",
