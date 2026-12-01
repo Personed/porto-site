@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T16:24:31.951Z",
+  "syncedAt": "2026-12-01T16:49:59.282Z",
   "lastMerge": {
-    "at": "2026-12-01T16:24:33Z",
+    "at": "2026-12-01T16:50:01Z",
     "repo": "moesuito-dev/porto",
-    "number": 183,
-    "title": "STATUS and M5: G8's second batch, 0 in 38 valid under stream-obs-parsec",
-    "url": "https://github.com/moesuito-dev/porto/pull/183"
+    "number": 184,
+    "title": "E1 part 6: the balcony passes G1 (5 of 5 automated); E1 done",
+    "url": "https://github.com/moesuito-dev/porto/pull/184"
   },
   "tasks": [
     {
@@ -192,13 +192,13 @@
       "title": "Caller probe",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [
         "G1"
       ],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "E3",
@@ -940,7 +940,7 @@
     {
       "id": "G1",
       "name": "Hook coverage",
-      "state": "at risk, 4 of 5"
+      "state": "at risk: 5 of 5 automated, driving (manual) pending"
     },
     {
       "id": "G2",
