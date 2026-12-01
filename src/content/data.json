@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T03:42:03.257Z",
+  "syncedAt": "2026-12-01T03:47:44.747Z",
   "lastMerge": {
-    "at": "2026-12-01T03:42:02Z",
-    "repo": "moesuito-dev/victory-native",
-    "number": 72,
-    "title": "V9: re-anchoring flip wait behind VICTORY_V9_PACE, and the locked metrics (class B)",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/72"
+    "at": "2026-12-01T03:46:56Z",
+    "repo": "moesuito-dev/porto",
+    "number": 146,
+    "title": "E7: levels on the bundle claim in the Answer",
+    "url": "https://github.com/moesuito-dev/porto/pull/146"
   },
   "tasks": [
     {
@@ -118,11 +118,11 @@
       "title": "Probe for E11's open points",
       "track": "bench",
       "stage": 0,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "M11",
