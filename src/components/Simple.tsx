@@ -50,8 +50,25 @@ export function Simple({ c, lang, onAdvanced }: { c: Content; lang: Lang; onAdva
         </div>
       </section>
 
+      {/* Where we are today */}
+      <Section eyebrow="01" title={s.now.title} intro={s.now.intro}>
+        <ol className="grid gap-4 md:grid-cols-3">
+          {s.now.items.map((it, i) => (
+            <li key={it.title}>
+              <Card className={`h-full ${i === 0 ? 'border-orange-400/20' : i === 1 ? 'border-line' : 'border-accent/30'}`}>
+                <p className={`mb-3 inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider ${i === 0 ? 'text-orange-300' : i === 1 ? 'text-muted' : 'text-accent'}`}>
+                  <span className={`size-2 rounded-full ${i === 0 ? 'bg-orange-300' : i === 1 ? 'bg-muted' : 'bg-accent'}`} aria-hidden /> {it.tag}
+                </p>
+                <h3 className="text-lg font-semibold text-ink">{it.title}</h3>
+                <p className="mt-2 leading-relaxed text-muted"><Inline text={it.text} /></p>
+              </Card>
+            </li>
+          ))}
+        </ol>
+      </Section>
+
       {/* Analogy */}
-      <Section eyebrow="01" title={s.analogy.title} intro={s.analogy.intro}>
+      <Section eyebrow="02" title={s.analogy.title} intro={s.analogy.intro}>
         <div className="grid gap-4 md:grid-cols-2">
           <Card className="border-orange-400/20">
             <p className="mb-3 inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-orange-300">
@@ -74,7 +91,7 @@ export function Simple({ c, lang, onAdvanced }: { c: Content; lang: Lang; onAdva
       </Section>
 
       {/* Why */}
-      <Section eyebrow="02" title={s.why.title} intro={s.why.intro}>
+      <Section eyebrow="03" title={s.why.title} intro={s.why.intro}>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {s.why.stats.map((st) => (
             <Card key={st.value}>
@@ -88,7 +105,7 @@ export function Simple({ c, lang, onAdvanced }: { c: Content; lang: Lang; onAdva
       </Section>
 
       {/* Goals */}
-      <Section eyebrow="03" title={s.goals.title} intro={s.goals.intro}>
+      <Section eyebrow="04" title={s.goals.title} intro={s.goals.intro}>
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {s.goals.items.map((g) => (
             <Card key={g.title}>
@@ -103,7 +120,7 @@ export function Simple({ c, lang, onAdvanced }: { c: Content; lang: Lang; onAdva
       </Section>
 
       {/* Road */}
-      <Section eyebrow="04" title={s.road.title} intro={s.road.intro}>
+      <Section eyebrow="05" title={s.road.title} intro={s.road.intro}>
         <ol className="grid gap-3 md:grid-cols-5">
           {s.road.stages.map((st, i) => (
             <li key={st.title} className="relative">
@@ -123,8 +140,21 @@ export function Simple({ c, lang, onAdvanced }: { c: Content; lang: Lang; onAdva
         </div>
       </Section>
 
+      {/* Recent decisions, in plain words */}
+      <Section eyebrow="06" title={s.decisions.title} intro={s.decisions.intro}>
+        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          {s.decisions.items.map((d) => (
+            <Card key={d.id}>
+              <p className="font-mono text-xs text-accent">ADR {d.id}</p>
+              <h3 className="mt-1 font-semibold text-ink">{d.title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted"><Inline text={d.text} /></p>
+            </Card>
+          ))}
+        </div>
+      </Section>
+
       {/* Expectations + what it is not */}
-      <Section eyebrow="05" title={s.expect.title} intro={s.expect.intro}>
+      <Section eyebrow="07" title={s.expect.title} intro={s.expect.intro}>
         <div className="grid gap-4 lg:grid-cols-[1.4fr_1fr]">
           <Card>
             <ul className="space-y-4">
@@ -151,7 +181,7 @@ export function Simple({ c, lang, onAdvanced }: { c: Content; lang: Lang; onAdva
       </Section>
 
       {/* Help */}
-      <Section eyebrow="06" title={s.help.title} intro={s.help.intro}>
+      <Section eyebrow="08" title={s.help.title} intro={s.help.intro}>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {s.help.items.map((h) => (
             <Card key={h.title}>
@@ -182,7 +212,7 @@ export function Simple({ c, lang, onAdvanced }: { c: Content; lang: Lang; onAdva
       </Section>
 
       {/* FAQ */}
-      <Section eyebrow="07" title={s.faq.title}>
+      <Section eyebrow="09" title={s.faq.title}>
         <div className="grid gap-3 md:grid-cols-2">
           {s.faq.items.map((f) => (
             <details key={f.q} className="group rounded-2xl border border-line bg-panel p-5 open:border-accent/30">
