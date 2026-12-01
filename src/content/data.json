@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T12:14:08.004Z",
+  "syncedAt": "2026-12-01T13:35:52.987Z",
   "lastMerge": {
-    "at": "2026-12-01T12:14:10Z",
+    "at": "2026-12-01T13:35:54Z",
     "repo": "moesuito-dev/porto",
-    "number": 172,
-    "title": "STATUS: gate checkpoint 1 (V1, V9, M14) green",
-    "url": "https://github.com/moesuito-dev/porto/pull/172"
+    "number": 175,
+    "title": "Prior-art notes from lowtide-vi in V2, V3, V4, E12d and V7b (class A)",
+    "url": "https://github.com/moesuito-dev/porto/pull/175"
   },
   "tasks": [
     {
@@ -456,7 +456,7 @@
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "E19c",
@@ -467,7 +467,7 @@
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "V1",
