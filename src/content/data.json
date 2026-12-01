@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T00:37:10.853Z",
+  "syncedAt": "2026-12-01T00:56:12.267Z",
   "lastMerge": {
-    "at": "2026-12-01T00:37:10Z",
-    "repo": "moesuito-dev/porto",
-    "number": 137,
-    "title": "M13 closed: budget spent, no cause; the base arm, the video-engine reset and the image drift",
-    "url": "https://github.com/moesuito-dev/porto/pull/137"
+    "at": "2026-12-01T00:56:07Z",
+    "repo": "moesuito-dev/victory-native",
+    "number": 63,
+    "title": "V14: the mode without ray tracing, documented and measured",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/63"
   },
   "tasks": [
     {
@@ -260,11 +260,11 @@
       "title": "Tiling and layout",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "E9",
@@ -310,7 +310,7 @@
       "feeds": [
         "G6"
       ],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "E12b",
