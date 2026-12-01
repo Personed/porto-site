@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T21:34:36.102Z",
+  "syncedAt": "2026-12-01T21:40:36.782Z",
   "lastMerge": {
-    "at": "2026-12-01T21:34:35Z",
+    "at": "2026-12-01T21:40:39Z",
     "repo": "moesuito-dev/porto",
-    "number": 207,
-    "title": "re(E2d): engine context, the compute context's flushes",
-    "url": "https://github.com/moesuito-dev/porto/pull/207"
+    "number": 201,
+    "title": "ADR 0043 (accepted): memory is judged per pool, not by private RAM",
+    "url": "https://github.com/moesuito-dev/porto/pull/201"
   },
   "tasks": [
     {
