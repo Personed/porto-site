@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T20:22:12.707Z",
+  "syncedAt": "2026-12-01T21:08:46.779Z",
   "lastMerge": {
-    "at": "2026-12-01T20:17:48Z",
+    "at": "2026-12-01T21:08:50Z",
     "repo": "moesuito-dev/porto",
-    "number": 198,
-    "title": "re(E2e): engine context — remaining graphics state in gfx_flush_state",
-    "url": "https://github.com/moesuito-dev/porto/pull/198"
+    "number": 202,
+    "title": "docs(adr): address round-3 review points on ADR 0041 before acceptance",
+    "url": "https://github.com/moesuito-dev/porto/pull/202"
   },
   "tasks": [
     {
@@ -638,7 +638,7 @@
       "feeds": [
         "G6"
       ],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "V7b",
