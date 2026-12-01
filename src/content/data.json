@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T10:53:31.202Z",
+  "syncedAt": "2026-12-01T11:00:11.752Z",
   "lastMerge": {
-    "at": "2026-12-01T10:53:30Z",
+    "at": "2026-12-01T11:00:13Z",
     "repo": "moesuito-dev/porto",
-    "number": 147,
-    "title": "docs: give root signatures their own design section",
-    "url": "https://github.com/moesuito-dev/porto/pull/147"
+    "number": 166,
+    "title": "native-backend: root signature items are a proposal until ADR 0041",
+    "url": "https://github.com/moesuito-dev/porto/pull/166"
   },
   "tasks": [
     {
