@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T14:41:09.872Z",
+  "syncedAt": "2026-12-01T16:18:47.557Z",
   "lastMerge": {
-    "at": "2026-12-01T14:37:31Z",
+    "at": "2026-12-01T16:18:49Z",
     "repo": "moesuito-dev/porto",
-    "number": 180,
-    "title": "ADR 0022 accepted: measurement saves are shared privately on Discord",
-    "url": "https://github.com/moesuito-dev/porto/pull/180"
+    "number": 182,
+    "title": "measurement: contributor machine E (rafaelrabaco)",
+    "url": "https://github.com/moesuito-dev/porto/pull/182"
   },
   "tasks": [
     {
@@ -135,7 +135,7 @@
       ],
       "gates": [],
       "feeds": [],
-      "state": "blocked"
+      "state": "free"
     },
     {
       "id": "M12",
