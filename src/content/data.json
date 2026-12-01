@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T21:08:46.779Z",
+  "syncedAt": "2026-12-01T21:19:52.448Z",
   "lastMerge": {
-    "at": "2026-12-01T21:08:50Z",
+    "at": "2026-12-01T21:19:43Z",
     "repo": "moesuito-dev/porto",
-    "number": 202,
-    "title": "docs(adr): address round-3 review points on ADR 0041 before acceptance",
-    "url": "https://github.com/moesuito-dev/porto/pull/202"
+    "number": 203,
+    "title": "docs(re): SYMBOLS gfx_execute_indirect has 111 direct call sites (E7)",
+    "url": "https://github.com/moesuito-dev/porto/pull/203"
   },
   "tasks": [
     {
