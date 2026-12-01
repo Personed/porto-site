@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T19:19:21.618Z",
+  "syncedAt": "2026-12-01T19:33:46.409Z",
   "lastMerge": {
-    "at": "2026-12-01T19:19:20Z",
+    "at": "2026-12-01T19:33:49Z",
     "repo": "moesuito-dev/porto",
-    "number": 153,
-    "title": "docs(specs): add N4 native resources design spec (class A)",
-    "url": "https://github.com/moesuito-dev/porto/pull/153"
+    "number": 197,
+    "title": "re(E2e): reserve SYMBOLS.md ranges for remaining graphics state",
+    "url": "https://github.com/moesuito-dev/porto/pull/197"
   },
   "tasks": [
     {
