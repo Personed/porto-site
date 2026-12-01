@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T23:18:04.295Z",
+  "syncedAt": "2026-12-01T23:30:11.680Z",
   "lastMerge": {
-    "at": "2026-12-01T23:18:04Z",
+    "at": "2026-12-01T23:30:06Z",
     "repo": "moesuito-dev/porto",
-    "number": 217,
-    "title": "docs(specs): add N6 command recorder design spec (class A)",
-    "url": "https://github.com/moesuito-dev/porto/pull/217"
+    "number": 224,
+    "title": "V7c-1: reserve xmem.rs only for the pre-measure",
+    "url": "https://github.com/moesuito-dev/porto/pull/224"
   },
   "tasks": [
     {
@@ -679,7 +679,7 @@
       "feeds": [
         "G6"
       ],
-      "state": "blocked"
+      "state": "free"
     },
     {
       "id": "V7c-2",
