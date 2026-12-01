@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T11:15:14.912Z",
+  "syncedAt": "2026-12-01T12:14:08.004Z",
   "lastMerge": {
-    "at": "2026-12-01T11:15:13Z",
+    "at": "2026-12-01T12:14:10Z",
     "repo": "moesuito-dev/porto",
-    "number": 167,
-    "title": "E19, the title's memory map, and ADR 0042: 32 GB / 6 GB required, 16 GB / 6 GB stretch",
-    "url": "https://github.com/moesuito-dev/porto/pull/167"
+    "number": 172,
+    "title": "STATUS: gate checkpoint 1 (V1, V9, M14) green",
+    "url": "https://github.com/moesuito-dev/porto/pull/172"
   },
   "tasks": [
     {
@@ -445,7 +445,7 @@
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "E19b",
