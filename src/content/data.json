@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T21:40:36.782Z",
+  "syncedAt": "2026-12-01T21:55:42.384Z",
   "lastMerge": {
-    "at": "2026-12-01T21:40:39Z",
+    "at": "2026-12-01T21:55:40Z",
     "repo": "moesuito-dev/porto",
-    "number": 201,
-    "title": "ADR 0043 (accepted): memory is judged per pool, not by private RAM",
-    "url": "https://github.com/moesuito-dev/porto/pull/201"
+    "number": 213,
+    "title": "V7 reorder: G6 reworded, V7c split into V7c-1/V7c-2 behind a pre-measure, V7b blocked by E12d only",
+    "url": "https://github.com/moesuito-dev/porto/pull/213"
   },
   "tasks": [
     {
@@ -647,7 +647,6 @@
       "stage": 2,
       "status": "open",
       "blockedBy": [
-        "V7a",
         "E12d"
       ],
       "gates": [],
@@ -657,15 +656,25 @@
       "state": "blocked"
     },
     {
-      "id": "V7c",
-      "title": "Memory: our own tile heap and UpdateTileMappings on the queue",
+      "id": "V7c-1",
+      "title": "Memory: the page pool's alias as our own tiled mirror",
       "track": "poc",
       "stage": 2,
       "status": "open",
-      "blockedBy": [
-        "V7b",
-        "E12b"
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "G6"
       ],
+      "state": "blocked"
+    },
+    {
+      "id": "V7c-2",
+      "title": "Memory: retiring the page pool's RAM pages",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [],
       "gates": [],
       "feeds": [
         "G6"
@@ -679,7 +688,7 @@
       "stage": 2,
       "status": "open",
       "blockedBy": [
-        "V7c"
+        "V7c-1"
       ],
       "gates": [],
       "feeds": [
