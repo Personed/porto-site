@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T16:59:11.480Z",
+  "syncedAt": "2026-12-01T17:15:35.732Z",
   "lastMerge": {
-    "at": "2026-12-01T16:59:14Z",
+    "at": "2026-12-01T17:15:32Z",
     "repo": "moesuito-dev/porto",
-    "number": 188,
-    "title": "E2: the first three dirty-group sub-tasks (E2a, E2b, E2c)",
-    "url": "https://github.com/moesuito-dev/porto/pull/188"
+    "number": 177,
+    "title": "E19c: the title's RAM outside the console pools is ~0.2 GB",
+    "url": "https://github.com/moesuito-dev/porto/pull/177"
   },
   "tasks": [
     {
@@ -502,11 +502,11 @@
       "title": "Memory map: the title's CPU-only heap",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "V1",
