@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T11:00:11.752Z",
+  "syncedAt": "2026-12-01T11:15:14.912Z",
   "lastMerge": {
-    "at": "2026-12-01T11:00:13Z",
+    "at": "2026-12-01T11:15:13Z",
     "repo": "moesuito-dev/porto",
-    "number": 166,
-    "title": "native-backend: root signature items are a proposal until ADR 0041",
-    "url": "https://github.com/moesuito-dev/porto/pull/166"
+    "number": 167,
+    "title": "E19, the title's memory map, and ADR 0042: 32 GB / 6 GB required, 16 GB / 6 GB stretch",
+    "url": "https://github.com/moesuito-dev/porto/pull/167"
   },
   "tasks": [
     {
@@ -435,6 +435,39 @@
       "gates": [],
       "feeds": [],
       "state": "blocked"
+    },
+    {
+      "id": "E19a",
+      "title": "Memory map: readers the scenes cannot see",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "E19b",
+      "title": "Memory map: live bytes by creator and pool class",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
+    },
+    {
+      "id": "E19c",
+      "title": "Memory map: the title's CPU-only heap",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
     },
     {
       "id": "V1",
