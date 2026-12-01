@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T17:15:35.732Z",
+  "syncedAt": "2026-12-01T17:22:17.767Z",
   "lastMerge": {
-    "at": "2026-12-01T17:15:32Z",
+    "at": "2026-12-01T17:22:16Z",
     "repo": "moesuito-dev/porto",
-    "number": 177,
-    "title": "E19c: the title's RAM outside the console pools is ~0.2 GB",
-    "url": "https://github.com/moesuito-dev/porto/pull/177"
+    "number": 148,
+    "title": "docs: propose ADR 0041 for N5/N6 scope and adapted-code marking",
+    "url": "https://github.com/moesuito-dev/porto/pull/148"
   },
   "tasks": [
     {
@@ -375,7 +375,7 @@
       "feeds": [
         "G6"
       ],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "E12d",
