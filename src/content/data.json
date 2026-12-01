@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T23:30:11.680Z",
+  "syncedAt": "2026-12-01T23:46:58.621Z",
   "lastMerge": {
-    "at": "2026-12-01T23:30:06Z",
+    "at": "2026-12-01T23:46:45Z",
     "repo": "moesuito-dev/porto",
-    "number": 224,
-    "title": "V7c-1: reserve xmem.rs only for the pre-measure",
-    "url": "https://github.com/moesuito-dev/porto/pull/224"
+    "number": 223,
+    "title": "docs(plan): ExecuteIndirect carries no handles (E7)",
+    "url": "https://github.com/moesuito-dev/porto/pull/223"
   },
   "tasks": [
     {
@@ -679,7 +679,7 @@
       "feeds": [
         "G6"
       ],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "V7c-2",
