@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T10:35:41.886Z",
+  "syncedAt": "2026-12-01T10:53:31.202Z",
   "lastMerge": {
-    "at": "2026-12-01T10:35:43Z",
+    "at": "2026-12-01T10:53:30Z",
     "repo": "moesuito-dev/porto",
-    "number": 164,
-    "title": "ADR 0040: balcony, not stairs, in the load sequence",
-    "url": "https://github.com/moesuito-dev/porto/pull/164"
+    "number": 147,
+    "title": "docs: give root signatures their own design section",
+    "url": "https://github.com/moesuito-dev/porto/pull/147"
   },
   "tasks": [
     {
@@ -205,11 +205,11 @@
       "title": "Resource object and resources at the same address",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "E4",
