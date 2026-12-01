@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T21:29:32.701Z",
+  "syncedAt": "2026-12-01T21:34:36.102Z",
   "lastMerge": {
-    "at": "2026-12-01T21:29:35Z",
+    "at": "2026-12-01T21:34:35Z",
     "repo": "moesuito-dev/porto",
-    "number": 206,
-    "title": "re(E2d): reserve the two compute root-constants setters' ranges",
-    "url": "https://github.com/moesuito-dev/porto/pull/206"
+    "number": 207,
+    "title": "re(E2d): engine context, the compute context's flushes",
+    "url": "https://github.com/moesuito-dev/porto/pull/207"
   },
   "tasks": [
     {
@@ -244,13 +244,13 @@
       "title": "Engine context: the compute context's flushes (E2 group)",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [
         "G2"
       ],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "E2e",
