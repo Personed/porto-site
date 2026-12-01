@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T22:52:11.103Z",
+  "syncedAt": "2026-12-01T22:59:39.692Z",
   "lastMerge": {
-    "at": "2026-12-01T22:32:01Z",
+    "at": "2026-12-01T22:59:30Z",
     "repo": "moesuito-dev/porto",
-    "number": 210,
-    "title": "re(E2d): follow-up, close unknowns and correct section 6",
-    "url": "https://github.com/moesuito-dev/porto/pull/210"
+    "number": 178,
+    "title": "E12e: record the RAM attribution limit observed during load",
+    "url": "https://github.com/moesuito-dev/porto/pull/178"
   },
   "tasks": [
     {
