@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T07:15:43.650Z",
+  "syncedAt": "2026-12-01T10:23:27.008Z",
   "lastMerge": {
-    "at": "2026-12-01T07:15:47Z",
+    "at": "2026-12-01T10:23:25Z",
     "repo": "moesuito-dev/porto",
-    "number": 160,
-    "title": "M9 part 4: dense scene turns toward the living room",
-    "url": "https://github.com/moesuito-dev/porto/pull/160"
+    "number": 162,
+    "title": "Record the E12b page mapping flag result",
+    "url": "https://github.com/moesuito-dev/porto/pull/162"
   },
   "tasks": [
     {
@@ -317,13 +317,13 @@
       "title": "Memory probe: the mapping's 2 MB flag",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [
         "G6"
       ],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "E12c",
