@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T00:00:08.692Z",
+  "syncedAt": "2026-12-01T00:37:10.853Z",
   "lastMerge": {
-    "at": "2026-12-01T00:00:03Z",
+    "at": "2026-12-01T00:37:10Z",
     "repo": "moesuito-dev/porto",
-    "number": 123,
-    "title": "M12: runs 308 to 311 end in a device removal, not a watchdog kill",
-    "url": "https://github.com/moesuito-dev/porto/pull/123"
+    "number": 137,
+    "title": "M13 closed: budget spent, no cause; the base arm, the video-engine reset and the image drift",
+    "url": "https://github.com/moesuito-dev/porto/pull/137"
   },
   "tasks": [
     {
@@ -111,7 +111,7 @@
       ],
       "gates": [],
       "feeds": [],
-      "state": "blocked"
+      "state": "in-progress"
     },
     {
       "id": "M10",
@@ -155,13 +155,13 @@
       "title": "Reproduce the boot stall with a controlled load",
       "track": "bench",
       "stage": 0,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [
         "G8"
       ],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "M14",
@@ -323,7 +323,7 @@
       "feeds": [
         "G6"
       ],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "E12c",
@@ -349,7 +349,7 @@
       "feeds": [
         "G6"
       ],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "E12e",
