@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T06:50:52.038Z",
+  "syncedAt": "2026-12-01T07:11:19.632Z",
   "lastMerge": {
-    "at": "2026-12-01T06:50:53Z",
+    "at": "2026-12-01T07:11:22Z",
     "repo": "moesuito-dev/porto",
-    "number": 158,
-    "title": "E1 part 4: menus/map and cutscene pass G1 under the library rule (3 of 5 scenes)",
-    "url": "https://github.com/moesuito-dev/porto/pull/158"
+    "number": 159,
+    "title": "E1 part 4b: the interior passes G1 under the library rule (4 of 5 scenes)",
+    "url": "https://github.com/moesuito-dev/porto/pull/159"
   },
   "tasks": [
     {
