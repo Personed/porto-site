@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T14:28:07.302Z",
+  "syncedAt": "2026-12-01T14:37:28.485Z",
   "lastMerge": {
-    "at": "2026-12-01T14:28:11Z",
+    "at": "2026-12-01T14:37:31Z",
     "repo": "moesuito-dev/porto",
-    "number": 179,
-    "title": "measurement: contributor machine D (Xurimga)",
-    "url": "https://github.com/moesuito-dev/porto/pull/179"
+    "number": 180,
+    "title": "ADR 0022 accepted: measurement saves are shared privately on Discord",
+    "url": "https://github.com/moesuito-dev/porto/pull/180"
   },
   "tasks": [
     {
