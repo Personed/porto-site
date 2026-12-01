@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T03:57:25.106Z",
+  "syncedAt": "2026-12-01T05:02:23.290Z",
   "lastMerge": {
-    "at": "2026-12-01T03:57:27Z",
+    "at": "2026-12-01T05:02:18Z",
     "repo": "moesuito-dev/porto",
-    "number": 150,
-    "title": "M9 part 1: four scenes ready, two waiting for the maintainer",
-    "url": "https://github.com/moesuito-dev/porto/pull/150"
+    "number": 149,
+    "title": "M2: accept ADR 0021 (Option B), document fmt rule, and close M2 (class A)",
+    "url": "https://github.com/moesuito-dev/porto/pull/149"
   },
   "tasks": [
     {
@@ -24,11 +24,11 @@
       "title": "The fmt decision",
       "track": "bench",
       "stage": 0,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "M3",
@@ -610,13 +610,13 @@
       "title": "Pacing at 30 fps",
       "track": "poc",
       "stage": 2,
-      "status": "open",
+      "status": "done",
       "blockedBy": [
         "E6"
       ],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "V10",
