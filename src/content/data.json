@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-30T23:40:07.078Z",
+  "syncedAt": "2026-12-01T00:00:08.692Z",
   "lastMerge": {
-    "at": "2026-11-30T23:40:06Z",
-    "repo": "moesuito-dev/victory-native",
-    "number": 58,
-    "title": "m12-boot-trace: close the game with SC_CLOSE, restore the reference save before each boot",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/58"
+    "at": "2026-12-01T00:00:03Z",
+    "repo": "moesuito-dev/porto",
+    "number": 123,
+    "title": "M12: runs 308 to 311 end in a device removal, not a watchdog kill",
+    "url": "https://github.com/moesuito-dev/porto/pull/123"
   },
   "tasks": [
     {
@@ -264,7 +264,7 @@
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "E9",
@@ -362,7 +362,7 @@
       "feeds": [
         "G6"
       ],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "E13",
