@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T21:55:42.384Z",
+  "syncedAt": "2026-12-01T22:01:18.991Z",
   "lastMerge": {
-    "at": "2026-12-01T21:55:40Z",
+    "at": "2026-12-01T22:01:21Z",
     "repo": "moesuito-dev/porto",
-    "number": 213,
-    "title": "V7 reorder: G6 reworded, V7c split into V7c-1/V7c-2 behind a pre-measure, V7b blocked by E12d only",
-    "url": "https://github.com/moesuito-dev/porto/pull/213"
+    "number": 209,
+    "title": "re(E2d): reserve three ranges for the follow-up",
+    "url": "https://github.com/moesuito-dev/porto/pull/209"
   },
   "tasks": [
     {
