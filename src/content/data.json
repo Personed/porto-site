@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T18:21:17.807Z",
+  "syncedAt": "2026-12-01T18:49:45.279Z",
   "lastMerge": {
-    "at": "2026-12-01T18:21:04Z",
+    "at": "2026-12-01T18:49:33Z",
     "repo": "moesuito-dev/porto",
-    "number": 190,
-    "title": "re(E2b): engine context — pipeline state and root bindings",
-    "url": "https://github.com/moesuito-dev/porto/pull/190"
+    "number": 193,
+    "title": "E2c done: input assembly in gfx_flush_state, six names, task closed",
+    "url": "https://github.com/moesuito-dev/porto/pull/193"
   },
   "tasks": [
     {
@@ -231,13 +231,13 @@
       "title": "Engine context: input assembly (E2 group)",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [
         "G2"
       ],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "E3",
