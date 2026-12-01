@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T05:02:23.290Z",
+  "syncedAt": "2026-12-01T05:51:59.768Z",
   "lastMerge": {
-    "at": "2026-12-01T05:02:18Z",
+    "at": "2026-12-01T05:51:48Z",
     "repo": "moesuito-dev/porto",
-    "number": 149,
-    "title": "M2: accept ADR 0021 (Option B), document fmt rule, and close M2 (class A)",
-    "url": "https://github.com/moesuito-dev/porto/pull/149"
+    "number": 152,
+    "title": "M9 part 2: dense scene = Jason's house (provisional until a post-cutscene save)",
+    "url": "https://github.com/moesuito-dev/porto/pull/152"
   },
   "tasks": [
     {
