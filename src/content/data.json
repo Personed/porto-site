@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T10:29:11.486Z",
+  "syncedAt": "2026-12-01T10:35:41.886Z",
   "lastMerge": {
-    "at": "2026-12-01T10:29:12Z",
+    "at": "2026-12-01T10:35:43Z",
     "repo": "moesuito-dev/porto",
-    "number": 163,
-    "title": "ADR 0040: driving becomes a manual window; the dense scene is the balcony idle scene",
-    "url": "https://github.com/moesuito-dev/porto/pull/163"
+    "number": 164,
+    "title": "ADR 0040: balcony, not stairs, in the load sequence",
+    "url": "https://github.com/moesuito-dev/porto/pull/164"
   },
   "tasks": [
     {
