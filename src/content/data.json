@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T22:01:18.991Z",
+  "syncedAt": "2026-12-01T22:12:49.784Z",
   "lastMerge": {
-    "at": "2026-12-01T22:01:21Z",
+    "at": "2026-12-01T22:12:51Z",
     "repo": "moesuito-dev/porto",
-    "number": 209,
-    "title": "re(E2d): reserve three ranges for the follow-up",
-    "url": "https://github.com/moesuito-dev/porto/pull/209"
+    "number": 215,
+    "title": "E2a done: render targets in gfx_flush_state, two names, task closed",
+    "url": "https://github.com/moesuito-dev/porto/pull/215"
   },
   "tasks": [
     {
@@ -205,13 +205,13 @@
       "title": "Engine context: render targets (E2 group)",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [
         "G2"
       ],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "E2b",
