@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-01T02:16:56.550Z",
+  "syncedAt": "2026-12-01T03:42:03.257Z",
   "lastMerge": {
-    "at": "2026-12-01T02:16:45Z",
+    "at": "2026-12-01T03:42:02Z",
     "repo": "moesuito-dev/victory-native",
-    "number": 65,
-    "title": "M10: VICTORY_M10_PROBE, counters for E11's open points",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/65"
+    "number": 72,
+    "title": "V9: re-anchoring flip wait behind VICTORY_V9_PACE, and the locked metrics (class B)",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/72"
   },
   "tasks": [
     {
@@ -28,7 +28,7 @@
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "M3",
