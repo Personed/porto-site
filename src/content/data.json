@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T11:30:02.597Z",
+  "syncedAt": "2026-12-02T14:02:39.524Z",
   "lastMerge": {
-    "at": "2026-12-02T11:29:50Z",
+    "at": "2026-12-02T14:01:56Z",
     "repo": "moesuito-dev/porto",
-    "number": 254,
-    "title": "V3: the busy-time wait set from the closure test",
-    "url": "https://github.com/moesuito-dev/porto/pull/254"
+    "number": 255,
+    "title": "V3: G4 met on machine A at the upper bound; machine B stays open",
+    "url": "https://github.com/moesuito-dev/porto/pull/255"
   },
   "tasks": [
     {
@@ -1052,7 +1052,7 @@
     {
       "id": "G4",
       "name": "Game floor",
-      "state": "in progress"
+      "state": "green on machine A, at the upper bound"
     },
     {
       "id": "G5",
