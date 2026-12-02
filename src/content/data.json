@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T17:59:15.013Z",
+  "syncedAt": "2026-12-02T18:04:32.745Z",
   "lastMerge": {
-    "at": "2026-12-02T17:56:06Z",
+    "at": "2026-12-02T18:01:42Z",
     "repo": "moesuito-dev/porto",
-    "number": 266,
-    "title": "re(E2f): engine context viewport and scissor (closes #219)",
-    "url": "https://github.com/moesuito-dev/porto/pull/266"
+    "number": 271,
+    "title": "docs: correct \"a flight of 0 lists\" after M17's stall-report reading",
+    "url": "https://github.com/moesuito-dev/porto/pull/271"
   },
   "tasks": [
     {
