@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T14:08:18.676Z",
+  "syncedAt": "2026-12-02T14:56:57.978Z",
   "lastMerge": {
-    "at": "2026-12-02T14:04:58Z",
+    "at": "2026-12-02T14:56:36Z",
     "repo": "moesuito-dev/porto",
-    "number": 236,
-    "title": "N6 spec: E2c's input-assembly rules for the recorder",
-    "url": "https://github.com/moesuito-dev/porto/pull/236"
+    "number": 257,
+    "title": "E12f: reserve large files per PR through a claim block; align the rule texts",
+    "url": "https://github.com/moesuito-dev/porto/pull/257"
   },
   "tasks": [
     {
