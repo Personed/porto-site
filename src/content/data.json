@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T02:13:50.831Z",
+  "syncedAt": "2026-12-02T02:27:43.831Z",
   "lastMerge": {
-    "at": "2026-12-02T02:13:47Z",
+    "at": "2026-12-02T02:27:44Z",
     "repo": "moesuito-dev/porto",
-    "number": 233,
-    "title": "V2: Outcome (pass-through hooks); stability deferred to G3's checkpoint (#231)",
-    "url": "https://github.com/moesuito-dev/porto/pull/233"
+    "number": 234,
+    "title": "E10 done: the submission thread breakdown (by Buno-o)",
+    "url": "https://github.com/moesuito-dev/porto/pull/234"
   },
   "tasks": [
     {
@@ -360,11 +360,11 @@
       "title": "Break down the submission thread (~43 ms)",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "E11",
@@ -590,7 +590,7 @@
       "feeds": [
         "G4"
       ],
-      "state": "blocked"
+      "state": "in-progress"
     },
     {
       "id": "V4",
@@ -605,7 +605,7 @@
       "feeds": [
         "G2"
       ],
-      "state": "blocked"
+      "state": "free"
     },
     {
       "id": "V5",
