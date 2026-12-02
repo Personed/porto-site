@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T23:42:17.554Z",
+  "syncedAt": "2026-12-02T23:51:15.161Z",
   "lastMerge": {
-    "at": "2026-12-02T23:41:44Z",
+    "at": "2026-12-02T23:50:43Z",
     "repo": "moesuito-dev/porto",
-    "number": 288,
-    "title": "E2 (parent): done, all six groups read",
-    "url": "https://github.com/moesuito-dev/porto/pull/288"
+    "number": 289,
+    "title": "STATUS: G8 green (watched) in ADR 0046's cell (porto#285)",
+    "url": "https://github.com/moesuito-dev/porto/pull/289"
   },
   "tasks": [
     {
@@ -1098,7 +1098,7 @@
     {
       "id": "G8",
       "name": "Bench stability",
-      "state": "red under `stream-ndi-parsec`"
+      "state": "green (watched) in ADR 0046's cell (windowed, `stream-ndi`); red under `stream-ndi-parsec` with the switch"
     },
     {
       "id": "G9",
@@ -1122,7 +1122,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-02T23:42:17.551Z",
+    "generatedAt": "2026-12-02T23:51:15.158Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
