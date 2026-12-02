@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T02:27:43.831Z",
+  "syncedAt": "2026-12-02T02:50:34.547Z",
   "lastMerge": {
-    "at": "2026-12-02T02:27:44Z",
+    "at": "2026-12-02T02:50:38Z",
     "repo": "moesuito-dev/porto",
-    "number": 234,
-    "title": "E10 done: the submission thread breakdown (by Buno-o)",
-    "url": "https://github.com/moesuito-dev/porto/pull/234"
+    "number": 235,
+    "title": "E12d: done; the GPU_UPLOAD Map pointer is not below 128 GiB (both machine classes)",
+    "url": "https://github.com/moesuito-dev/porto/pull/235"
   },
   "tasks": [
     {
@@ -421,13 +421,13 @@
       "title": "Memory probe: the ReBAR Map pointer",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [
         "G6"
       ],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "E12e",
@@ -605,7 +605,7 @@
       "feeds": [
         "G2"
       ],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "V5",
