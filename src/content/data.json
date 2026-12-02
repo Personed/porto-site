@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T00:32:50.066Z",
+  "syncedAt": "2026-12-02T00:37:50.258Z",
   "lastMerge": {
-    "at": "2026-12-02T00:32:54Z",
+    "at": "2026-12-02T00:37:48Z",
     "repo": "moesuito-dev/porto",
-    "number": 225,
-    "title": "docs(specs): add a narrow N5 native descriptors spec (class A)",
-    "url": "https://github.com/moesuito-dev/porto/pull/225"
+    "number": 227,
+    "title": "docs(specs): N5's unsupported-runtime case is a failure path, not a floor",
+    "url": "https://github.com/moesuito-dev/porto/pull/227"
   },
   "tasks": [
     {
