@@ -62,7 +62,7 @@ export const en: Content = {
       ['2: Proofs in VIctory', 'V1–V14: hooks, game floor, oracle, the first passes we record, memory and descriptors, tested behind switches', '~35%', '~25%'],
       ['3: The core (N0–N9)', 'the native engine itself: resources, descriptors, command recorder, barriers and queues, migration, final memory', '0% (specs only)', '~40%'],
       ['4: Fidelity and reach', 'native ray tracing, PC features (FSR, DLSS, frame generation, Reflex), 16 GB / 6 GB profiles, the user tool', '0%', '~20%'],
-      ['Total', '', '~15–20%', '100%'],
+      ['Total', '', '~21%', '100%'],
     ],
   },
 

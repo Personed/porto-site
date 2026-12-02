@@ -63,7 +63,7 @@ export const pt: Content = {
       ['2: Provas no VIctory', 'V1–V14: hooks, piso do jogo, oráculo, os primeiros passes que gravamos, memória e descritores, testados atrás de chaves', '~35%', '~25%'],
       ['3: O núcleo (N0–N9)', 'o próprio motor nativo: recursos, descritores, gravador de comandos, barreiras e filas, migração, memória final', '0% (só especificações)', '~40%'],
       ['4: Fidelidade e alcance', 'ray tracing nativo, recursos de PC (FSR, DLSS, geração de quadros, Reflex), perfis de 16 GB / 6 GB, a ferramenta do usuário', '0%', '~20%'],
-      ['Total', '', '~15–20%', '100%'],
+      ['Total', '', '~21%', '100%'],
     ],
   },
 
