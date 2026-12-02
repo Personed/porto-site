@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T09:13:28.418Z",
+  "syncedAt": "2026-12-02T09:29:25.057Z",
   "lastMerge": {
-    "at": "2026-12-02T08:55:08Z",
-    "repo": "moesuito-dev/victory-native",
-    "number": 114,
-    "title": "V4 PR 1: differential context oracle, framework and the compute flush on the graphics context (VICTORY_V4_ORACLE)",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/114"
+    "at": "2026-12-02T09:29:10Z",
+    "repo": "moesuito-dev/porto",
+    "number": 250,
+    "title": "ADR 0045: G4's law (busy time, validity, met / marginal / not shown, the condition), and E12f",
+    "url": "https://github.com/moesuito-dev/porto/pull/250"
   },
   "tasks": [
     {
@@ -441,6 +441,17 @@
         "G6"
       ],
       "state": "done"
+    },
+    {
+      "id": "E12f",
+      "title": "Memory attribution instrumentation",
+      "track": "study",
+      "stage": 1,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "free"
     },
     {
       "id": "E13",
@@ -1041,7 +1052,7 @@
     {
       "id": "G4",
       "name": "Game floor",
-      "state": "not started"
+      "state": "in progress"
     },
     {
       "id": "G5",
