@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T04:05:07.416Z",
+  "syncedAt": "2026-12-02T04:26:03.838Z",
   "lastMerge": {
-    "at": "2026-12-02T04:05:09Z",
-    "repo": "moesuito-dev/porto",
-    "number": 243,
-    "title": "task.ps1: split -Files on commas, and read claim files with notes",
-    "url": "https://github.com/moesuito-dev/porto/pull/243"
+    "at": "2026-12-02T04:24:10Z",
+    "repo": "moesuito-dev/victory-native",
+    "number": 115,
+    "title": "Roles: one orchestrator, everyone else an executor; its rules stay local",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/115"
   },
   "tasks": [
     {
