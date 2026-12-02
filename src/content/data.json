@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T14:02:39.524Z",
+  "syncedAt": "2026-12-02T14:08:18.676Z",
   "lastMerge": {
-    "at": "2026-12-02T14:01:56Z",
+    "at": "2026-12-02T14:04:58Z",
     "repo": "moesuito-dev/porto",
-    "number": 255,
-    "title": "V3: G4 met on machine A at the upper bound; machine B stays open",
-    "url": "https://github.com/moesuito-dev/porto/pull/255"
+    "number": 236,
+    "title": "N6 spec: E2c's input-assembly rules for the recorder",
+    "url": "https://github.com/moesuito-dev/porto/pull/236"
   },
   "tasks": [
     {
@@ -541,11 +541,11 @@
       "title": "Memory map: live bytes by creator and pool class",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "E19c",
