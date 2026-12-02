@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T04:26:03.838Z",
+  "syncedAt": "2026-12-02T06:36:51.865Z",
   "lastMerge": {
-    "at": "2026-12-02T04:24:10Z",
-    "repo": "moesuito-dev/victory-native",
-    "number": 115,
-    "title": "Roles: one orchestrator, everyone else an executor; its rules stay local",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/115"
+    "at": "2026-12-02T06:36:43Z",
+    "repo": "moesuito-dev/porto",
+    "number": 245,
+    "title": "docs(measurement): the streaming conditions are machine A's only; contributors measure clean",
+    "url": "https://github.com/moesuito-dev/porto/pull/245"
   },
   "tasks": [
     {
