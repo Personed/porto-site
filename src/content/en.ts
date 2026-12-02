@@ -52,6 +52,20 @@ export const en: Content = {
     note: 'Progress counts tasks, not effort: a study and the whole command core count as 1 each.',
   },
 
+  effort: {
+    title: 'Where the effort is (estimate)',
+    intro:
+      'The task count above counts tasks, and tasks are not equal: most done so far are studies and bench work. This is an effort-weighted estimate (an estimate, not a measurement), updated at each milestone. Last updated 2026-12-02: V2 closed; gates G1 and G8 are green (2 of the 6 the cut needs).',
+    head: ['Stage', 'What it is', 'Done', 'Share of total effort'],
+    rows: [
+      ['0–1: Bench and studies', 'measuring (harness, scenes, crash rate) and mapping the engine (reverse engineering, probes)', '~85%', '~15%'],
+      ['2: Proofs in VIctory', 'V1–V14: hooks, game floor, oracle, the first passes we record, memory and descriptors, tested behind switches', '~35%', '~25%'],
+      ['3: The core (N0–N9)', 'the native engine itself: resources, descriptors, command recorder, barriers and queues, migration, final memory', '0% (specs only)', '~40%'],
+      ['4: Fidelity and reach', 'native ray tracing, PC features (FSR, DLSS, frame generation, Reflex), 16 GB / 6 GB profiles, the user tool', '0%', '~20%'],
+      ['Total', '', '~21%', '100%'],
+    ],
+  },
+
   simple: {
     hero: {
       eyebrow: 'Porto · native port · GPL-3.0',

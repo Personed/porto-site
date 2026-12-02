@@ -53,6 +53,20 @@ export const pt: Content = {
     note: 'O progresso conta tarefas, não esforço: uma tarefa de estudo e o núcleo inteiro valem 1 cada.',
   },
 
+  effort: {
+    title: 'Onde está o esforço (estimativa)',
+    intro:
+      'O contador acima conta tarefas, e tarefas não têm o mesmo peso: a maior parte do que foi feito são estudos e bancada. Esta é uma estimativa ponderada pelo esforço (estimativa, não medição), atualizada a cada marco. Última atualização em 2026-12-02: V2 concluído; portões G1 e G8 verdes (2 dos 6 que o corte exige).',
+    head: ['Etapa', 'O que é', 'Feito', 'Parcela do esforço total'],
+    rows: [
+      ['0–1: Bancada e estudos', 'medir (harness, cenas, taxa de crash) e mapear o motor (engenharia reversa, sondagens)', '~85%', '~15%'],
+      ['2: Provas no VIctory', 'V1–V14: hooks, piso do jogo, oráculo, os primeiros passes que gravamos, memória e descritores, testados atrás de chaves', '~35%', '~25%'],
+      ['3: O núcleo (N0–N9)', 'o próprio motor nativo: recursos, descritores, gravador de comandos, barreiras e filas, migração, memória final', '0% (só especificações)', '~40%'],
+      ['4: Fidelidade e alcance', 'ray tracing nativo, recursos de PC (FSR, DLSS, geração de quadros, Reflex), perfis de 16 GB / 6 GB, a ferramenta do usuário', '0%', '~20%'],
+      ['Total', '', '~21%', '100%'],
+    ],
+  },
+
   simple: {
     hero: {
       eyebrow: 'Porto · port nativo · GPL-3.0',

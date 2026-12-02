@@ -1,6 +1,6 @@
 import type { Content, Lang } from '../content/types'
 import { links } from '../content'
-import { Card, EvidenceBadge, Inline, ProgressCard, Section } from './ui'
+import { Card, EffortSection, EvidenceBadge, Inline, ProgressCard, Section } from './ui'
 
 export function Simple({ c, lang, onAdvanced }: { c: Content; lang: Lang; onAdvanced: () => void }) {
   const game = lang === 'pt' ? 'jogo' : 'game'
@@ -140,8 +140,11 @@ export function Simple({ c, lang, onAdvanced }: { c: Content; lang: Lang; onAdva
         </div>
       </Section>
 
+      {/* Effort-weighted estimate, beside the task count */}
+      <EffortSection c={c} eyebrow="06" />
+
       {/* Recent decisions, in plain words */}
-      <Section eyebrow="06" title={s.decisions.title} intro={s.decisions.intro}>
+      <Section eyebrow="07" title={s.decisions.title} intro={s.decisions.intro}>
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {s.decisions.items.map((d) => (
             <Card key={d.id}>
@@ -154,7 +157,7 @@ export function Simple({ c, lang, onAdvanced }: { c: Content; lang: Lang; onAdva
       </Section>
 
       {/* Expectations + what it is not */}
-      <Section eyebrow="07" title={s.expect.title} intro={s.expect.intro}>
+      <Section eyebrow="08" title={s.expect.title} intro={s.expect.intro}>
         <div className="grid gap-4 lg:grid-cols-[1.4fr_1fr]">
           <Card>
             <ul className="space-y-4">
@@ -181,7 +184,7 @@ export function Simple({ c, lang, onAdvanced }: { c: Content; lang: Lang; onAdva
       </Section>
 
       {/* Help */}
-      <Section eyebrow="08" title={s.help.title} intro={s.help.intro}>
+      <Section eyebrow="09" title={s.help.title} intro={s.help.intro}>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {s.help.items.map((h) => (
             <Card key={h.title}>
@@ -212,7 +215,7 @@ export function Simple({ c, lang, onAdvanced }: { c: Content; lang: Lang; onAdva
       </Section>
 
       {/* FAQ */}
-      <Section eyebrow="09" title={s.faq.title}>
+      <Section eyebrow="10" title={s.faq.title}>
         <div className="grid gap-3 md:grid-cols-2">
           {s.faq.items.map((f) => (
             <details key={f.q} className="group rounded-2xl border border-line bg-panel p-5 open:border-accent/30">
