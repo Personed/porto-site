@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T00:37:50.258Z",
+  "syncedAt": "2026-12-02T02:02:55.958Z",
   "lastMerge": {
-    "at": "2026-12-02T00:37:48Z",
+    "at": "2026-12-02T02:02:38Z",
     "repo": "moesuito-dev/porto",
-    "number": 227,
-    "title": "docs(specs): N5's unsupported-runtime case is a failure path, not a floor",
-    "url": "https://github.com/moesuito-dev/porto/pull/227"
+    "number": 232,
+    "title": "E1 part 7: the manual driving window passes; G1 is green",
+    "url": "https://github.com/moesuito-dev/porto/pull/232"
   },
   "tasks": [
     {
@@ -1027,7 +1027,7 @@
     {
       "id": "G1",
       "name": "Hook coverage",
-      "state": "at risk: 5 of 5 automated, driving (manual) pending"
+      "state": "green"
     },
     {
       "id": "G2",
