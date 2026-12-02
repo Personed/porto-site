@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T15:15:20.601Z",
+  "syncedAt": "2026-12-02T15:21:24.758Z",
   "lastMerge": {
-    "at": "2026-12-02T15:15:12Z",
+    "at": "2026-12-02T15:20:57Z",
     "repo": "moesuito-dev/porto",
-    "number": 258,
-    "title": "measurement: machine G (@telleszin), first A/A pair accepted",
-    "url": "https://github.com/moesuito-dev/porto/pull/258"
+    "number": 260,
+    "title": "plan: task M16, translation-added barriers in multi-wave thread groups",
+    "url": "https://github.com/moesuito-dev/porto/pull/260"
   },
   "tasks": [
     {
@@ -186,6 +186,19 @@
       "gates": [],
       "feeds": [],
       "state": "done"
+    },
+    {
+      "id": "M16",
+      "title": "Translation-added barriers in multi-wave thread groups",
+      "track": "bench",
+      "stage": 0,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [
+        "G9"
+      ],
+      "state": "free"
     },
     {
       "id": "E1",
