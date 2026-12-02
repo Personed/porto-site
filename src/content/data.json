@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T18:04:32.745Z",
+  "syncedAt": "2026-12-02T21:09:12.173Z",
   "lastMerge": {
-    "at": "2026-12-02T18:01:42Z",
+    "at": "2026-12-02T21:09:06Z",
     "repo": "moesuito-dev/porto",
-    "number": 271,
-    "title": "docs: correct \"a flight of 0 lists\" after M17's stall-report reading",
-    "url": "https://github.com/moesuito-dev/porto/pull/271"
+    "number": 277,
+    "title": "V4 Outcome: progress for the gfx_flush_state groups E2a, E2c and E2e (victory-native#117, #120, #121 merged)",
+    "url": "https://github.com/moesuito-dev/porto/pull/277"
   },
   "tasks": [
     {
@@ -198,7 +198,7 @@
       "feeds": [
         "G9"
       ],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "M17",
@@ -211,7 +211,7 @@
       "feeds": [
         "G8"
       ],
-      "state": "open"
+      "state": "in-progress"
     },
     {
       "id": "E1",
