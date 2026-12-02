@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T02:02:55.958Z",
+  "syncedAt": "2026-12-02T02:13:50.831Z",
   "lastMerge": {
-    "at": "2026-12-02T02:02:38Z",
+    "at": "2026-12-02T02:13:47Z",
     "repo": "moesuito-dev/porto",
-    "number": 232,
-    "title": "E1 part 7: the manual driving window passes; G1 is green",
-    "url": "https://github.com/moesuito-dev/porto/pull/232"
+    "number": 233,
+    "title": "V2: Outcome (pass-through hooks); stability deferred to G3's checkpoint (#231)",
+    "url": "https://github.com/moesuito-dev/porto/pull/233"
   },
   "tasks": [
     {
@@ -565,7 +565,7 @@
       "title": "Pass-through hooks",
       "track": "poc",
       "stage": 2,
-      "status": "open",
+      "status": "done",
       "blockedBy": [
         "V1",
         "E1"
@@ -574,7 +574,7 @@
       "feeds": [
         "G3"
       ],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "V3",
@@ -599,8 +599,7 @@
       "stage": 2,
       "status": "open",
       "blockedBy": [
-        "V2",
-        "E2"
+        "V2"
       ],
       "gates": [],
       "feeds": [
