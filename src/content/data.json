@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T15:55:38.232Z",
+  "syncedAt": "2026-12-02T17:28:32.855Z",
   "lastMerge": {
-    "at": "2026-12-02T15:20:57Z",
+    "at": "2026-12-02T17:27:47Z",
     "repo": "moesuito-dev/porto",
-    "number": 260,
-    "title": "plan: task M16, translation-added barriers in multi-wave thread groups",
-    "url": "https://github.com/moesuito-dev/porto/pull/260"
+    "number": 267,
+    "title": "STATUS: G8 red under stream-ndi-parsec (porto#251)",
+    "url": "https://github.com/moesuito-dev/porto/pull/267"
   },
   "tasks": [
     {
@@ -1085,7 +1085,7 @@
     {
       "id": "G8",
       "name": "Bench stability",
-      "state": "green (watched)"
+      "state": "red under `stream-ndi-parsec`"
     },
     {
       "id": "G9",
