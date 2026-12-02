@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T09:43:39.258Z",
+  "syncedAt": "2026-12-02T11:14:07.370Z",
   "lastMerge": {
-    "at": "2026-12-02T09:29:10Z",
+    "at": "2026-12-02T11:13:52Z",
     "repo": "moesuito-dev/porto",
-    "number": 250,
-    "title": "ADR 0045: G4's law (busy time, validity, met / marginal / not shown, the condition), and E12f",
-    "url": "https://github.com/moesuito-dev/porto/pull/250"
+    "number": 252,
+    "title": "G7 restated on E16: sampler heap mirrored at the title's size, no slot rewritten in flight, two named checks",
+    "url": "https://github.com/moesuito-dev/porto/pull/252"
   },
   "tasks": [
     {
@@ -495,11 +495,11 @@
       "title": "Samplers and per-frame descriptor versions",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "E17",
