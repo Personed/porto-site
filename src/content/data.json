@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T03:41:04.153Z",
+  "syncedAt": "2026-12-02T03:58:55.885Z",
   "lastMerge": {
-    "at": "2026-12-02T03:37:14Z",
-    "repo": "moesuito-dev/porto",
-    "number": 241,
-    "title": "M11 done: fail loudly when the host wait fails (closes #86)",
-    "url": "https://github.com/moesuito-dev/porto/pull/241"
+    "at": "2026-12-02T03:58:58Z",
+    "repo": "moesuito-dev/victory-native",
+    "number": 113,
+    "title": "Multi-machine protocol: kind of row, pinned SHA, and the consolidator (porto ADR 0044)",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/113"
   },
   "tasks": [
     {
