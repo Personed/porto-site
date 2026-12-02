@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T03:58:55.885Z",
+  "syncedAt": "2026-12-02T04:05:07.416Z",
   "lastMerge": {
-    "at": "2026-12-02T03:58:58Z",
-    "repo": "moesuito-dev/victory-native",
-    "number": 113,
-    "title": "Multi-machine protocol: kind of row, pinned SHA, and the consolidator (porto ADR 0044)",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/113"
+    "at": "2026-12-02T04:05:09Z",
+    "repo": "moesuito-dev/porto",
+    "number": 243,
+    "title": "task.ps1: split -Files on commas, and read claim files with notes",
+    "url": "https://github.com/moesuito-dev/porto/pull/243"
   },
   "tasks": [
     {
