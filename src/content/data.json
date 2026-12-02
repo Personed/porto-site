@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T14:56:57.978Z",
+  "syncedAt": "2026-12-02T15:15:20.601Z",
   "lastMerge": {
-    "at": "2026-12-02T14:56:36Z",
+    "at": "2026-12-02T15:15:12Z",
     "repo": "moesuito-dev/porto",
-    "number": 257,
-    "title": "E12f: reserve large files per PR through a claim block; align the rule texts",
-    "url": "https://github.com/moesuito-dev/porto/pull/257"
+    "number": 258,
+    "title": "measurement: machine G (@telleszin), first A/A pair accepted",
+    "url": "https://github.com/moesuito-dev/porto/pull/258"
   },
   "tasks": [
     {
