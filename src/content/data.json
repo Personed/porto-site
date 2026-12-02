@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T21:09:12.173Z",
+  "syncedAt": "2026-12-02T21:28:56.709Z",
   "lastMerge": {
-    "at": "2026-12-02T21:09:06Z",
+    "at": "2026-12-02T21:28:54Z",
     "repo": "moesuito-dev/porto",
-    "number": 277,
-    "title": "V4 Outcome: progress for the gfx_flush_state groups E2a, E2c and E2e (victory-native#117, #120, #121 merged)",
-    "url": "https://github.com/moesuito-dev/porto/pull/277"
+    "number": 278,
+    "title": "M17: replan around the harness's borderless switch (the trigger decision, changes 9, 1, 3, 4)",
+    "url": "https://github.com/moesuito-dev/porto/pull/278"
   },
   "tasks": [
     {
