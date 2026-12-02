@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T07:54:08.339Z",
+  "syncedAt": "2026-12-02T09:13:28.418Z",
   "lastMerge": {
-    "at": "2026-12-02T07:53:49Z",
-    "repo": "moesuito-dev/porto",
-    "number": 246,
-    "title": "E12e: close the 16 GiB street study on the measured attribution limit",
-    "url": "https://github.com/moesuito-dev/porto/pull/246"
+    "at": "2026-12-02T08:55:08Z",
+    "repo": "moesuito-dev/victory-native",
+    "number": 114,
+    "title": "V4 PR 1: differential context oracle, framework and the compute flush on the graphics context (VICTORY_V4_ORACLE)",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/114"
   },
   "tasks": [
     {
@@ -382,13 +382,13 @@
       "title": "Memory probe: page pool live set",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [
         "G6"
       ],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "E12b",
