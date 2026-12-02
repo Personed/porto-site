@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T03:30:02.083Z",
+  "syncedAt": "2026-12-02T03:37:21.731Z",
   "lastMerge": {
-    "at": "2026-12-02T03:29:57Z",
+    "at": "2026-12-02T03:37:14Z",
     "repo": "moesuito-dev/porto",
-    "number": 239,
-    "title": "CONTRIBUTING: a step-by-step checklist for newcomers and their agents",
-    "url": "https://github.com/moesuito-dev/porto/pull/239"
+    "number": 241,
+    "title": "M11 done: fail loudly when the host wait fails (closes #86)",
+    "url": "https://github.com/moesuito-dev/porto/pull/241"
   },
   "tasks": [
     {
@@ -129,13 +129,13 @@
       "title": "Fail loudly when the host wait fails",
       "track": "bench",
       "stage": 0,
-      "status": "open",
+      "status": "done",
       "blockedBy": [
         "M10"
       ],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "M12",
