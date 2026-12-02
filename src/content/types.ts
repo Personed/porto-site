@@ -46,6 +46,7 @@ export interface Content {
     gateStates: Record<string, string>
     note: string
   }
+  effort: { title: string; intro: string; head: [string, string, string, string]; rows: [string, string, string, string][] }
   simple: {
     hero: { eyebrow: string; title: string; lead: string; ctaAdvanced: string; ctaDiscord: string; ctaYoutube: string }
     now: { title: string; intro: string; items: (Titled & { tag: string })[] }

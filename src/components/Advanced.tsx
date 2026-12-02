@@ -1,9 +1,9 @@
 import { useMemo, useState } from 'react'
 import type { Content, TaskState, Track } from '../content/types'
 import { countBy, gates as gateStates, stateOrder, tasks, trackOrder } from '../content'
-import { Card, EvidenceBadge, Inline, ProgressCard, Section, StateBadge } from './ui'
+import { Card, EffortSection, EvidenceBadge, Inline, ProgressCard, Section, StateBadge } from './ui'
 
-const nav: { id: string; key: keyof Content['advanced'] }[] = [
+const nav: { id: string; key: keyof Content['advanced'] | 'effort' }[] = [
   { id: 'state', key: 'state' },
   { id: 'approach', key: 'approach' },
   { id: 'architecture', key: 'architecture' },
@@ -13,6 +13,7 @@ const nav: { id: string; key: keyof Content['advanced'] }[] = [
   { id: 'gates', key: 'gates' },
   { id: 'path', key: 'path' },
   { id: 'tasks', key: 'tasks' },
+  { id: 'effort', key: 'effort' },
   { id: 'decisions', key: 'decisions' },
   { id: 'contribute', key: 'contribute' },
 ]
@@ -30,7 +31,7 @@ export function Advanced({ c }: { c: Content }) {
           <nav className="enter enter-3 mt-8 flex flex-wrap gap-2" aria-label={a.intro.title}>
             {nav.map((n) => (
               <a key={n.id} href={`#${n.id}`} className="rounded-full border border-line bg-panel px-3 py-1 text-xs text-ink-2 transition hover:border-accent/50 hover:text-ink">
-                {(a[n.key] as { title: string }).title}
+                {n.key === 'effort' ? c.effort.title : (a[n.key] as { title: string }).title}
               </a>
             ))}
           </nav>
@@ -203,6 +204,8 @@ export function Advanced({ c }: { c: Content }) {
         <ProgressCard c={c} />
         <TaskList c={c} />
       </Section>
+
+      <EffortSection c={c} id="effort" eyebrow="estimate" />
 
       <Section id="decisions" eyebrow="docs/adr" title={a.decisions.title} intro={a.decisions.intro}>
         <div className="grid gap-2 md:grid-cols-2">

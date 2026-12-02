@@ -149,3 +149,35 @@ export function ProgressCard({ c, compact = false }: { c: Content; compact?: boo
     </Card>
   )
 }
+
+/** The effort-weighted estimate: the intro above the table, then the stage table. Same style as the advanced tables. */
+export function EffortSection({ c, id, eyebrow }: { c: Content; id?: string; eyebrow?: string }) {
+  const e = c.effort
+  return (
+    <Section id={id} eyebrow={eyebrow} title={e.title} intro={e.intro}>
+      <Card className="overflow-x-auto p-0 sm:p-0">
+        <table className="w-full min-w-[40rem] text-left text-sm">
+          <thead>
+            <tr className="border-b border-line text-xs uppercase tracking-wide text-muted">
+              {e.head.map((h) => <th key={h} scope="col" className="px-5 py-3 font-medium">{h}</th>)}
+            </tr>
+          </thead>
+          <tbody>
+            {e.rows.map((r, i) => {
+              const total = i === e.rows.length - 1
+              return (
+                <tr key={r[0]} className={`border-b border-line-soft last:border-0 ${total ? 'font-semibold text-ink' : ''}`}>
+                  {r.map((cell, j) => (
+                    <td key={j} className={`px-5 py-3 align-top ${j === 0 ? 'text-ink' : 'text-ink-2'} ${j >= 2 ? 'num' : ''}`}>
+                      <Inline text={cell} />
+                    </td>
+                  ))}
+                </tr>
+              )
+            })}
+          </tbody>
+        </table>
+      </Card>
+    </Section>
+  )
+}
