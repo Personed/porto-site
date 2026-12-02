@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T17:54:07.430Z",
+  "syncedAt": "2026-12-02T17:59:15.013Z",
   "lastMerge": {
-    "at": "2026-12-02T17:53:50Z",
+    "at": "2026-12-02T17:56:06Z",
     "repo": "moesuito-dev/porto",
-    "number": 269,
-    "title": "M17: the boot stall under the stream condition (task, plan rows, G8's condition, machine A's card)",
-    "url": "https://github.com/moesuito-dev/porto/pull/269"
+    "number": 266,
+    "title": "re(E2f): engine context viewport and scissor (closes #219)",
+    "url": "https://github.com/moesuito-dev/porto/pull/266"
   },
   "tasks": [
     {
@@ -296,13 +296,13 @@
       "title": "Engine context: viewport and scissor (E2 group)",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [
         "G2"
       ],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "E3",
