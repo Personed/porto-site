@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T03:24:28.642Z",
+  "syncedAt": "2026-12-02T03:30:02.083Z",
   "lastMerge": {
-    "at": "2026-12-02T03:17:14Z",
+    "at": "2026-12-02T03:29:57Z",
     "repo": "moesuito-dev/porto",
-    "number": 238,
-    "title": "README: an effort-weighted estimate by stage",
-    "url": "https://github.com/moesuito-dev/porto/pull/238"
+    "number": 239,
+    "title": "CONTRIBUTING: a step-by-step checklist for newcomers and their agents",
+    "url": "https://github.com/moesuito-dev/porto/pull/239"
   },
   "tasks": [
     {
