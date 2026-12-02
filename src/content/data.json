@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T22:14:43.784Z",
+  "syncedAt": "2026-12-02T22:56:59.006Z",
   "lastMerge": {
-    "at": "2026-12-02T22:04:45Z",
-    "repo": "moesuito-dev/victory-native",
-    "number": 136,
-    "title": "harness: -WindowedKeepWait and -SwitchAfterSceneSec for M17 step 9, off by default (porto#268)",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/136"
+    "at": "2026-12-02T22:56:27Z",
+    "repo": "moesuito-dev/porto",
+    "number": 284,
+    "title": "ADR 0046: G8 is judged windowed under stream-ndi with an NDI floor; machine A's bench windowed; ADR 0032's \"0 lists\" wording",
+    "url": "https://github.com/moesuito-dev/porto/pull/284"
   },
   "tasks": [
     {
@@ -1122,7 +1122,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-02T22:14:43.781Z",
+    "generatedAt": "2026-12-02T22:56:59.003Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
