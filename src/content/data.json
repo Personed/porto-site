@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-03T10:34:38.849Z",
+  "syncedAt": "2026-12-03T13:07:30.532Z",
   "lastMerge": {
-    "at": "2026-12-03T10:33:52Z",
-    "repo": "moesuito-dev/victory-native",
-    "number": 154,
-    "title": "V7c-1 PR 3: the page pool's alias remapped onto our tiles, in the line (VICTORY_V7C1_REMAP, off; negative result)",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/154"
+    "at": "2026-12-03T13:06:47Z",
+    "repo": "moesuito-dev/porto",
+    "number": 308,
+    "title": "STATUS: G2 green in ADR 0046's cell (second battery)",
+    "url": "https://github.com/moesuito-dev/porto/pull/308"
   },
   "tasks": [
     {
@@ -1101,7 +1101,7 @@
     {
       "id": "G2",
       "name": "Context model",
-      "state": "in progress (first battery not green)"
+      "state": "green in ADR 0046's cell (windowed, `stream-ndi`)"
     },
     {
       "id": "G3",
@@ -1155,7 +1155,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-03T10:34:38.846Z",
+    "generatedAt": "2026-12-03T13:07:30.528Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
