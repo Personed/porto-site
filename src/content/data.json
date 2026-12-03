@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-03T13:07:30.532Z",
+  "syncedAt": "2026-12-03T13:20:47.964Z",
   "lastMerge": {
-    "at": "2026-12-03T13:06:47Z",
+    "at": "2026-12-03T13:20:14Z",
     "repo": "moesuito-dev/porto",
-    "number": 308,
-    "title": "STATUS: G2 green in ADR 0046's cell (second battery)",
-    "url": "https://github.com/moesuito-dev/porto/pull/308"
+    "number": 300,
+    "title": "V4 Outcome: done, every group in and G2 green (#305)",
+    "url": "https://github.com/moesuito-dev/porto/pull/300"
   },
   "tasks": [
     {
@@ -667,7 +667,7 @@
       "title": "Differential context oracle",
       "track": "poc",
       "stage": 2,
-      "status": "open",
+      "status": "done",
       "blockedBy": [
         "V2"
       ],
@@ -675,7 +675,7 @@
       "feeds": [
         "G2"
       ],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "V5",
@@ -1155,7 +1155,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-03T13:07:30.528Z",
+    "generatedAt": "2026-12-03T13:20:47.961Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1201,21 +1201,21 @@
       },
       {
         "rank": 5,
+        "login": "LightzzN0C0DE",
+        "avatar": "https://github.com/LightzzN0C0DE.png?size=96",
+        "points": 9,
+        "prs": 9,
+        "reviews": 0,
+        "firstMerge": "2026-12-01T21:19:43Z"
+      },
+      {
+        "rank": 6,
         "login": "7lokii",
         "avatar": "https://github.com/7lokii.png?size=96",
         "points": 8.5,
         "prs": 8,
         "reviews": 1,
         "firstMerge": "2026-12-01T00:00:03Z"
-      },
-      {
-        "rank": 6,
-        "login": "LightzzN0C0DE",
-        "avatar": "https://github.com/LightzzN0C0DE.png?size=96",
-        "points": 8,
-        "prs": 8,
-        "reviews": 0,
-        "firstMerge": "2026-12-01T21:19:43Z"
       },
       {
         "rank": 7,
@@ -1228,21 +1228,21 @@
       },
       {
         "rank": 8,
+        "login": "KidNamite",
+        "avatar": "https://github.com/KidNamite.png?size=96",
+        "points": 6.5,
+        "prs": 6,
+        "reviews": 1,
+        "firstMerge": "2026-12-01T19:19:14Z"
+      },
+      {
+        "rank": 9,
         "login": "Personed",
         "avatar": "https://github.com/Personed.png?size=96",
         "points": 6,
         "prs": 6,
         "reviews": 0,
         "firstMerge": "2026-11-30T00:32:47Z"
-      },
-      {
-        "rank": 9,
-        "login": "KidNamite",
-        "avatar": "https://github.com/KidNamite.png?size=96",
-        "points": 6,
-        "prs": 6,
-        "reviews": 0,
-        "firstMerge": "2026-12-01T19:19:14Z"
       },
       {
         "rank": 10,
