@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-03T21:16:36.637Z",
+  "syncedAt": "2026-12-03T21:39:52.082Z",
   "lastMerge": {
-    "at": "2026-12-03T21:13:46Z",
+    "at": "2026-12-03T21:17:06Z",
     "repo": "moesuito-dev/porto",
-    "number": 338,
-    "title": "docs(plan): read the 8 GB NVIDIA memory study against the plan (class A)",
-    "url": "https://github.com/moesuito-dev/porto/pull/338"
+    "number": 339,
+    "title": "docs(re): V6 recording note, after the V6 owner's comment",
+    "url": "https://github.com/moesuito-dev/porto/pull/339"
   },
   "tasks": [
     {
@@ -1166,7 +1166,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-03T21:16:36.634Z",
+    "generatedAt": "2026-12-03T21:39:52.079Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
