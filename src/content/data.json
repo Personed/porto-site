@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-03T09:29:05.832Z",
+  "syncedAt": "2026-12-03T10:08:56.189Z",
   "lastMerge": {
-    "at": "2026-12-03T09:28:15Z",
-    "repo": "moesuito-dev/victory-native",
-    "number": 150,
-    "title": "fix(victory-gpu): the heap-sync test asks its round as a submission does (#149)",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/150"
+    "at": "2026-12-03T10:08:02Z",
+    "repo": "moesuito-dev/porto",
+    "number": 304,
+    "title": "V7c-1: paused after PR 3, with its return trigger",
+    "url": "https://github.com/moesuito-dev/porto/pull/304"
   },
   "tasks": [
     {
@@ -748,7 +748,7 @@
       "feeds": [
         "G6"
       ],
-      "state": "in-progress"
+      "state": "blocked"
     },
     {
       "id": "V7c-2",
@@ -1155,7 +1155,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-03T09:29:05.829Z",
+    "generatedAt": "2026-12-03T10:08:56.186Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
