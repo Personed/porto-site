@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-03T22:12:14.275Z",
+  "syncedAt": "2026-12-03T22:26:27.212Z",
   "lastMerge": {
-    "at": "2026-12-03T22:09:01Z",
+    "at": "2026-12-03T22:24:36Z",
     "repo": "moesuito-dev/porto",
-    "number": 334,
-    "title": "docs(specs): add N9 final memory design spec (class A)",
-    "url": "https://github.com/moesuito-dev/porto/pull/334"
+    "number": 350,
+    "title": "adr(0041): accept, with the Windows 10 runtime question split into ADR 0047 (class A)",
+    "url": "https://github.com/moesuito-dev/porto/pull/350"
   },
   "tasks": [
     {
@@ -834,11 +834,11 @@
       "title": "Bring the DXR track into victory-native",
       "track": "poc",
       "stage": 2,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "V12",
@@ -847,12 +847,11 @@
       "stage": 2,
       "status": "open",
       "blockedBy": [
-        "V9",
-        "M5"
+        "V9"
       ],
       "gates": [],
       "feeds": [],
-      "state": "blocked"
+      "state": "free"
     },
     {
       "id": "V13",
@@ -887,9 +886,7 @@
       "track": "core",
       "stage": 3,
       "status": "open",
-      "blockedBy": [
-        "M13"
-      ],
+      "blockedBy": [],
       "gates": [
         "G1",
         "G2",
@@ -1166,7 +1163,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-03T22:12:14.272Z",
+    "generatedAt": "2026-12-03T22:26:27.209Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
