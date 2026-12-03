@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-02T23:51:15.161Z",
+  "syncedAt": "2026-12-03T02:51:03.784Z",
   "lastMerge": {
-    "at": "2026-12-02T23:50:43Z",
+    "at": "2026-12-03T02:50:13Z",
     "repo": "moesuito-dev/porto",
-    "number": 289,
-    "title": "STATUS: G8 green (watched) in ADR 0046's cell (porto#285)",
-    "url": "https://github.com/moesuito-dev/porto/pull/289"
+    "number": 297,
+    "title": "STATUS: G3 green in ADR 0046's cell (gate checkpoint 2)",
+    "url": "https://github.com/moesuito-dev/porto/pull/297"
   },
   "tasks": [
     {
@@ -794,7 +794,7 @@
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "V12",
@@ -1073,7 +1073,7 @@
     {
       "id": "G3",
       "name": "Stable hooks",
-      "state": "in progress"
+      "state": "green in ADR 0046's cell (windowed, `stream-ndi`)"
     },
     {
       "id": "G4",
@@ -1122,7 +1122,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-02T23:51:15.158Z",
+    "generatedAt": "2026-12-03T02:51:03.781Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1134,17 +1134,17 @@
         "rank": 1,
         "login": "jabur42",
         "avatar": "https://github.com/jabur42.png?size=96",
-        "points": 23,
+        "points": 23.5,
         "prs": 8,
-        "reviews": 30,
+        "reviews": 31,
         "firstMerge": "2026-11-30T21:44:51Z"
       },
       {
         "rank": 2,
         "login": "lucassoarescode",
         "avatar": "https://github.com/lucassoarescode.png?size=96",
-        "points": 22,
-        "prs": 22,
+        "points": 23,
+        "prs": 23,
         "reviews": 0,
         "firstMerge": "2026-11-30T20:21:34Z"
       },
