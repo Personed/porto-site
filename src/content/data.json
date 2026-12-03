@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-03T17:39:53.377Z",
+  "syncedAt": "2026-12-03T18:35:47.097Z",
   "lastMerge": {
-    "at": "2026-12-03T17:32:07Z",
+    "at": "2026-12-03T18:35:08Z",
     "repo": "moesuito-dev/porto",
-    "number": 325,
-    "title": "docs(specs): clarify N6 barrier boundary before N7 (class A)",
-    "url": "https://github.com/moesuito-dev/porto/pull/325"
+    "number": 328,
+    "title": "docs(specs): align N6 indirect note with current plan (class A)",
+    "url": "https://github.com/moesuito-dev/porto/pull/328"
   },
   "tasks": [
     {
@@ -1166,7 +1166,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-03T17:39:53.373Z",
+    "generatedAt": "2026-12-03T18:35:47.094Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1311,6 +1311,15 @@
       },
       {
         "rank": 16,
+        "login": "ZsharkZZ",
+        "avatar": "https://github.com/ZsharkZZ.png?size=96",
+        "points": 3,
+        "prs": 3,
+        "reviews": 0,
+        "firstMerge": "2026-12-03T17:32:07Z"
+      },
+      {
+        "rank": 17,
         "login": "contadetestes17-art",
         "avatar": "https://github.com/contadetestes17-art.png?size=96",
         "points": 1,
@@ -1319,7 +1328,7 @@
         "firstMerge": "2026-11-29T23:27:33Z"
       },
       {
-        "rank": 17,
+        "rank": 18,
         "login": "vjsl",
         "avatar": "https://github.com/vjsl.png?size=96",
         "points": 1,
@@ -1328,7 +1337,7 @@
         "firstMerge": "2026-12-01T05:02:18Z"
       },
       {
-        "rank": 18,
+        "rank": 19,
         "login": "Buno-o",
         "avatar": "https://github.com/Buno-o.png?size=96",
         "points": 1,
@@ -1337,7 +1346,7 @@
         "firstMerge": "2026-12-01T19:15:56Z"
       },
       {
-        "rank": 19,
+        "rank": 20,
         "login": "NiceFeatures",
         "avatar": "https://github.com/NiceFeatures.png?size=96",
         "points": 1,
@@ -1346,22 +1355,13 @@
         "firstMerge": "2026-12-03T04:03:11Z"
       },
       {
-        "rank": 20,
+        "rank": 21,
         "login": "GabrielAndrade419",
         "avatar": "https://github.com/GabrielAndrade419.png?size=96",
         "points": 1,
         "prs": 1,
         "reviews": 0,
         "firstMerge": "2026-12-03T14:21:24Z"
-      },
-      {
-        "rank": 21,
-        "login": "ZsharkZZ",
-        "avatar": "https://github.com/ZsharkZZ.png?size=96",
-        "points": 1,
-        "prs": 1,
-        "reviews": 0,
-        "firstMerge": "2026-12-03T17:32:07Z"
       }
     ]
   }
