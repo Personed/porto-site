@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-03T19:39:52.093Z",
+  "syncedAt": "2026-12-03T20:05:03.634Z",
   "lastMerge": {
-    "at": "2026-12-03T19:36:51Z",
-    "repo": "moesuito-dev/victory-native",
-    "number": 156,
-    "title": "V8 probe: table binds, Region 2 vs ring split, in-flight slots and G7(b) writes (VICTORY_V8_PROBE, off)",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/156"
+    "at": "2026-12-03T20:04:27Z",
+    "repo": "moesuito-dev/porto",
+    "number": 326,
+    "title": "docs(specs): define N11 native presentation and PC features (class A)",
+    "url": "https://github.com/moesuito-dev/porto/pull/326"
   },
   "tasks": [
     {
@@ -1166,7 +1166,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-03T19:39:52.090Z",
+    "generatedAt": "2026-12-03T20:05:03.630Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1266,21 +1266,21 @@
       },
       {
         "rank": 11,
+        "login": "mateuscolli",
+        "avatar": "https://github.com/mateuscolli.png?size=96",
+        "points": 7,
+        "prs": 7,
+        "reviews": 0,
+        "firstMerge": "2026-12-01T22:59:30Z"
+      },
+      {
+        "rank": 12,
         "login": "Personed",
         "avatar": "https://github.com/Personed.png?size=96",
         "points": 6,
         "prs": 6,
         "reviews": 0,
         "firstMerge": "2026-11-30T00:32:47Z"
-      },
-      {
-        "rank": 12,
-        "login": "mateuscolli",
-        "avatar": "https://github.com/mateuscolli.png?size=96",
-        "points": 6,
-        "prs": 6,
-        "reviews": 0,
-        "firstMerge": "2026-12-01T22:59:30Z"
       },
       {
         "rank": 13,
@@ -1362,6 +1362,15 @@
         "prs": 1,
         "reviews": 0,
         "firstMerge": "2026-12-03T14:21:24Z"
+      },
+      {
+        "rank": 22,
+        "login": "wagney",
+        "avatar": "https://github.com/wagney.png?size=96",
+        "points": 0.5,
+        "prs": 0,
+        "reviews": 1,
+        "firstMerge": null
       }
     ]
   }
