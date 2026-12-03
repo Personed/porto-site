@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-03T10:19:03.829Z",
+  "syncedAt": "2026-12-03T10:34:38.849Z",
   "lastMerge": {
-    "at": "2026-12-03T10:17:51Z",
+    "at": "2026-12-03T10:33:52Z",
     "repo": "moesuito-dev/victory-native",
-    "number": 153,
-    "title": "V4 oracle: one snapshot per report line (a lock around the checked counts and their read)",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/153"
+    "number": 154,
+    "title": "V7c-1 PR 3: the page pool's alias remapped onto our tiles, in the line (VICTORY_V7C1_REMAP, off; negative result)",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/154"
   },
   "tasks": [
     {
@@ -1155,7 +1155,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-03T10:19:03.826Z",
+    "generatedAt": "2026-12-03T10:34:38.846Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
