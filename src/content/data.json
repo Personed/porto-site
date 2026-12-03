@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-03T20:51:50.707Z",
+  "syncedAt": "2026-12-03T21:09:59.133Z",
   "lastMerge": {
-    "at": "2026-12-03T20:51:19Z",
+    "at": "2026-12-03T21:09:23Z",
     "repo": "moesuito-dev/porto",
-    "number": 336,
-    "title": "docs(specs): design the N0 cut, inventory snapshot, and rehearsal script (class A)",
-    "url": "https://github.com/moesuito-dev/porto/pull/336"
+    "number": 337,
+    "title": "docs(re): add V6 graphics pass recording note (class A)",
+    "url": "https://github.com/moesuito-dev/porto/pull/337"
   },
   "tasks": [
     {
@@ -718,7 +718,7 @@
       "feeds": [
         "G5"
       ],
-      "state": "blocked"
+      "state": "in-progress"
     },
     {
       "id": "V7a",
@@ -1166,7 +1166,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-03T20:51:50.704Z",
+    "generatedAt": "2026-12-03T21:09:59.130Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1239,21 +1239,21 @@
       },
       {
         "rank": 8,
+        "login": "Xurimga",
+        "avatar": "https://github.com/Xurimga.png?size=96",
+        "points": 9,
+        "prs": 9,
+        "reviews": 0,
+        "firstMerge": "2026-12-02T02:33:07Z"
+      },
+      {
+        "rank": 9,
         "login": "rafaelrabaco",
         "avatar": "https://github.com/rafaelrabaco.png?size=96",
         "points": 8.5,
         "prs": 8,
         "reviews": 1,
         "firstMerge": "2026-12-01T17:15:27Z"
-      },
-      {
-        "rank": 9,
-        "login": "Xurimga",
-        "avatar": "https://github.com/Xurimga.png?size=96",
-        "points": 8,
-        "prs": 8,
-        "reviews": 0,
-        "firstMerge": "2026-12-02T02:33:07Z"
       },
       {
         "rank": 10,
