@@ -92,10 +92,15 @@ const out = tasks
   })
   .sort((a, b) => order[a.track] - order[b.track] || a.id.localeCompare(b.id, 'en', { numeric: true }))
 
+// STATUS.md qualifies some states ("green in ADR 0046's cell"): the site shows the state itself.
+const gateState = (cell) => {
+  const s = cell.trim().replace(/\*/g, '')
+  return s.match(/^(green|red|at risk|in progress|not started)\b/)?.[1] ?? s
+}
 const gates = []
 for (const line of readFileSync(join(porto, 'docs/STATUS.md'), 'utf8').split(/\r?\n/)) {
   const m = line.match(/^\| ((?:G|R)\d) \| ([^|]+)\| ([^|]+)\|/)
-  if (m) gates.push({ id: m[1], name: m[2].trim(), state: m[3].trim().replace(/\*/g, '') })
+  if (m) gates.push({ id: m[1], name: m[2].trim(), state: gateState(m[3]) })
 }
 
 // Most recent merged PR across the public-facing repos; null when gh is unavailable.
