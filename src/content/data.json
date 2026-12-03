@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-03T20:11:05.306Z",
+  "syncedAt": "2026-12-03T20:17:18.459Z",
   "lastMerge": {
-    "at": "2026-12-03T20:04:27Z",
-    "repo": "moesuito-dev/porto",
-    "number": 326,
-    "title": "docs(specs): define N11 native presentation and PC features (class A)",
-    "url": "https://github.com/moesuito-dev/porto/pull/326"
+    "at": "2026-12-03T20:11:14Z",
+    "repo": "moesuito-dev/victory-native",
+    "number": 165,
+    "title": "M17 candidate (a): create title window borderless at monitor size (VICTORY_M17_BORDERLESS, off)",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/165"
   },
   "tasks": [
     {
@@ -1166,7 +1166,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-03T20:11:05.301Z",
+    "generatedAt": "2026-12-03T20:17:18.456Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1187,8 +1187,8 @@
         "rank": 2,
         "login": "lucassoarescode",
         "avatar": "https://github.com/lucassoarescode.png?size=96",
-        "points": 23,
-        "prs": 23,
+        "points": 24,
+        "prs": 24,
         "reviews": 0,
         "firstMerge": "2026-11-30T20:21:34Z"
       },
