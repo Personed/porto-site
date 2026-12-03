@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-03T07:43:07.572Z",
+  "syncedAt": "2026-12-03T09:29:05.832Z",
   "lastMerge": {
-    "at": "2026-12-03T07:40:08Z",
-    "repo": "moesuito-dev/porto",
-    "number": 301,
-    "title": "STATUS: G2 in progress, first battery not green (0 divergences)",
-    "url": "https://github.com/moesuito-dev/porto/pull/301"
+    "at": "2026-12-03T09:28:15Z",
+    "repo": "moesuito-dev/victory-native",
+    "number": 150,
+    "title": "fix(victory-gpu): the heap-sync test asks its round as a submission does (#149)",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/150"
   },
   "tasks": [
     {
@@ -1155,7 +1155,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-03T07:43:07.570Z",
+    "generatedAt": "2026-12-03T09:29:05.829Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1210,21 +1210,21 @@
       },
       {
         "rank": 6,
+        "login": "PedroHRamos",
+        "avatar": "https://github.com/PedroHRamos.png?size=96",
+        "points": 7.5,
+        "prs": 7,
+        "reviews": 1,
+        "firstMerge": "2026-12-01T18:49:22Z"
+      },
+      {
+        "rank": 7,
         "login": "LightzzN0C0DE",
         "avatar": "https://github.com/LightzzN0C0DE.png?size=96",
         "points": 7,
         "prs": 7,
         "reviews": 0,
         "firstMerge": "2026-12-01T21:19:43Z"
-      },
-      {
-        "rank": 7,
-        "login": "PedroHRamos",
-        "avatar": "https://github.com/PedroHRamos.png?size=96",
-        "points": 6.5,
-        "prs": 6,
-        "reviews": 1,
-        "firstMerge": "2026-12-01T18:49:22Z"
       },
       {
         "rank": 8,
