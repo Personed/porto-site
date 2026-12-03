@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="294" viewBox="0 0 820 294" role="img" aria-label="Porto progress: 44 of 84 tasks done (52%), as of porto f3ad607 · 2026-12-03">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="294" viewBox="0 0 820 294" role="img" aria-label="Porto progress: 44 of 84 tasks done (52%), as of porto 2923732 · 2026-12-03">
 <style>
   .t { fill: #1f2328; font: 600 15px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
   .s { fill: #59636e; font: 13px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
@@ -12,7 +12,7 @@
 <rect class="card" x="0.5" y="0.5" width="819" height="293" rx="12"/>
 <text class="big" x="24" y="46">52%</text>
 <text class="t" x="116" y="32">Porto progress</text>
-<text class="s" x="796" y="32" text-anchor="end">as of porto f3ad607 · 2026-12-03</text>
+<text class="s" x="796" y="32" text-anchor="end">as of porto 2923732 · 2026-12-03</text>
 <text class="s" x="116" y="51">44 of 84 tasks done · 14 in progress · 4 free to claim</text>
 <rect class="bg" x="24" y="68" width="772" height="16" rx="8"/>
 <clipPath id="bar"><rect x="24" y="68" width="772" height="16" rx="8"/></clipPath>
@@ -41,7 +41,7 @@
 <text class="s" x="796" y="228" text-anchor="end">0/15</text>
 <text class="s" x="24" y="266">Gates (1 of 12 green)</text>
 <rect x="214" y="252" width="40" height="20" rx="10" fill="#2da44e"><title>G1: green</title></rect><text class="g" x="234" y="266" text-anchor="middle">G1</text>
-<rect x="260" y="252" width="40" height="20" rx="10" fill="#8c959f"><title>G2: not started</title></rect><text class="g" x="280" y="266" text-anchor="middle">G2</text>
+<rect x="260" y="252" width="40" height="20" rx="10" fill="#8c959f"><title>G2: in progress** (first battery not green)</title></rect><text class="g" x="280" y="266" text-anchor="middle">G2</text>
 <rect x="306" y="252" width="40" height="20" rx="10" fill="#8c959f"><title>G3: green in ADR 0046's cell** (windowed, `stream-ndi`)</title></rect><text class="g" x="326" y="266" text-anchor="middle">G3</text>
 <rect x="352" y="252" width="40" height="20" rx="10" fill="#8c959f"><title>G4: green on machine A, at the upper bound</title></rect><text class="g" x="372" y="266" text-anchor="middle">G4</text>
 <rect x="398" y="252" width="40" height="20" rx="10" fill="#8c959f"><title>G5: not started</title></rect><text class="g" x="418" y="266" text-anchor="middle">G5</text>

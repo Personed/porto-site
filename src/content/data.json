@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-03T07:37:20.677Z",
+  "syncedAt": "2026-12-03T07:43:07.572Z",
   "lastMerge": {
-    "at": "2026-12-03T06:42:55Z",
-    "repo": "moesuito-dev/victory-native",
-    "number": 151,
-    "title": "OPTIMIZATION-LOG: V4's E2a, E2c, E2e and E2b runs were not on machine C",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/151"
+    "at": "2026-12-03T07:40:08Z",
+    "repo": "moesuito-dev/porto",
+    "number": 301,
+    "title": "STATUS: G2 in progress, first battery not green (0 divergences)",
+    "url": "https://github.com/moesuito-dev/porto/pull/301"
   },
   "tasks": [
     {
@@ -1101,7 +1101,7 @@
     {
       "id": "G2",
       "name": "Context model",
-      "state": "not started"
+      "state": "in progress (first battery not green)"
     },
     {
       "id": "G3",
@@ -1155,7 +1155,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-03T07:37:20.674Z",
+    "generatedAt": "2026-12-03T07:43:07.570Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
