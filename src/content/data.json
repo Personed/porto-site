@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-03T18:35:47.097Z",
+  "syncedAt": "2026-12-03T18:54:26.734Z",
   "lastMerge": {
-    "at": "2026-12-03T18:35:08Z",
+    "at": "2026-12-03T18:53:56Z",
     "repo": "moesuito-dev/porto",
-    "number": 328,
-    "title": "docs(specs): align N6 indirect note with current plan (class A)",
-    "url": "https://github.com/moesuito-dev/porto/pull/328"
+    "number": 330,
+    "title": "docs(specs): define N10 native ray tracing (class A)",
+    "url": "https://github.com/moesuito-dev/porto/pull/330"
   },
   "tasks": [
     {
@@ -626,7 +626,7 @@
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "V1",
@@ -1166,7 +1166,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-03T18:35:47.094Z",
+    "generatedAt": "2026-12-03T18:54:26.731Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1248,21 +1248,21 @@
       },
       {
         "rank": 9,
+        "login": "Xurimga",
+        "avatar": "https://github.com/Xurimga.png?size=96",
+        "points": 8,
+        "prs": 8,
+        "reviews": 0,
+        "firstMerge": "2026-12-02T02:33:07Z"
+      },
+      {
+        "rank": 10,
         "login": "PedroHRamos",
         "avatar": "https://github.com/PedroHRamos.png?size=96",
         "points": 7.5,
         "prs": 7,
         "reviews": 1,
         "firstMerge": "2026-12-01T18:49:22Z"
-      },
-      {
-        "rank": 10,
-        "login": "Xurimga",
-        "avatar": "https://github.com/Xurimga.png?size=96",
-        "points": 7,
-        "prs": 7,
-        "reviews": 0,
-        "firstMerge": "2026-12-02T02:33:07Z"
       },
       {
         "rank": 11,
