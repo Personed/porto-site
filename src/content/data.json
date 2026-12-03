@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-03T10:08:56.189Z",
+  "syncedAt": "2026-12-03T10:19:03.829Z",
   "lastMerge": {
-    "at": "2026-12-03T10:08:02Z",
-    "repo": "moesuito-dev/porto",
-    "number": 304,
-    "title": "V7c-1: paused after PR 3, with its return trigger",
-    "url": "https://github.com/moesuito-dev/porto/pull/304"
+    "at": "2026-12-03T10:17:51Z",
+    "repo": "moesuito-dev/victory-native",
+    "number": 153,
+    "title": "V4 oracle: one snapshot per report line (a lock around the checked counts and their read)",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/153"
   },
   "tasks": [
     {
@@ -1155,7 +1155,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-03T10:08:56.186Z",
+    "generatedAt": "2026-12-03T10:19:03.826Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1210,21 +1210,21 @@
       },
       {
         "rank": 6,
+        "login": "LightzzN0C0DE",
+        "avatar": "https://github.com/LightzzN0C0DE.png?size=96",
+        "points": 8,
+        "prs": 8,
+        "reviews": 0,
+        "firstMerge": "2026-12-01T21:19:43Z"
+      },
+      {
+        "rank": 7,
         "login": "PedroHRamos",
         "avatar": "https://github.com/PedroHRamos.png?size=96",
         "points": 7.5,
         "prs": 7,
         "reviews": 1,
         "firstMerge": "2026-12-01T18:49:22Z"
-      },
-      {
-        "rank": 7,
-        "login": "LightzzN0C0DE",
-        "avatar": "https://github.com/LightzzN0C0DE.png?size=96",
-        "points": 7,
-        "prs": 7,
-        "reviews": 0,
-        "firstMerge": "2026-12-01T21:19:43Z"
       },
       {
         "rank": 8,
