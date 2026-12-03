@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-03T20:33:48.123Z",
+  "syncedAt": "2026-12-03T20:39:45.116Z",
   "lastMerge": {
-    "at": "2026-12-03T20:31:37Z",
-    "repo": "moesuito-dev/porto",
-    "number": 331,
-    "title": "docs(specs): add N1 measurement in Porto design spec (class A)",
-    "url": "https://github.com/moesuito-dev/porto/pull/331"
+    "at": "2026-12-03T20:37:18Z",
+    "repo": "moesuito-dev/victory-native",
+    "number": 169,
+    "title": "Report told stalls by load arm",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/169"
   },
   "tasks": [
     {
@@ -1112,17 +1112,17 @@
     {
       "id": "G2",
       "name": "Context model",
-      "state": "green in ADR 0046's cell (windowed, `stream-ndi`)"
+      "state": "green"
     },
     {
       "id": "G3",
       "name": "Stable hooks",
-      "state": "green in ADR 0046's cell (windowed, `stream-ndi`)"
+      "state": "green"
     },
     {
       "id": "G4",
       "name": "Game floor",
-      "state": "green on machine A, at the upper bound"
+      "state": "green"
     },
     {
       "id": "G5",
@@ -1142,7 +1142,7 @@
     {
       "id": "G8",
       "name": "Bench stability",
-      "state": "green (watched) in ADR 0046's cell (windowed, `stream-ndi`); red under `stream-ndi-parsec` with the switch"
+      "state": "green"
     },
     {
       "id": "G9",
@@ -1166,7 +1166,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-03T20:33:48.120Z",
+    "generatedAt": "2026-12-03T20:39:45.113Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
