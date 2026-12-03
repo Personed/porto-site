@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-03T20:17:18.459Z",
+  "syncedAt": "2026-12-03T20:33:48.123Z",
   "lastMerge": {
-    "at": "2026-12-03T20:11:14Z",
-    "repo": "moesuito-dev/victory-native",
-    "number": 165,
-    "title": "M17 candidate (a): create title window borderless at monitor size (VICTORY_M17_BORDERLESS, off)",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/165"
+    "at": "2026-12-03T20:31:37Z",
+    "repo": "moesuito-dev/porto",
+    "number": 331,
+    "title": "docs(specs): add N1 measurement in Porto design spec (class A)",
+    "url": "https://github.com/moesuito-dev/porto/pull/331"
   },
   "tasks": [
     {
@@ -1166,7 +1166,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-03T20:17:18.456Z",
+    "generatedAt": "2026-12-03T20:33:48.120Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1320,6 +1320,15 @@
       },
       {
         "rank": 17,
+        "login": "GabrielAndrade419",
+        "avatar": "https://github.com/GabrielAndrade419.png?size=96",
+        "points": 2,
+        "prs": 2,
+        "reviews": 0,
+        "firstMerge": "2026-12-03T14:21:24Z"
+      },
+      {
+        "rank": 18,
         "login": "contadetestes17-art",
         "avatar": "https://github.com/contadetestes17-art.png?size=96",
         "points": 1,
@@ -1328,7 +1337,7 @@
         "firstMerge": "2026-11-29T23:27:33Z"
       },
       {
-        "rank": 18,
+        "rank": 19,
         "login": "vjsl",
         "avatar": "https://github.com/vjsl.png?size=96",
         "points": 1,
@@ -1337,7 +1346,7 @@
         "firstMerge": "2026-12-01T05:02:18Z"
       },
       {
-        "rank": 19,
+        "rank": 20,
         "login": "Buno-o",
         "avatar": "https://github.com/Buno-o.png?size=96",
         "points": 1,
@@ -1346,22 +1355,13 @@
         "firstMerge": "2026-12-01T19:15:56Z"
       },
       {
-        "rank": 20,
+        "rank": 21,
         "login": "NiceFeatures",
         "avatar": "https://github.com/NiceFeatures.png?size=96",
         "points": 1,
         "prs": 1,
         "reviews": 0,
         "firstMerge": "2026-12-03T04:03:11Z"
-      },
-      {
-        "rank": 21,
-        "login": "GabrielAndrade419",
-        "avatar": "https://github.com/GabrielAndrade419.png?size=96",
-        "points": 1,
-        "prs": 1,
-        "reviews": 0,
-        "firstMerge": "2026-12-03T14:21:24Z"
       },
       {
         "rank": 22,
