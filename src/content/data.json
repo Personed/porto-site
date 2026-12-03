@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-03T20:39:45.116Z",
+  "syncedAt": "2026-12-03T20:51:50.707Z",
   "lastMerge": {
-    "at": "2026-12-03T20:37:18Z",
-    "repo": "moesuito-dev/victory-native",
-    "number": 169,
-    "title": "Report told stalls by load arm",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/169"
+    "at": "2026-12-03T20:51:19Z",
+    "repo": "moesuito-dev/porto",
+    "number": 336,
+    "title": "docs(specs): design the N0 cut, inventory snapshot, and rehearsal script (class A)",
+    "url": "https://github.com/moesuito-dev/porto/pull/336"
   },
   "tasks": [
     {
@@ -1166,7 +1166,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-03T20:39:45.113Z",
+    "generatedAt": "2026-12-03T20:51:50.704Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
