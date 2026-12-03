@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-03T21:09:59.133Z",
+  "syncedAt": "2026-12-03T21:16:36.637Z",
   "lastMerge": {
-    "at": "2026-12-03T21:09:23Z",
+    "at": "2026-12-03T21:13:46Z",
     "repo": "moesuito-dev/porto",
-    "number": 337,
-    "title": "docs(re): add V6 graphics pass recording note (class A)",
-    "url": "https://github.com/moesuito-dev/porto/pull/337"
+    "number": 338,
+    "title": "docs(plan): read the 8 GB NVIDIA memory study against the plan (class A)",
+    "url": "https://github.com/moesuito-dev/porto/pull/338"
   },
   "tasks": [
     {
@@ -759,7 +759,7 @@
       "feeds": [
         "G6"
       ],
-      "state": "blocked"
+      "state": "in-progress"
     },
     {
       "id": "V7c-2",
@@ -1166,7 +1166,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-03T21:09:59.130Z",
+    "generatedAt": "2026-12-03T21:16:36.634Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
