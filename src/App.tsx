@@ -1,11 +1,81 @@
-import { useCallback, useEffect, useRef, useState, type KeyboardEvent } from 'react'
-import { content, lastMerge, links, syncedAt } from './content'
-import type { Lang } from './content/types'
+import { Suspense, lazy, startTransition, use, useCallback, useEffect, useRef, useState, type KeyboardEvent } from 'react'
+import { en, lastMerge, links, syncedAt } from './content'
+import type { Content, Lang } from './content/types'
 import { initialTab, isAdvancedSectionId, tabFromHash, tabIds, type Tab } from './content/sections'
-import { Advanced } from './components/Advanced'
-import { Ranking } from './components/Ranking'
 import { Simple } from './components/Simple'
+import { LoadErrorBoundary } from './components/LoadError'
 import { Inline } from './components/ui'
+
+// Loaders are shared so the idle prefetch warms exactly the chunks `lazy` wants.
+const loadAdvanced = () => import('./components/Advanced').then((m) => ({ default: m.Advanced }))
+const loadRanking = () => import('./components/Ranking').then((m) => ({ default: m.Ranking }))
+const Advanced = lazy(loadAdvanced)
+const Ranking = lazy(loadRanking)
+
+// English is part of the entry chunk. Portuguese is fetched only when it is
+// actually selected (or warmed by a hover/focus on the PT toggle), so an English
+// visit never downloads the Portuguese corpus. The module-level promise dedupes
+// both React StrictMode's double render and repeated language switches.
+let ptPromise: Promise<{ pt: Content }> | undefined
+const loadPt = () => (ptPromise ??= import('./content/pt'))
+const resetPt = () => {
+  ptPromise = undefined
+}
+
+function useContent(lang: Lang): Content {
+  // `use` is allowed to be conditional: it suspends the nearest boundary only
+  // when Portuguese was never loaded, and returns synchronously afterwards.
+  return lang === 'pt' ? use(loadPt()).pt : en
+}
+
+// Fallback shown while the PT chunk is in flight. Only a Portuguese cold load
+// suspends (EN is eager), so this never replaces an English page. The top bar,
+// header and footer keep their shape so the layout does not jump when the
+// content lands, and the status region is announced politely.
+function AppFallback() {
+  return (
+    <>
+      <div className="border-b border-line-soft bg-panel/60 text-xs text-muted">
+        <div className="wrap flex items-center py-2">
+          <span aria-hidden className="h-4 w-40 animate-pulse rounded bg-line/70 motion-reduce:animate-none" />
+        </div>
+      </div>
+
+      <header className="sticky top-0 z-40 border-b border-line-soft bg-void/85 md:backdrop-blur-md">
+        <div className="wrap flex h-16 items-center gap-2 sm:gap-6">
+          <span className="flex items-center gap-2.5 font-semibold tracking-tight text-ink">
+            <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="size-7" />
+            <span className="hidden sm:inline">Porto</span>
+          </span>
+          <span aria-hidden className="flex rounded-xl border border-line bg-panel p-1">
+            <span className="h-7 w-16 animate-pulse rounded-lg bg-line/70 motion-reduce:animate-none sm:w-28" />
+            <span className="ml-1 h-7 w-16 animate-pulse rounded-lg bg-line/40 motion-reduce:animate-none sm:w-28" />
+            <span className="ml-1 h-7 w-16 animate-pulse rounded-lg bg-line/40 motion-reduce:animate-none sm:w-28" />
+          </span>
+        </div>
+      </header>
+
+      <main id="content" className="wrap flex min-h-[50vh] items-center justify-center py-20">
+        <div role="status" aria-live="polite" aria-busy="true" className="flex items-center gap-3 text-sm text-muted">
+          <span aria-hidden className="size-6 animate-spin rounded-full border-2 border-line border-t-accent motion-reduce:animate-none" />
+          <span>Carregando…</span>
+        </div>
+      </main>
+
+      <footer className="border-t border-line-soft bg-panel/40">
+        <div className="wrap grid gap-6 py-10 text-sm text-muted md:grid-cols-[1.5fr_1fr]">
+          <div className="space-y-3">
+            <span className="flex items-center gap-2 font-semibold text-ink">
+              <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="size-5" /> Porto
+            </span>
+            <span aria-hidden className="block h-4 w-full max-w-xl animate-pulse rounded bg-line/40 motion-reduce:animate-none" />
+            <span aria-hidden className="block h-4 w-2/3 max-w-md animate-pulse rounded bg-line/30 motion-reduce:animate-none" />
+          </div>
+        </div>
+      </footer>
+    </>
+  )
+}
 
 function initialLang(): Lang {
   const q = new URLSearchParams(window.location.search).get('lang')
@@ -34,11 +104,40 @@ function formatDateTime(iso: string, lang: Lang) {
   }).format(new Date(iso))
 }
 
+function TabFallback({ lang }: { lang: Lang }) {
+  // Small fixed-height skeleton: no large shift when the real tab paints.
+  return (
+    <div role="status" aria-busy="true" aria-label={lang === 'pt' ? 'Carregando…' : 'Loading…'} className="wrap flex min-h-[50vh] items-center justify-center py-20">
+      <span aria-hidden className="size-6 animate-spin rounded-full border-2 border-line border-t-accent motion-reduce:animate-none" />
+    </div>
+  )
+}
+
 export default function App() {
+  // The Suspense boundary lives inside App so `main.tsx` keeps a plain render
+  // root; it only catches the PT content promise.
+  return (
+    <LoadErrorBoundary>
+      <Suspense fallback={<AppFallback />}>
+        <Page />
+      </Suspense>
+    </LoadErrorBoundary>
+  )
+}
+
+function Page() {
   const [tab, setTab] = useState<Tab>(initialTab)
   const [lang, setLang] = useState<Lang>(initialLang)
   const refs = useRef<Record<Tab, HTMLButtonElement | null>>({ simple: null, advanced: null, ranking: null })
-  const c = content[lang]
+  const c = useContent(lang)
+
+  // Warm PT when the pointer or keyboard focus reaches the PT toggle: the first
+  // real toggle is then instant, while an untouched EN page requests nothing.
+  const warmPt = useCallback(() => {
+    // A failed warm-up must not poison the click: forget it so the real
+    // selection starts a fresh request.
+    if (lang !== 'pt') void loadPt().catch(resetPt)
+  }, [lang])
 
   // A cold load on a section id (#state, #gates, ...) must render Advanced before scrolling:
   // the browser's own anchor scroll happens before React has rendered the section.
@@ -56,6 +155,33 @@ export default function App() {
     }
     window.addEventListener('hashchange', onHash)
     return () => window.removeEventListener('hashchange', onHash)
+  }, [])
+
+  // Warm Advanced and Ranking once the page is idle, so the first tab click does
+  // not wait on the network. Deliberately delayed: the initial view must not
+  // compete with it.
+  useEffect(() => {
+    let idleId: number | undefined
+    let timerId: number | undefined
+    let cancelled = false
+    const prefetch = () => {
+      if (cancelled) return
+      // A failed warm-up is harmless: `lazy` retries the import on click.
+      void loadAdvanced().catch(() => {})
+      void loadRanking().catch(() => {})
+    }
+    timerId = window.setTimeout(() => {
+      if ('requestIdleCallback' in window) {
+        idleId = window.requestIdleCallback(prefetch, { timeout: 2000 })
+      } else {
+        prefetch()
+      }
+    }, 1500)
+    return () => {
+      cancelled = true
+      if (timerId !== undefined) window.clearTimeout(timerId)
+      if (idleId !== undefined) window.cancelIdleCallback(idleId)
+    }
   }, [])
 
   useEffect(() => {
@@ -80,7 +206,9 @@ export default function App() {
   }, [])
 
   const selectLang = useCallback((next: Lang) => {
-    setLang(next)
+    // Keep the current page interactive until the PT chunk is ready, so the
+    // focused toggle is not unmounted by the Suspense fallback.
+    startTransition(() => setLang(next))
     // Write the language into the URL so a copied link keeps it; localStorage stays the default.
     const url = new URL(window.location.href)
     url.searchParams.set('lang', next)
@@ -128,7 +256,7 @@ export default function App() {
         </div>
       </div>
 
-      <header className="sticky top-0 z-40 border-b border-line-soft bg-void/85 backdrop-blur-md">
+      <header className="sticky top-0 z-40 border-b border-line-soft bg-void/85 md:backdrop-blur-md">
         <div className="wrap flex min-h-16 flex-wrap items-center gap-x-1.5 gap-y-2 py-2 min-[360px]:flex-nowrap sm:gap-x-6">
           <a href="./" aria-label={c.meta.home} onClick={(e) => { e.preventDefault(); select('simple') }} className="flex items-center gap-2.5 font-semibold tracking-tight text-ink">
             <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="size-7" />
@@ -163,6 +291,8 @@ export default function App() {
                 type="button"
                 aria-pressed={lang === l}
                 onClick={() => selectLang(l)}
+                onPointerEnter={l === 'pt' ? warmPt : undefined}
+                onFocus={l === 'pt' ? warmPt : undefined}
                 className={`rounded-md px-2 py-1.5 text-[11px] leading-4 font-semibold uppercase transition sm:px-2.5 sm:text-xs ${lang === l ? 'bg-line text-ink' : 'text-muted hover:text-ink'}`}
               >
                 {l}
@@ -174,13 +304,15 @@ export default function App() {
 
       <main id="content" tabIndex={-1}>
         <div role="tabpanel" id="panel" aria-labelledby={`tab-${tab}`} tabIndex={-1}>
-          {tab === 'simple' ? (
-            <Simple c={c} lang={lang} onAdvanced={() => select('advanced')} />
-          ) : tab === 'advanced' ? (
-            <Advanced c={c} />
-          ) : (
-            <Ranking c={c} lang={lang} />
-          )}
+          <Suspense fallback={<TabFallback lang={lang} />}>
+            {tab === 'simple' ? (
+              <Simple c={c} lang={lang} onAdvanced={() => select('advanced')} />
+            ) : tab === 'advanced' ? (
+              <Advanced c={c} />
+            ) : (
+              <Ranking c={c} lang={lang} />
+            )}
+          </Suspense>
         </div>
       </main>
 
