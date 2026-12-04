@@ -83,6 +83,7 @@ export function Card({ children, className = '', ...rest }: ComponentProps<'div'
 /** The plan's progress: stacked bar, per-track bars, gate pills. Same colours as the README card. */
 export function ProgressCard({ c, compact = false }: { c: Content; compact?: boolean }) {
   const n = countBy(tasks)
+  const shown = { ...n, free: n.free + openIssues } // the bar's widths stay shares of the task files
   const total = tasks.length
   const pct = total ? Math.round((100 * n.done) / total) : 0
   const wip = tasks.filter((t) => t.state === 'in-progress')
@@ -95,7 +96,7 @@ export function ProgressCard({ c, compact = false }: { c: Content; compact?: boo
           <div>
             <p className="text-sm font-semibold text-ink">{c.progress.title}</p>
             <p className="num text-sm text-muted">
-              {n.done} {c.progress.of} {total} {c.progress.tasks} · {n['in-progress']} {c.states['in-progress']} · {n.free + openIssues} {c.states.free}
+              {n.done} {c.progress.of} {total} {c.progress.tasks} · {n['in-progress']} {c.states['in-progress']} · {shown.free} {c.states.free}
             </p>
           </div>
         </div>
@@ -107,10 +108,10 @@ export function ProgressCard({ c, compact = false }: { c: Content; compact?: boo
         )}
       </div>
       <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-1.5 text-xs text-muted">
-        {stateOrder.filter((s) => n[s]).map((s) => (
+        {stateOrder.filter((s) => shown[s]).map((s) => (
           <li key={s} className="flex items-center gap-1.5">
             <span className="size-2.5 rounded-[3px]" style={{ background: stateColor[s] }} aria-hidden />
-            {c.states[s]} <span className="num font-medium text-ink-2">{n[s]}</span>
+            {c.states[s]} <span className="num font-medium text-ink-2">{shown[s]}</span>
           </li>
         ))}
       </ul>

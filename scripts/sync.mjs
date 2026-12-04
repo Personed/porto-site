@@ -77,7 +77,7 @@ let openIssues = null
 if (issues) {
   openIssues = [...issues.values()].filter((i) => {
     const labels = i.labels.map((l) => l.name)
-    return i.state === 'open' && i.assignees.length === 0 && labels.includes('ready') && labels.includes('help wanted') && !linked.has(i.number)
+    return liveState(i) === 'free' && labels.includes('ready') && labels.includes('help wanted') && !linked.has(i.number)
   }).length
 }
 
