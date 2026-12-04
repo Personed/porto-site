@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-04T04:46:18.844Z",
+  "syncedAt": "2026-12-04T05:02:58.001Z",
   "lastMerge": {
-    "at": "2026-12-04T04:39:44Z",
+    "at": "2026-12-04T05:02:19Z",
     "repo": "moesuito-dev/porto",
-    "number": 402,
-    "title": "E12c: record level-A outcome in task file",
-    "url": "https://github.com/moesuito-dev/porto/pull/402"
+    "number": 374,
+    "title": "docs(re): V6 pre-draw callback study for +0x1109bff (§5.4, #363)",
+    "url": "https://github.com/moesuito-dev/porto/pull/374"
   },
   "tasks": [
     {
@@ -718,7 +718,7 @@
       "feeds": [
         "G5"
       ],
-      "state": "blocked"
+      "state": "in-progress"
     },
     {
       "id": "V7a",
@@ -1163,7 +1163,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-04T04:46:18.841Z",
+    "generatedAt": "2026-12-04T05:02:57.998Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1457,7 +1457,7 @@
         "avatar": "https://github.com/OnlyMaybe2030.png?size=96",
         "points": 100.2,
         "prs": 12,
-        "reviews": 6,
+        "reviews": 7,
         "reviewPoints": 10,
         "firstMerge": "2026-11-30T04:48:46Z",
         "list": [
@@ -1749,7 +1749,7 @@
         "avatar": "https://github.com/KidNamite.png?size=96",
         "points": 71.2,
         "prs": 10,
-        "reviews": 13,
+        "reviews": 14,
         "reviewPoints": 17,
         "firstMerge": "2026-12-01T19:19:14Z",
         "list": [
@@ -2115,8 +2115,8 @@
         "rank": 10,
         "login": "mateuscolli",
         "avatar": "https://github.com/mateuscolli.png?size=96",
-        "points": 46.9,
-        "prs": 7,
+        "points": 47.9,
+        "prs": 8,
         "reviews": 0,
         "reviewPoints": 0,
         "firstMerge": "2026-12-01T22:59:30Z",
@@ -2176,6 +2176,14 @@
             "difficulty": 2,
             "evidence": 2,
             "total": 4
+          },
+          {
+            "repo": "porto",
+            "number": 396,
+            "size": 0,
+            "difficulty": null,
+            "evidence": null,
+            "total": 1
           }
         ]
       },
@@ -2183,8 +2191,8 @@
         "rank": 11,
         "login": "Personed",
         "avatar": "https://github.com/Personed.png?size=96",
-        "points": 43.4,
-        "prs": 9,
+        "points": 44.4,
+        "prs": 10,
         "reviews": 0,
         "reviewPoints": 0,
         "firstMerge": "2026-11-30T00:32:47Z",
@@ -2260,6 +2268,14 @@
             "difficulty": 1,
             "evidence": 1,
             "total": 1
+          },
+          {
+            "repo": "victory-native-prd",
+            "number": 7,
+            "size": 0,
+            "difficulty": null,
+            "evidence": null,
+            "total": 1
           }
         ]
       },
@@ -2267,9 +2283,9 @@
         "rank": 12,
         "login": "telleszin",
         "avatar": "https://github.com/telleszin.png?size=96",
-        "points": 38.9,
-        "prs": 5,
-        "reviews": 4,
+        "points": 39.9,
+        "prs": 6,
+        "reviews": 5,
         "reviewPoints": 10,
         "firstMerge": "2026-12-02T21:49:12Z",
         "list": [
@@ -2312,6 +2328,14 @@
             "difficulty": 2,
             "evidence": 1,
             "total": 3
+          },
+          {
+            "repo": "porto",
+            "number": 374,
+            "size": 0.1,
+            "difficulty": null,
+            "evidence": null,
+            "total": 1
           }
         ]
       },
@@ -2355,8 +2379,8 @@
         "rank": 14,
         "login": "PedroHRamos",
         "avatar": "https://github.com/PedroHRamos.png?size=96",
-        "points": 32.4,
-        "prs": 7,
+        "points": 33.4,
+        "prs": 8,
         "reviews": 1,
         "reviewPoints": 3,
         "firstMerge": "2026-12-01T18:49:22Z",
@@ -2407,6 +2431,14 @@
             "size": 0,
             "difficulty": 1,
             "evidence": 1,
+            "total": 1
+          },
+          {
+            "repo": "porto",
+            "number": 434,
+            "size": 0,
+            "difficulty": null,
+            "evidence": null,
             "total": 1
           },
           {
@@ -2621,7 +2653,7 @@
         "avatar": "https://github.com/robertoeb.png?size=96",
         "points": 7.5,
         "prs": 1,
-        "reviews": 2,
+        "reviews": 3,
         "reviewPoints": 2,
         "firstMerge": "2026-12-04T03:09:09Z",
         "list": [
