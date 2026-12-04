@@ -31,6 +31,8 @@ export interface Gate {
 export const tasks = data.tasks as Task[]
 export const gates = data.gates as Gate[]
 export const syncedAt = data.syncedAt
+/** Issues people can claim now that have no task file yet: they only add to the number of free tasks. */
+export const openIssues = (data as { openIssues?: number }).openIssues ?? 0
 
 export interface LastMerge {
   at: string

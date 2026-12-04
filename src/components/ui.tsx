@@ -1,6 +1,6 @@
 import { Fragment, type ComponentProps, type ReactNode } from 'react'
 import type { Content, Evidence, TaskState } from '../content/types'
-import { countBy, gates, stateOrder, tasks, trackOrder } from '../content'
+import { countBy, gates, openIssues, stateOrder, tasks, trackOrder } from '../content'
 
 /** Renders **bold** and `code` inside content strings. */
 export function Inline({ text }: { text: string }) {
@@ -95,7 +95,7 @@ export function ProgressCard({ c, compact = false }: { c: Content; compact?: boo
           <div>
             <p className="text-sm font-semibold text-ink">{c.progress.title}</p>
             <p className="num text-sm text-muted">
-              {n.done} {c.progress.of} {total} {c.progress.tasks} · {n['in-progress']} {c.states['in-progress']} · {n.free} {c.states.free}
+              {n.done} {c.progress.of} {total} {c.progress.tasks} · {n['in-progress']} {c.states['in-progress']} · {n.free + openIssues} {c.states.free}
             </p>
           </div>
         </div>

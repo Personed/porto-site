@@ -71,6 +71,16 @@ function liveState(issue) {
   return 'needs-maintainer'
 }
 
+// Open work without a task file yet (the issues people can claim now): a count only, never titles or links.
+const linked = new Set(tasks.map((t) => Number(t.issue)))
+let openIssues = null
+if (issues) {
+  openIssues = [...issues.values()].filter((i) => {
+    const labels = i.labels.map((l) => l.name)
+    return i.state === 'open' && i.assignees.length === 0 && labels.includes('ready') && labels.includes('help wanted') && !linked.has(i.number)
+  }).length
+}
+
 const order = { bench: 0, study: 1, poc: 2, core: 3 }
 const out = tasks
   .filter((t) => t.status !== 'dropped')
@@ -136,11 +146,18 @@ try {
   console.warn(`ranking not refreshed (${String(e.message ?? e).split(/\r?\n/)[0].slice(0, 200)}); ${ranking ? 'kept the previous one' : 'none yet'}`)
 }
 
-const data = { syncedAt: new Date().toISOString(), lastMerge, tasks: out, gates, ranking }
+if (openIssues === null) {
+  try {
+    openIssues = JSON.parse(readFileSync('src/content/data.json', 'utf8')).openIssues ?? 0
+  } catch {
+    openIssues = 0
+  }
+}
+const data = { syncedAt: new Date().toISOString(), lastMerge, openIssues, tasks: out, gates, ranking }
 // Refuse to publish broken data: a bad reference or state is a sync bug, not a page value.
 validateData(out, gates)
 writeFileSync('src/content/data.json', JSON.stringify(data, null, 2) + '\n')
 const count = (s) => out.filter((t) => t.state === s).length
 console.log(
-  `synced ${out.length} tasks (done ${count('done')}, in progress ${count('in-progress')}, free ${count('free')}, blocked ${count('blocked')}, needs maintainer ${count('needs-maintainer')}) and ${gates.length} gates`,
+  `synced ${out.length} tasks (done ${count('done')}, in progress ${count('in-progress')}, free ${count('free')}, blocked ${count('blocked')}, needs maintainer ${count('needs-maintainer')}) and ${gates.length} gates; ${openIssues} more open issues to claim`,
 )
