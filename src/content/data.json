@@ -1,10 +1,10 @@
 {
-  "syncedAt": "2026-12-04T05:27:26.777Z",
+  "syncedAt": "2026-12-04T05:34:53.701Z",
   "lastMerge": {
-    "at": "2026-12-04T05:10:13Z",
+    "at": "2026-12-04T05:27:26Z",
     "repo": "moesuito-dev/porto",
-    "number": 432,
-    "url": "https://github.com/moesuito-dev/porto/pull/432"
+    "number": 436,
+    "url": "https://github.com/moesuito-dev/porto/pull/436"
   },
   "tasks": [
     {
@@ -1163,7 +1163,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-04T05:27:26.776Z",
+    "generatedAt": "2026-12-04T05:34:53.699Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
