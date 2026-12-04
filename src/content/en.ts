@@ -151,7 +151,7 @@ export const en: Content = {
       items: [
         { tag: 'today', title: 'We use VIctory to measure and study', text: 'Everything you see on the stream runs on **VIctory**, the compatibility layer that imitates the console. We use it as our **test bench**: to measure the game, to understand how it works inside, and to try each idea behind a switch that is off by default.' },
         { tag: 'not yet', title: 'Porto\'s own engine: not started', text: 'The **Porto core**, our native engine, has **not started being written**. On purpose: first we prove, with numbers, that the idea holds.' },
-        { tag: 'next', title: 'It starts after the gates', text: 'The core only starts when a set of checks, the **gates**, turn green. Then comes **the cut**: Porto is born from a copy of what was proven in VIctory, and grows from there. There is **no date** for it: the data decides when.' },
+        { tag: 'next', title: 'It starts after the gates', text: 'The core only starts when a set of checks, the **gates**, turn green. The last one is the image: what our code draws must come out identical to the original. The cost is measured at every step and does not hold the start. Then comes **the cut**: Porto is born from a copy of what was proven in VIctory, and grows from there. There is **no date** for it: the data decides when.' },
       ],
     },
     analogy: {
@@ -343,7 +343,7 @@ export const en: Content = {
     },
     work: {
       title: 'How the work moves',
-      intro: 'Four tracks and five stages. The core only starts with gates G1–G5 and G8 green.',
+      intro: 'Four tracks and five stages. The core only starts with gates G1–G5 and G8 green; in G5, only the image decides.',
       tracks: [
         { prefix: 'E', name: 'Study', what: 'a closed question → a document or a counters-only probe', where: 'reverse engineering, and probes in `victory-native`' },
         { prefix: 'V', name: 'Proof of concept', what: 'a core idea tested in VIctory: does it start? does it break? what does it cost? what does it prove?', where: '`victory-native`, behind a switch that is off' },
@@ -354,7 +354,7 @@ export const en: Content = {
         { name: '0 · Bench (now)', what: 'local gates, the `fmt` decision, flaky tests, a portable harness, crash rate, build turns in the harness queue', ends: 'G8 measured and M1–M6 closed' },
         { name: '1 · Studies (now)', what: 'reverse engineering and probes (E1–E17, E19)', ends: 'each study by its own stop criterion' },
         { name: '2 · Proofs in VIctory (open)', what: 'hook engine → pass-through hooks → game floor and oracle → one native pass; memory and pacing in parallel', ends: 'G1–G5 + G8 green' },
-        { name: '3 · Core (not started)', what: 'the cut (N0): Porto is born from a `victory-native` SHA; native backend step by step', ends: 'a real 30 fps in the reference scene through the native backend' },
+        { name: '3 · Core (not started)', what: 'the cut (N0): Porto is born from a `victory-native` SHA; native backend step by step', ends: 'a real, stable 30 fps in every scene, through the native backend' },
         { name: '4 · Fidelity and reach', what: 'native ray tracing, PC features, 16/8 and 6 GB profiles, the user tool', ends: 'according to gates R1–R3' },
       ],
     },
@@ -367,13 +367,13 @@ export const en: Content = {
         { id: 'G2', name: 'Context model', criterion: 'differential oracle: 0 divergences draw by draw, 3×300 s per automated scene', ifFails: 'the diverging group stays pass-through' },
         { id: 'G3', name: 'Stable hooks', criterion: '12 loads + 3×300 s, crash rate (crashes plus averted crashes) not above the control, provisional while G8 is not green; fps within ±5%; hook cost measured', ifFails: 'review the relocator and the trampolines' },
         { id: 'G4', name: 'Game floor', criterion: 'list calls swallowed: ≤ 25 ms on the street and ≤ 33 ms in the dense scene (the balcony idle scene)', ifFails: 'the 30 fps target is revisited before any core code' },
-        { id: 'G5', name: 'One pass end to end', criterion: 'one compute and one graphics pass recorded by us; pixel difference below the threshold; extrapolated cost < 33 ms', ifFails: 'stop at memory + descriptors and re-evaluate the command core' },
+        { id: 'G5', name: 'One pass end to end', criterion: 'one compute and one graphics pass recorded by us, identical to the original; the cost is measured apart and does not hold the cut', ifFails: 'stop at memory + descriptors and re-evaluate the command core' },
         { id: 'G6', name: 'Memory', criterion: 'private RAM before and after; 0 CPU touches on retired pages in the 5 automated scenes and a save/load/die/switch-character cycle (a manual driving window for the final green); 20 min soak without device removed', ifFails: 'the pool goes back to the old path with a warning' },
         { id: 'G7', name: 'Descriptors', criterion: 'F3.2 closed without gain; mirror design per source record, versioned per frame in flight, deduplicated samplers, checked against the oracle', ifFails: 'the core designs descriptors from scratch' },
         { id: 'G8', name: 'Bench stability', criterion: 'load crashes plus averted crashes ≤ 1 in 20 loads on the control; measured under the stream condition and published under the clean one too', ifFails: 'no proof is promoted; the crash becomes the main front' },
-        { id: 'G9', name: 'Second vendor', criterion: 'G3 and G5 repeated on machine B (NVIDIA)', ifFails: 'the vendor problem becomes a task before N4' },
+        { id: 'G9', name: 'Second vendor', criterion: 'G3 and G5 (the image) repeated on machine B (NVIDIA)', ifFails: 'the vendor problem becomes a task before N4' },
       ],
-      rule: 'The core starts with **G1–G5 and G8** green. G6, G7 and G9 may close in parallel with the start of the core.',
+      rule: 'The core starts with **G1–G5 and G8** green; G5 is the image, and the cost does not hold the start. Parts of the engine that do not run in the game yet can be written now. G6, G7 and G9 may close in parallel with the start of the core.',
     },
     path: {
       title: 'Critical path',

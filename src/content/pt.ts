@@ -152,7 +152,7 @@ export const pt: Content = {
       items: [
         { tag: 'hoje', title: 'Usamos o VIctory para medir e estudar', text: 'Tudo o que aparece na live roda no **VIctory**, a camada de compatibilidade que imita o console. Ele é a nossa **bancada de testes**: serve para medir o jogo, entender como ele funciona por dentro e testar cada ideia atrás de uma chave desligada por padrão.' },
         { tag: 'ainda não', title: 'O motor próprio do Porto: não começou', text: 'O **núcleo do Porto**, o nosso motor nativo, **ainda não começou a ser escrito**. De propósito: primeiro a gente prova, com números, que a ideia se sustenta.' },
-        { tag: 'depois', title: 'Ele começa depois dos portões', text: 'O núcleo só começa quando um conjunto de verificações, os **portões**, ficar verde. Aí vem **o corte**: o Porto nasce de uma cópia do que foi provado no VIctory e cresce a partir dali. **Não tem data**: quem decide quando são os dados.' },
+        { tag: 'depois', title: 'Ele começa depois dos portões', text: 'O núcleo só começa quando um conjunto de verificações, os **portões**, ficar verde. O último é a imagem: o que o nosso código desenha tem que sair idêntico ao original. O custo é medido a cada passo e não segura o começo. Aí vem **o corte**: o Porto nasce de uma cópia do que foi provado no VIctory e cresce a partir dali. **Não tem data**: quem decide quando são os dados.' },
       ],
     },
     analogy: {
@@ -344,7 +344,7 @@ export const pt: Content = {
     },
     work: {
       title: 'Como o trabalho anda',
-      intro: 'Quatro trilhas e cinco estágios. O núcleo só começa com os portões G1–G5 e G8 verdes.',
+      intro: 'Quatro trilhas e cinco estágios. O núcleo só começa com os portões G1–G5 e G8 verdes; no G5, só a imagem decide.',
       tracks: [
         { prefix: 'E', name: 'Estudo', what: 'uma pergunta fechada → um documento ou uma sonda que só conta', where: 'engenharia reversa e sondas no `victory-native`' },
         { prefix: 'V', name: 'Prova de conceito', what: 'uma ideia do núcleo testada no VIctory: liga? quebra? quanto custa? o que prova?', where: '`victory-native`, atrás de uma chave desligada' },
@@ -355,7 +355,7 @@ export const pt: Content = {
         { name: '0 · Bancada (agora)', what: 'gates locais, decisão de `fmt`, testes instáveis, harness portável, taxa de crash, turnos de build na fila do harness', ends: 'G8 medido e M1–M6 fechadas' },
         { name: '1 · Estudos (agora)', what: 'engenharia reversa e sondas (E1–E17, E19)', ends: 'cada estudo pelo seu critério de parada' },
         { name: '2 · Provas no VIctory (aberto)', what: 'motor de ganchos → ganchos pass-through → piso do jogo e oráculo → um passe nativo; memória e ritmo em paralelo', ends: 'G1–G5 + G8 verdes' },
-        { name: '3 · Núcleo (não começou)', what: 'o corte (N0): o Porto nasce de um SHA do `victory-native`; backend nativo passo a passo', ends: '30 fps reais na cena de referência pelo backend nativo' },
+        { name: '3 · Núcleo (não começou)', what: 'o corte (N0): o Porto nasce de um SHA do `victory-native`; backend nativo passo a passo', ends: '30 fps reais e estáveis em todas as cenas, pelo backend nativo' },
         { name: '4 · Fidelidade e alcance', what: 'ray tracing nativo, recursos de PC, perfis 16/8 e 6 GB, a ferramenta do usuário', ends: 'segundo os portões R1–R3' },
       ],
     },
@@ -368,13 +368,13 @@ export const pt: Content = {
         { id: 'G2', name: 'Modelo do contexto', criterion: 'oráculo diferencial: 0 divergências draw a draw, 3×300 s por cena automática', ifFails: 'o grupo que diverge fica pass-through' },
         { id: 'G3', name: 'Ganchos estáveis', criterion: '12 carregamentos + 3×300 s, taxa de crash (crashes mais crashes evitados) não maior que a do controle, provisória enquanto G8 não estiver verde; fps ±5%; custo dos ganchos medido', ifFails: 'revisar relocador e trampolins' },
         { id: 'G4', name: 'Piso do jogo', criterion: 'chamadas de lista engolidas: ≤ 25 ms na rua e ≤ 33 ms na cena densa (a cena parada da varanda)', ifFails: 'a meta de 30 fps é revista antes de qualquer código do núcleo' },
-        { id: 'G5', name: 'Um passe de ponta a ponta', criterion: 'um passe de compute e um gráfico gravados por nós; diferença de pixel abaixo do limiar; custo extrapolado < 33 ms', ifFails: 'parar em memória + descritores e reavaliar o núcleo de comandos' },
+        { id: 'G5', name: 'Um passe de ponta a ponta', criterion: 'um passe de compute e um gráfico gravados por nós, idênticos ao original; o custo é medido à parte e não segura o corte', ifFails: 'parar em memória + descritores e reavaliar o núcleo de comandos' },
         { id: 'G6', name: 'Memória', criterion: 'RAM privada antes e depois; 0 toques da CPU nas páginas retiradas nas 5 cenas automáticas e num ciclo de salvar/carregar/morrer/trocar de personagem (uma janela manual dirigindo para o verde final); soak de 20 min sem device removed', ifFails: 'o pool volta ao caminho antigo com aviso' },
         { id: 'G7', name: 'Descritores', criterion: 'F3.2 fechado sem ganho; desenho do espelho por registro de origem, versionado por quadro em voo, samplers deduplicados, conferido com o oráculo', ifFails: 'o núcleo desenha descritores do zero' },
         { id: 'G8', name: 'Estabilidade da bancada', criterion: 'crashes no carregamento mais crashes evitados ≤ 1 em 20 no controle; medido na condição de live e publicado também na condição limpa', ifFails: 'nenhuma prova é promovida; o crash vira a frente principal' },
-        { id: 'G9', name: 'Segundo fabricante', criterion: 'G3 e G5 repetidos na máquina B (NVIDIA)', ifFails: 'o problema do fabricante vira tarefa antes do N4' },
+        { id: 'G9', name: 'Segundo fabricante', criterion: 'G3 e G5 (a imagem) repetidos na máquina B (NVIDIA)', ifFails: 'o problema do fabricante vira tarefa antes do N4' },
       ],
-      rule: 'O núcleo começa com **G1–G5 e G8** verdes. G6, G7 e G9 podem fechar em paralelo com o início do núcleo.',
+      rule: 'O núcleo começa com **G1–G5 e G8** verdes; o G5 é a imagem, e o custo não segura o começo. Partes do motor que ainda não rodam no jogo já podem ser escritas. G6, G7 e G9 podem fechar em paralelo com o início do núcleo.',
     },
     path: {
       title: 'Caminho crítico',
