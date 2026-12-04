@@ -31,8 +31,6 @@ export interface Gate {
 export const tasks = data.tasks as Task[]
 export const gates = data.gates as Gate[]
 export const syncedAt = data.syncedAt
-/** Issues people can claim now that have no task file yet: they only add to the number of free tasks. */
-export const openIssues = (data as { openIssues?: number }).openIssues ?? 0
 
 export interface LastMerge {
   at: string
@@ -53,6 +51,13 @@ export function countBy(list: Task[]) {
   }
   return n
 }
+
+const storedCounts = (data as { trackCounts?: Record<Track, Partial<Record<TaskState, number>>> }).trackCounts
+/** The progress card's numbers: the issues of each track, by state (scripts/track-counts.mjs). Older data: the task files. */
+export const trackCounts = Object.fromEntries(
+  trackOrder.map((t) => [t, { ...countBy([]), ...(storedCounts?.[t] ?? countBy(tasks.filter((x) => x.track === t))) }]),
+) as Record<Track, Record<TaskState, number>>
+export const sum = (n: Record<TaskState, number>) => stateOrder.reduce((total, s) => total + n[s], 0)
 
 // Contributor ranking, computed by scripts/sync.mjs (scripts/ranking.mjs). Only public logins and avatar URLs.
 export interface RankedPr {

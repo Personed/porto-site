@@ -1,6 +1,6 @@
 import { Fragment, type ComponentProps, type ReactNode } from 'react'
 import type { Content, Evidence, TaskState } from '../content/types'
-import { countBy, gates, openIssues, stateOrder, tasks, trackOrder } from '../content'
+import { gates, stateOrder, sum, tasks, trackCounts, trackOrder } from '../content'
 
 /** Renders **bold** and `code` inside content strings. */
 export function Inline({ text }: { text: string }) {
@@ -82,9 +82,8 @@ export function Card({ children, className = '', ...rest }: ComponentProps<'div'
 
 /** The plan's progress: stacked bar, per-track bars, gate pills. Same colours as the README card. */
 export function ProgressCard({ c, compact = false }: { c: Content; compact?: boolean }) {
-  const n = countBy(tasks)
-  const shown = { ...n, free: n.free + openIssues } // the bar's widths stay shares of the task files
-  const total = tasks.length
+  const n = Object.fromEntries(stateOrder.map((s) => [s, trackOrder.reduce((a, t) => a + trackCounts[t][s], 0)])) as Record<TaskState, number>
+  const total = sum(n)
   const pct = total ? Math.round((100 * n.done) / total) : 0
   const wip = tasks.filter((t) => t.state === 'in-progress')
   const green = gates.filter((g) => g.state === 'green').length
@@ -96,7 +95,7 @@ export function ProgressCard({ c, compact = false }: { c: Content; compact?: boo
           <div>
             <p className="text-sm font-semibold text-ink">{c.progress.title}</p>
             <p className="num text-sm text-muted">
-              {n.done} {c.progress.of} {total} {c.progress.tasks} · {n['in-progress']} {c.states['in-progress']} · {shown.free} {c.states.free}
+              {n.done} {c.progress.of} {total} {c.progress.tasks} · {n['in-progress']} {c.states['in-progress']} · {n.free} {c.states.free}
             </p>
           </div>
         </div>
@@ -108,10 +107,10 @@ export function ProgressCard({ c, compact = false }: { c: Content; compact?: boo
         )}
       </div>
       <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-1.5 text-xs text-muted">
-        {stateOrder.filter((s) => shown[s]).map((s) => (
+        {stateOrder.filter((s) => n[s]).map((s) => (
           <li key={s} className="flex items-center gap-1.5">
             <span className="size-2.5 rounded-[3px]" style={{ background: stateColor[s] }} aria-hidden />
-            {c.states[s]} <span className="num font-medium text-ink-2">{shown[s]}</span>
+            {c.states[s]} <span className="num font-medium text-ink-2">{n[s]}</span>
           </li>
         ))}
       </ul>
@@ -119,16 +118,16 @@ export function ProgressCard({ c, compact = false }: { c: Content; compact?: boo
       {!compact && (
         <div className="mt-6 grid gap-3">
           {trackOrder.map((tr) => {
-            const list = tasks.filter((t) => t.track === tr)
-            const tn = countBy(list)
+            const tn = trackCounts[tr]
+            const all = sum(tn)
             return (
               <div key={tr} className="grid grid-cols-[minmax(0,10rem)_1fr_auto] items-center gap-3 text-sm sm:grid-cols-[13rem_1fr_3.5rem]">
                 <span className="truncate text-muted">{c.tracks[tr]}</span>
                 <div className="flex h-2 overflow-hidden rounded-full bg-line">
-                  <div style={{ width: `${list.length ? (100 * tn.done) / list.length : 0}%`, background: stateColor.done }} />
-                  <div style={{ width: `${list.length ? (100 * tn['in-progress']) / list.length : 0}%`, background: stateColor['in-progress'] }} />
+                  <div style={{ width: `${all ? (100 * tn.done) / all : 0}%`, background: stateColor.done }} />
+                  <div style={{ width: `${all ? (100 * tn['in-progress']) / all : 0}%`, background: stateColor['in-progress'] }} />
                 </div>
-                <span className="num text-right text-ink-2">{tn.done}/{list.length}</span>
+                <span className="num text-right text-ink-2">{tn.done}/{all}</span>
               </div>
             )
           })}
