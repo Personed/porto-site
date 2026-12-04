@@ -1,10 +1,10 @@
 {
-  "syncedAt": "2026-12-04T11:29:47.888Z",
+  "syncedAt": "2026-12-04T12:29:47.838Z",
   "lastMerge": {
-    "at": "2026-12-04T11:27:52Z",
+    "at": "2026-12-04T12:02:10Z",
     "repo": "moesuito-dev/victory-native",
-    "number": 184,
-    "url": "https://github.com/moesuito-dev/victory-native/pull/184"
+    "number": 185,
+    "url": "https://github.com/moesuito-dev/victory-native/pull/185"
   },
   "tasks": [
     {
@@ -1163,7 +1163,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-04T11:29:47.886Z",
+    "generatedAt": "2026-12-04T12:29:47.836Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1177,7 +1177,7 @@
         "avatar": "https://github.com/lucassoarescode.png?size=96",
         "points": 132.4,
         "prs": 24,
-        "reviews": 0,
+        "reviews": 1,
         "reviewPoints": 0,
         "firstMerge": "2026-11-30T20:21:34Z",
         "list": [
@@ -1379,8 +1379,8 @@
         "rank": 2,
         "login": "LightzzN0C0DE",
         "avatar": "https://github.com/LightzzN0C0DE.png?size=96",
-        "points": 113.7,
-        "prs": 15,
+        "points": 115.6,
+        "prs": 16,
         "reviews": 0,
         "reviewPoints": 0,
         "firstMerge": "2026-12-01T21:19:43Z",
@@ -1488,6 +1488,14 @@
             "difficulty": 2,
             "evidence": 1,
             "total": 3
+          },
+          {
+            "repo": "victory-native",
+            "number": 185,
+            "size": 1.9,
+            "difficulty": null,
+            "evidence": null,
+            "total": 1.9
           },
           {
             "repo": "porto",
