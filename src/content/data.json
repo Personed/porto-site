@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-04T00:26:09.818Z",
+  "syncedAt": "2026-12-04T01:26:10.218Z",
   "lastMerge": {
-    "at": "2026-12-04T00:07:02Z",
-    "repo": "moesuito-dev/porto",
-    "number": 355,
-    "title": "docs: what limits the game, at the top of every entry document",
-    "url": "https://github.com/moesuito-dev/porto/pull/355"
+    "at": "2026-12-04T01:19:25Z",
+    "repo": "moesuito-dev/victory-native",
+    "number": 171,
+    "title": "V5 part 1: AE-clear call-site hook and exact same-list compare (VICTORY_V5_PASS, off) [draft]",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/171"
   },
   "tasks": [
     {
@@ -1163,7 +1163,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-04T00:26:09.814Z",
+    "generatedAt": "2026-12-04T01:26:10.215Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1281,6 +1281,15 @@
       },
       {
         "rank": 13,
+        "login": "telleszin",
+        "avatar": "https://github.com/telleszin.png?size=96",
+        "points": 5,
+        "prs": 4,
+        "reviews": 2,
+        "firstMerge": "2026-12-02T21:49:12Z"
+      },
+      {
+        "rank": 14,
         "login": "ZsharkZZ",
         "avatar": "https://github.com/ZsharkZZ.png?size=96",
         "points": 5,
@@ -1289,7 +1298,7 @@
         "firstMerge": "2026-12-03T17:32:07Z"
       },
       {
-        "rank": 14,
+        "rank": 15,
         "login": "edoardu",
         "avatar": "https://github.com/edoardu.png?size=96",
         "points": 4,
@@ -1298,7 +1307,7 @@
         "firstMerge": "2026-12-01T00:36:58Z"
       },
       {
-        "rank": 15,
+        "rank": 16,
         "login": "mathz11",
         "avatar": "https://github.com/mathz11.png?size=96",
         "points": 4,
@@ -1307,16 +1316,16 @@
         "firstMerge": "2026-12-01T00:55:53Z"
       },
       {
-        "rank": 16,
-        "login": "telleszin",
-        "avatar": "https://github.com/telleszin.png?size=96",
-        "points": 3.5,
-        "prs": 3,
-        "reviews": 1,
-        "firstMerge": "2026-12-02T21:49:12Z"
+        "rank": 17,
+        "login": "NiceFeatures",
+        "avatar": "https://github.com/NiceFeatures.png?size=96",
+        "points": 2,
+        "prs": 2,
+        "reviews": 0,
+        "firstMerge": "2026-12-03T04:03:11Z"
       },
       {
-        "rank": 17,
+        "rank": 18,
         "login": "GabrielAndrade419",
         "avatar": "https://github.com/GabrielAndrade419.png?size=96",
         "points": 2,
@@ -1325,7 +1334,7 @@
         "firstMerge": "2026-12-03T14:21:24Z"
       },
       {
-        "rank": 18,
+        "rank": 19,
         "login": "contadetestes17-art",
         "avatar": "https://github.com/contadetestes17-art.png?size=96",
         "points": 1,
@@ -1334,7 +1343,7 @@
         "firstMerge": "2026-11-29T23:27:33Z"
       },
       {
-        "rank": 19,
+        "rank": 20,
         "login": "vjsl",
         "avatar": "https://github.com/vjsl.png?size=96",
         "points": 1,
@@ -1343,22 +1352,13 @@
         "firstMerge": "2026-12-01T05:02:18Z"
       },
       {
-        "rank": 20,
+        "rank": 21,
         "login": "Buno-o",
         "avatar": "https://github.com/Buno-o.png?size=96",
         "points": 1,
         "prs": 1,
         "reviews": 0,
         "firstMerge": "2026-12-01T19:15:56Z"
-      },
-      {
-        "rank": 21,
-        "login": "NiceFeatures",
-        "avatar": "https://github.com/NiceFeatures.png?size=96",
-        "points": 1,
-        "prs": 1,
-        "reviews": 0,
-        "firstMerge": "2026-12-03T04:03:11Z"
       },
       {
         "rank": 22,
