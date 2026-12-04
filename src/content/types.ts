@@ -51,7 +51,8 @@ export interface Content {
     title: string
     intro: string
     rule: string[]
-    head: { rank: string; person: string; points: string; prs: string; review: string; reviews: string }
+    head: { points: string; pr: string; prs: string; review: string; reviews: string }
+    detail: { size: string; difficulty: string; evidence: string; total: string; pending: string; reviewPoints: string; profile: string; hint: string }
     generated: string
     empty: string
   }
