@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-04T04:26:32.700Z",
+  "syncedAt": "2026-12-04T04:38:54.589Z",
   "lastMerge": {
-    "at": "2026-12-04T03:56:56Z",
+    "at": "2026-12-04T04:37:41Z",
     "repo": "moesuito-dev/victory-native",
-    "number": 177,
-    "title": "V5 context reader: say and count exactly what its check proves (VICTORY_V5_CONTEXT, off)",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/177"
+    "number": 173,
+    "title": "V5 part 2b: record the compare's recorded arm from the dispatch's payload (draft, on #171)",
+    "url": "https://github.com/moesuito-dev/victory-native/pull/173"
   },
   "tasks": [
     {
@@ -1163,7 +1163,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-04T04:26:32.696Z",
+    "generatedAt": "2026-12-04T04:38:54.587Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -2261,7 +2261,7 @@
         "avatar": "https://github.com/telleszin.png?size=96",
         "points": 35.9,
         "prs": 5,
-        "reviews": 3,
+        "reviews": 4,
         "reviewPoints": 7,
         "firstMerge": "2026-12-02T21:49:12Z",
         "list": [
@@ -2377,6 +2377,42 @@
       },
       {
         "rank": 14,
+        "login": "NiceFeatures",
+        "avatar": "https://github.com/NiceFeatures.png?size=96",
+        "points": 26.1,
+        "prs": 3,
+        "reviews": 0,
+        "reviewPoints": 0,
+        "firstMerge": "2026-12-03T04:03:11Z",
+        "list": [
+          {
+            "repo": "victory-native",
+            "number": 171,
+            "size": 6,
+            "difficulty": 7,
+            "evidence": 4,
+            "total": 17
+          },
+          {
+            "repo": "porto",
+            "number": 286,
+            "size": 0.1,
+            "difficulty": 6,
+            "evidence": 1,
+            "total": 7.1
+          },
+          {
+            "repo": "victory-native",
+            "number": 173,
+            "size": 2,
+            "difficulty": null,
+            "evidence": null,
+            "total": 2
+          }
+        ]
+      },
+      {
+        "rank": 15,
         "login": "mathz11",
         "avatar": "https://github.com/mathz11.png?size=96",
         "points": 24.8,
@@ -2416,34 +2452,6 @@
             "difficulty": 3,
             "evidence": 1,
             "total": 4.1
-          }
-        ]
-      },
-      {
-        "rank": 15,
-        "login": "NiceFeatures",
-        "avatar": "https://github.com/NiceFeatures.png?size=96",
-        "points": 24.1,
-        "prs": 2,
-        "reviews": 0,
-        "reviewPoints": 0,
-        "firstMerge": "2026-12-03T04:03:11Z",
-        "list": [
-          {
-            "repo": "victory-native",
-            "number": 171,
-            "size": 6,
-            "difficulty": 7,
-            "evidence": 4,
-            "total": 17
-          },
-          {
-            "repo": "porto",
-            "number": 286,
-            "size": 0.1,
-            "difficulty": 6,
-            "evidence": 1,
-            "total": 7.1
           }
         ]
       },
