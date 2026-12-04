@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-04T15:29:53.573Z",
+  "syncedAt": "2026-12-04T15:37:02.366Z",
   "lastMerge": {
     "at": "2026-12-04T14:55:22Z",
     "repo": "moesuito-dev/victory-native",
@@ -1163,7 +1163,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-04T15:29:53.571Z",
+    "generatedAt": "2026-12-04T15:37:02.364Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1175,7 +1175,7 @@
         "rank": 1,
         "login": "LightzzN0C0DE",
         "avatar": "https://github.com/LightzzN0C0DE.png?size=96",
-        "points": 147.4,
+        "points": 155.5,
         "prs": 21,
         "reviews": 0,
         "reviewPoints": 0,
@@ -1224,6 +1224,14 @@
           {
             "repo": "porto",
             "number": 445,
+            "size": 0.1,
+            "difficulty": 7,
+            "evidence": 2,
+            "total": 9.1
+          },
+          {
+            "repo": "porto",
+            "number": 449,
             "size": 0.1,
             "difficulty": 7,
             "evidence": 2,
@@ -1331,14 +1339,6 @@
             "size": 0,
             "difficulty": 1,
             "evidence": 1,
-            "total": 1
-          },
-          {
-            "repo": "porto",
-            "number": 449,
-            "size": 0.1,
-            "difficulty": null,
-            "evidence": null,
             "total": 1
           },
           {
@@ -2087,10 +2087,10 @@
         "rank": 9,
         "login": "rafaelrabaco",
         "avatar": "https://github.com/rafaelrabaco.png?size=96",
-        "points": 59.7,
+        "points": 60.7,
         "prs": 10,
         "reviews": 3,
-        "reviewPoints": 4,
+        "reviewPoints": 5,
         "firstMerge": "2026-12-01T17:15:27Z",
         "list": [
           {
@@ -2691,7 +2691,7 @@
         "rank": 18,
         "login": "GabrielAndrade419",
         "avatar": "https://github.com/GabrielAndrade419.png?size=96",
-        "points": 16.9,
+        "points": 21.9,
         "prs": 4,
         "reviews": 1,
         "reviewPoints": 1,
@@ -2704,6 +2704,14 @@
             "difficulty": 6,
             "evidence": 1,
             "total": 7.4
+          },
+          {
+            "repo": "victory-native",
+            "number": 194,
+            "size": 1,
+            "difficulty": 3,
+            "evidence": 2,
+            "total": 6
           },
           {
             "repo": "victory-native",
@@ -2720,14 +2728,6 @@
             "difficulty": 2,
             "evidence": 1,
             "total": 3.1
-          },
-          {
-            "repo": "victory-native",
-            "number": 194,
-            "size": 1,
-            "difficulty": null,
-            "evidence": null,
-            "total": 1
           }
         ]
       },
@@ -2853,6 +2853,17 @@
       },
       {
         "rank": 23,
+        "login": "filipesampay",
+        "avatar": "https://github.com/filipesampay.png?size=96",
+        "points": 5,
+        "prs": 0,
+        "reviews": 3,
+        "reviewPoints": 5,
+        "firstMerge": null,
+        "list": []
+      },
+      {
+        "rank": 24,
         "login": "contadetestes17-art",
         "avatar": "https://github.com/contadetestes17-art.png?size=96",
         "points": 4.1,
@@ -2872,7 +2883,7 @@
         ]
       },
       {
-        "rank": 24,
+        "rank": 25,
         "login": "vjsl",
         "avatar": "https://github.com/vjsl.png?size=96",
         "points": 4.1,
@@ -2890,17 +2901,6 @@
             "total": 4.1
           }
         ]
-      },
-      {
-        "rank": 25,
-        "login": "filipesampay",
-        "avatar": "https://github.com/filipesampay.png?size=96",
-        "points": 1,
-        "prs": 0,
-        "reviews": 3,
-        "reviewPoints": 1,
-        "firstMerge": null,
-        "list": []
       }
     ]
   }
