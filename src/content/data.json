@@ -1,12 +1,12 @@
 {
-  "syncedAt": "2026-12-04T20:41:55.219Z",
+  "syncedAt": "2026-12-04T21:01:10.573Z",
   "lastMerge": {
-    "at": "2026-12-04T20:03:28Z",
+    "at": "2026-12-04T20:49:56Z",
     "repo": "moesuito-dev/victory-native",
-    "number": 208,
-    "url": "https://github.com/moesuito-dev/victory-native/pull/208"
+    "number": 192,
+    "url": "https://github.com/moesuito-dev/victory-native/pull/192"
   },
-  "openIssues": 12,
+  "openIssues": 6,
   "tasks": [
     {
       "id": "M1",
@@ -1175,7 +1175,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-04T20:41:55.218Z",
+    "generatedAt": "2026-12-04T21:01:10.571Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1887,8 +1887,8 @@
         "rank": 6,
         "login": "telleszin",
         "avatar": "https://github.com/telleszin.png?size=96",
-        "points": 82.7,
-        "prs": 8,
+        "points": 83.7,
+        "prs": 9,
         "reviews": 9,
         "reviewPoints": 19,
         "firstMerge": "2026-12-02T21:49:12Z",
@@ -1956,6 +1956,14 @@
             "difficulty": 2,
             "evidence": 1,
             "total": 3
+          },
+          {
+            "repo": "porto",
+            "number": 494,
+            "size": 0.4,
+            "difficulty": null,
+            "evidence": null,
+            "total": 1
           }
         ]
       },
@@ -2509,7 +2517,7 @@
         "avatar": "https://github.com/filipesampay.png?size=96",
         "points": 47,
         "prs": 0,
-        "reviews": 19,
+        "reviews": 20,
         "reviewPoints": 47,
         "firstMerge": null,
         "list": []
@@ -2580,7 +2588,7 @@
         "avatar": "https://github.com/PedroHRamos.png?size=96",
         "points": 45.5,
         "prs": 10,
-        "reviews": 4,
+        "reviews": 5,
         "reviewPoints": 8,
         "firstMerge": "2026-12-01T18:49:22Z",
         "list": [
