@@ -14,6 +14,7 @@ import { existsSync, readFileSync, readdirSync, statSync, writeFileSync } from '
 import { join, resolve } from 'node:path'
 import { parseFrontMatter, requireKeys } from './frontmatter.mjs'
 import { contributorRanking } from './ranking.mjs'
+import { trackCounts } from './track-counts.mjs'
 import { validateData } from './validate-data.mjs'
 
 const porto = resolve(process.env.PORTO_DIR ?? '../porto')
@@ -23,12 +24,14 @@ if (!existsSync(join(porto, 'docs/tasks'))) {
 }
 
 const tasks = []
+const parents = new Set() // issue numbers of the parent tasks: never claimed, so never counted
 for (const dir of readdirSync(join(porto, 'docs/tasks'))) {
   const full = join(porto, 'docs/tasks', dir)
   if (!statSync(full).isDirectory()) continue
   for (const f of readdirSync(full)) {
     if (!/^[MEVN]\d{2}[a-z]?-.*\.md$/.test(f)) continue
     const fm = parseFrontMatter(readFileSync(join(full, f), 'utf8'))
+    if (fm?.kind === 'parent') parents.add(Number(fm.issue))
     if (!fm || fm.kind === 'parent') continue
     requireKeys(fm, ['id', 'title', 'track', 'stage'], f)
     const field = (key) => fm[key] ?? fm[key.replaceAll('_', '-')]
@@ -71,15 +74,8 @@ function liveState(issue) {
   return 'needs-maintainer'
 }
 
-// Open work without a task file yet (the issues people can claim now): a count only, never titles or links.
-const linked = new Set(tasks.map((t) => Number(t.issue)))
-let openIssues = null
-if (issues) {
-  openIssues = [...issues.values()].filter((i) => {
-    const labels = i.labels.map((l) => l.name)
-    return liveState(i) === 'free' && labels.includes('ready') && labels.includes('help wanted') && !linked.has(i.number)
-  }).length
-}
+// The numbers of the progress card, from the issues themselves: counts only, never titles or links.
+let counts = issues && trackCounts(issues.values(), parents, liveState)
 
 const order = { bench: 0, study: 1, poc: 2, core: 3 }
 const out = tasks
@@ -146,18 +142,19 @@ try {
   console.warn(`ranking not refreshed (${String(e.message ?? e).split(/\r?\n/)[0].slice(0, 200)}); ${ranking ? 'kept the previous one' : 'none yet'}`)
 }
 
-if (openIssues === null) {
+if (!counts) {
   try {
-    openIssues = JSON.parse(readFileSync('src/content/data.json', 'utf8')).openIssues ?? 0
+    counts = JSON.parse(readFileSync('src/content/data.json', 'utf8')).trackCounts
   } catch {
-    openIssues = 0
+    /* no previous data */
   }
 }
-const data = { syncedAt: new Date().toISOString(), lastMerge, openIssues, tasks: out, gates, ranking }
+const data = { syncedAt: new Date().toISOString(), lastMerge, trackCounts: counts ?? undefined, tasks: out, gates, ranking }
 // Refuse to publish broken data: a bad reference or state is a sync bug, not a page value.
 validateData(out, gates)
 writeFileSync('src/content/data.json', JSON.stringify(data, null, 2) + '\n')
 const count = (s) => out.filter((t) => t.state === s).length
+const perTrack = Object.entries(counts ?? {}).map(([t, n]) => `${t} ${n.done}/${Object.values(n).reduce((a, b) => a + b, 0)}`)
 console.log(
-  `synced ${out.length} tasks (done ${count('done')}, in progress ${count('in-progress')}, free ${count('free')}, blocked ${count('blocked')}, needs maintainer ${count('needs-maintainer')}) and ${gates.length} gates; ${openIssues} more open issues to claim`,
+  `synced ${out.length} tasks (done ${count('done')}, in progress ${count('in-progress')}, free ${count('free')}, blocked ${count('blocked')}, needs maintainer ${count('needs-maintainer')}) and ${gates.length} gates; issues done: ${perTrack.join(', ')}`,
 )
