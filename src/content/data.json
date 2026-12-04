@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-04T04:38:54.589Z",
+  "syncedAt": "2026-12-04T04:40:17.612Z",
   "lastMerge": {
-    "at": "2026-12-04T04:37:41Z",
-    "repo": "moesuito-dev/victory-native",
-    "number": 173,
-    "title": "V5 part 2b: record the compare's recorded arm from the dispatch's payload (draft, on #171)",
-    "url": "https://github.com/moesuito-dev/victory-native/pull/173"
+    "at": "2026-12-04T04:39:44Z",
+    "repo": "moesuito-dev/porto",
+    "number": 402,
+    "title": "E12c: record level-A outcome in task file",
+    "url": "https://github.com/moesuito-dev/porto/pull/402"
   },
   "tasks": [
     {
@@ -467,13 +467,13 @@
       "title": "Memory probe: faults per block in the CPU-only reservation",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [
         "G6"
       ],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "E12d",
@@ -1163,7 +1163,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-04T04:38:54.587Z",
+    "generatedAt": "2026-12-04T04:40:17.609Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -2183,8 +2183,8 @@
         "rank": 11,
         "login": "Personed",
         "avatar": "https://github.com/Personed.png?size=96",
-        "points": 42.4,
-        "prs": 8,
+        "points": 43.4,
+        "prs": 9,
         "reviews": 0,
         "reviewPoints": 0,
         "firstMerge": "2026-11-30T00:32:47Z",
@@ -2243,6 +2243,14 @@
             "size": 0,
             "difficulty": 1,
             "evidence": 1,
+            "total": 1
+          },
+          {
+            "repo": "porto",
+            "number": 402,
+            "size": 0,
+            "difficulty": null,
+            "evidence": null,
             "total": 1
           },
           {
