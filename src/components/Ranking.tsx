@@ -113,6 +113,28 @@ export function Ranking({ c, lang }: { c: Content; lang: Lang }) {
         )}
         </div>
       </section>
+
+      <section className="border-t border-line-soft py-12 sm:py-16" aria-labelledby="ranking-scale">
+        <div className="wrap">
+          <h2 id="ranking-scale" className="text-2xl font-semibold tracking-tight text-ink">{r.scale.title}</h2>
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted">{r.scale.intro}</p>
+          <div className="mt-8 grid items-start gap-5 md:grid-cols-3">
+            {r.scale.groups.map((g) => (
+              <Card key={g.name}>
+                <h3 className="font-medium text-ink">{g.name}</h3>
+                <dl className="mt-4 space-y-3 text-sm leading-relaxed">
+                  {g.levels.map(([grade, text]) => (
+                    <div key={grade} className="flex gap-3">
+                      <dt className="num w-6 shrink-0 text-right font-semibold text-accent">{grade}</dt>
+                      <dd className="text-ink-2">{text}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
     </>
   )
 }
