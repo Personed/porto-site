@@ -261,7 +261,7 @@ export const pt: Content = {
     intro: {
       title: 'O plano técnico',
       lead:
-        'O motor do jogo (build de Xbox Series 1.0.2.1) fala direto com um backend de PC, por **ganchos em memória** nas funções do próprio motor, sem emular a memória unificada do console e sem tradução por draw. O plano inteiro é uma spec viva no repositório `porto`; esta aba resume a v3. Hoje cada ideia é medida e provada dentro do VIctory; o código do núcleo só começa depois dos portões.',
+        'O motor do jogo (build de Xbox Series 1.0.2.1) fala direto com um backend de PC, por **ganchos em memória** nas funções do próprio motor, sem emular a memória unificada do console e sem tradução por draw. O plano inteiro é uma spec viva no repositório `porto`; esta aba resume a v3. Hoje cada ideia é medida e provada dentro do VIctory; o núcleo só roda no jogo depois dos portões; partes que ainda não rodam no jogo já podem ser escritas.',
     },
     state: {
       title: 'Onde estamos (medido)',
@@ -348,7 +348,7 @@ export const pt: Content = {
       tracks: [
         { prefix: 'E', name: 'Estudo', what: 'uma pergunta fechada → um documento ou uma sonda que só conta', where: 'engenharia reversa e sondas no `victory-native`' },
         { prefix: 'V', name: 'Prova de conceito', what: 'uma ideia do núcleo testada no VIctory: liga? quebra? quanto custa? o que prova?', where: '`victory-native`, atrás de uma chave desligada' },
-        { prefix: 'N', name: 'Núcleo', what: 'o backend nativo de verdade', where: 'repositório `porto`, só depois dos portões' },
+        { prefix: 'N', name: 'Núcleo', what: 'o backend nativo de verdade', where: 'repositório `porto`, no jogo só depois dos portões' },
         { prefix: 'M', name: 'Bancada', what: 'o que deixa muita gente trabalhar junto: gates locais, harness, taxa de crash', where: 'os dois repositórios' },
       ],
       stages: [

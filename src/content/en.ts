@@ -260,7 +260,7 @@ export const en: Content = {
     intro: {
       title: 'The technical plan',
       lead:
-        'The game\'s engine (Xbox Series build 1.0.2.1) talks directly to a PC backend, through **in-memory hooks** on the engine\'s own functions, without emulating the console\'s unified memory and without per-draw translation. The whole plan is a living spec in the `porto` repository; this tab summarises v3. Today every idea is measured and proven inside VIctory; the core code starts only after the gates.',
+        'The game\'s engine (Xbox Series build 1.0.2.1) talks directly to a PC backend, through **in-memory hooks** on the engine\'s own functions, without emulating the console\'s unified memory and without per-draw translation. The whole plan is a living spec in the `porto` repository; this tab summarises v3. Today every idea is measured and proven inside VIctory; the core runs in the game only after the gates; parts that do not run in the game yet can be written now.',
     },
     state: {
       title: 'Where we are (measured)',
@@ -347,7 +347,7 @@ export const en: Content = {
       tracks: [
         { prefix: 'E', name: 'Study', what: 'a closed question → a document or a counters-only probe', where: 'reverse engineering, and probes in `victory-native`' },
         { prefix: 'V', name: 'Proof of concept', what: 'a core idea tested in VIctory: does it start? does it break? what does it cost? what does it prove?', where: '`victory-native`, behind a switch that is off' },
-        { prefix: 'N', name: 'Core', what: 'the real native backend', where: 'the `porto` repository, only after the gates' },
+        { prefix: 'N', name: 'Core', what: 'the real native backend', where: 'the `porto` repository, in the game only after the gates' },
         { prefix: 'M', name: 'Bench', what: 'what lets many people work together: local gates, harness, crash rate', where: 'both repositories' },
       ],
       stages: [
