@@ -5,6 +5,7 @@ export type Lang = 'pt' | 'en'
 export type Evidence = 'measured' | 'estimate' | 'target'
 export type Track = 'bench' | 'study' | 'poc' | 'core'
 export type TaskState = 'done' | 'in-progress' | 'free' | 'blocked' | 'needs-maintainer' | 'open'
+export type GateState = 'green' | 'red' | 'at risk' | 'in progress' | 'not started'
 
 export interface Stat {
   value: string
@@ -23,6 +24,8 @@ export interface Content {
     updated: string
     lastMerge: string
     tabs: Record<'simple' | 'advanced' | 'ranking', { label: string; hint: string }>
+    tabsLabel: string
+    home: string
     language: string
     skip: string
     discord: string
@@ -43,7 +46,7 @@ export interface Content {
     nothingInProgress: string
     gatesTitle: string
     gatesGreen: string
-    gateStates: Record<string, string>
+    gateStates: Record<GateState, string>
     note: string
   }
   ranking: {
@@ -84,9 +87,18 @@ export interface Content {
       tracks: { prefix: string; name: string; what: string; where: string }[]
       stages: { name: string; what: string; ends: string }[]
     }
-    gates: { title: string; intro: string; head: [string, string, string, string]; items: { id: string; name: string; criterion: string; ifFails: string }[]; rule: string }
+    gates: { title: string; intro: string; head: [string, string, string, string, string]; items: { id: string; name: string; criterion: string; ifFails: string }[]; rule: string }
     path: { title: string; intro: string; chain: string[]; serial: Titled[] }
-    tasks: { title: string; intro: string; all: string; empty: string }
+    tasks: {
+      title: string
+      intro: string
+      allTracks: string
+      allStates: string
+      byTrack: string
+      byState: string
+      results: string
+      empty: string
+    }
     decisions: { title: string; intro: string; items: { id: string; title: string; proposed?: boolean }[]; living: string }
     contribute: { title: string; intro: string; steps: Titled[]; rules: string[] }
     risks: { title: string; items: Titled[] }

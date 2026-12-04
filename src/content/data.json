@@ -1,10 +1,9 @@
 {
-  "syncedAt": "2026-12-04T05:10:47.759Z",
+  "syncedAt": "2026-12-04T05:20:47.171Z",
   "lastMerge": {
     "at": "2026-12-04T05:10:13Z",
     "repo": "moesuito-dev/porto",
     "number": 432,
-    "title": "V6: the G5 cost rule, written before the first run",
     "url": "https://github.com/moesuito-dev/porto/pull/432"
   },
   "tasks": [
@@ -1164,7 +1163,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-04T05:10:47.756Z",
+    "generatedAt": "2026-12-04T05:20:47.168Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -2602,6 +2601,42 @@
       },
       {
         "rank": 18,
+        "login": "robertoeb",
+        "avatar": "https://github.com/robertoeb.png?size=96",
+        "points": 10.9,
+        "prs": 3,
+        "reviews": 3,
+        "reviewPoints": 2,
+        "firstMerge": "2026-12-04T03:09:09Z",
+        "list": [
+          {
+            "repo": "porto-site",
+            "number": 11,
+            "size": 0.5,
+            "difficulty": 3,
+            "evidence": 2,
+            "total": 5.5
+          },
+          {
+            "repo": "porto-site",
+            "number": 12,
+            "size": 1.8,
+            "difficulty": null,
+            "evidence": null,
+            "total": 1.8
+          },
+          {
+            "repo": "porto-site",
+            "number": 13,
+            "size": 1.6,
+            "difficulty": null,
+            "evidence": null,
+            "total": 1.6
+          }
+        ]
+      },
+      {
+        "rank": 19,
         "login": "Buno-o",
         "avatar": "https://github.com/Buno-o.png?size=96",
         "points": 10.7,
@@ -2621,7 +2656,7 @@
         ]
       },
       {
-        "rank": 19,
+        "rank": 20,
         "login": "GabrielAndrade419",
         "avatar": "https://github.com/GabrielAndrade419.png?size=96",
         "points": 10.5,
@@ -2645,26 +2680,6 @@
             "difficulty": 2,
             "evidence": 1,
             "total": 3.1
-          }
-        ]
-      },
-      {
-        "rank": 20,
-        "login": "robertoeb",
-        "avatar": "https://github.com/robertoeb.png?size=96",
-        "points": 7.5,
-        "prs": 1,
-        "reviews": 3,
-        "reviewPoints": 2,
-        "firstMerge": "2026-12-04T03:09:09Z",
-        "list": [
-          {
-            "repo": "porto-site",
-            "number": 11,
-            "size": 0.5,
-            "difficulty": 3,
-            "evidence": 2,
-            "total": 5.5
           }
         ]
       },
