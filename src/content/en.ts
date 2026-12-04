@@ -63,11 +63,12 @@ export const en: Content = {
       'Each pull request merged into `porto`, `victory-native`, `porto-site` and `victory-native-prd` is worth **1 to 20 points**. Tap a person to see the grades of each pull request.',
     rule: [
       '**Size, 0 to 6:** the added lines of code, plus half the added lines of documentation, divided by 250. Generated and data files do not count.',
-      '**Difficulty, 0 to 10:** from a typo to something nobody had managed. With difficulty 0 or 1, the pull request is worth **1 point in all**, whatever its size and evidence.',
+      '**Difficulty, 0 to 10:** from a typo to something nobody had managed.',
+      '**Paperwork:** all the pull requests of difficulty 0 or 1 that a person merged in the same week are worth **1 point in all** (Monday to Sunday, UTC).',
       '**Tests and evidence, 0 to 4:** from nothing that can be checked to several runs in the game, with the numbers published.',
       '**The same game runs count once:** when the code and its record come in separate pull requests, the points for the runs go to the one that published the numbers first.',
       "**Reviewing someone else's pull request:** 3 points if the review found a real technical error that was fixed. A review with substance, or one that only found a broken link, wording or a detail, is worth 1. An empty approval earns nothing.",
-      '**Blind grades:** difficulty, evidence and reviews are graded by AI, without seeing who the author is. If someone contests a grade, the maintainer decides.',
+      '**Blind grades:** difficulty, evidence and reviews are graded by **Claude Opus 5.5**, an AI that does not see who the author is. The reason for each grade is private, and anyone who asks for their own grade gets the reason. If someone contests a grade, the maintainer decides.',
       '**Ties:** whoever had a pull request merged first goes ahead.',
       '**Not listed:** the maintainer (the agents also open pull requests with that account) and bots.',
     ],
@@ -84,6 +85,41 @@ export const en: Content = {
     },
     generated: 'Computed',
     empty: 'The ranking has not been computed yet. It shows up after the next merge.',
+    scale: {
+      title: 'The grading scale',
+      intro: 'The same ruler applies to everyone. For difficulty, a grade between two levels uses the number in the middle.',
+      groups: [
+        {
+          name: 'Difficulty',
+          levels: [
+            ['0', 'A typo, a link or one obvious line.'],
+            ['2', 'Routine: recording a result, a small adjustment, a short document.'],
+            ['4', 'Ordinary work along a known path.'],
+            ['6', 'Hard: several modules, measurements inside the game, or a study with many checked sources.'],
+            ['8', 'Very hard: finding out how a part of the game works, or a design that other tasks will follow.'],
+            ['10', 'Unblocks a stage of the plan, or solves something nobody had managed.'],
+          ],
+        },
+        {
+          name: 'Tests and evidence',
+          levels: [
+            ['0', 'Nothing that can be checked.'],
+            ['1', "The project's tests pass, or the sources are cited."],
+            ['2', 'A new test that would fail without the change, or the measurement itself was made.'],
+            ['3', 'It ran in the game, with the switch on and off.'],
+            ['4', 'Several runs, scenes or machines, with the numbers published.'],
+          ],
+        },
+        {
+          name: "Reviews of someone else's pull request",
+          levels: [
+            ['0', 'An empty approval or a generic comment.'],
+            ['1', 'Concrete content about that pull request, or only a detail: a broken link, wording.'],
+            ['3', 'It found a real technical error, and the error was fixed.'],
+          ],
+        },
+      ],
+    },
   },
   effort: {
     title: 'Where the effort is (estimate)',

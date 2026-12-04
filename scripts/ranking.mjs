@@ -3,7 +3,7 @@
 // Rule (also written on the page). Each merged pull request is worth 1 to 20 points:
 //   - size 0-6, computed here: (added lines of code + half the added lines of Markdown) / 250;
 //   - difficulty 0-10 and tests and evidence 0-4, graded by AI without seeing the author.
-// Paperwork (difficulty 0 or 1) is worth 1 point in all.
+// Paperwork (difficulty 0 or 1): all of a person's paperwork merged in one week (Monday to Sunday, UTC) is worth 1 point.
 // Reviews of someone else's merged pull request are worth 0, 1 or 3 points, once per pull request.
 // Ties: whoever had a pull request merged first. Excluded: moesuito (the maintainer; the agents also
 // open pull requests with that account) and bots.
@@ -31,6 +31,12 @@ function excluded(author) {
 }
 const cmp = (a, b) => (a < b ? -1 : a > b ? 1 : 0) // ordinal, not locale: the same order on every machine
 const round1 = (n) => Math.round((n + Number.EPSILON) * 10) / 10
+/** The Monday (UTC) of the week of a merge date, as YYYY-MM-DD. */
+export const weekOf = (iso) => {
+  const d = new Date(iso)
+  d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7))
+  return d.toISOString().slice(0, 10)
+}
 const clamp = (n, lo, hi) => Math.min(hi, Math.max(lo, n))
 
 /** Pure: the changed files of a pull request (`filename, additions`) -> its size points (0 to 6). */
@@ -90,8 +96,8 @@ export function rank(prs, { sizes, grades, reviewPoints, reviewSums = null }) {
         size,
         difficulty: grade?.difficulty ?? null, // null: not graded yet, only the size counts
         evidence: grade?.evidence ?? null,
-        // Paperwork (difficulty 0 or 1) is worth 1 point in all, so splitting it into more pull requests pays nothing extra.
-        total: grade && grade.difficulty <= 1 ? 1 : round1(clamp(size + (grade?.difficulty ?? 0) + (grade?.evidence ?? 0), 1, 20)),
+        total: round1(clamp(size + (grade?.difficulty ?? 0) + (grade?.evidence ?? 0), 1, 20)),
+        merged: pr.mergedAt ?? '', // used below, not published
       })
     }
     const reviewers = new Set()
@@ -102,6 +108,18 @@ export function rank(prs, { sizes, grades, reviewPoints, reviewSums = null }) {
       const p = person(login)
       p.reviews++
       p.reviewPoints += reviewPoints.get(`${id} ${login}`) ?? 0
+    }
+  }
+  // Paperwork counts once per person and week: the first one merged takes the point, the others are worth 0.
+  for (const p of people.values()) {
+    const weeks = new Set()
+    for (const x of [...p.list].sort((a, b) => cmp(a.merged, b.merged) || cmp(a.repo, b.repo) || a.number - b.number)) {
+      if (x.difficulty !== null && x.difficulty <= 1) {
+        const week = weekOf(x.merged)
+        x.total = weeks.has(week) ? 0 : 1
+        weeks.add(week)
+      }
+      delete x.merged
     }
   }
   if (reviewSums) for (const p of people.values()) p.reviewPoints = reviewSums.get(p.login) ?? 0

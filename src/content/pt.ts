@@ -64,11 +64,12 @@ export const pt: Content = {
       'Cada PR mesclado em `porto`, `victory-native`, `porto-site` e `victory-native-prd` vale de **1 a 20 pontos**. Toque em uma pessoa para ver as notas de cada PR.',
     rule: [
       '**Tamanho, de 0 a 6:** as linhas de código adicionadas, mais metade das linhas de documentação, divididas por 250. Arquivos gerados e de dados não contam.',
-      '**Dificuldade, de 0 a 10:** de um erro de digitação até algo que ninguém tinha conseguido. Com dificuldade 0 ou 1, o PR vale **1 ponto no total**, qualquer que seja o tamanho e as provas.',
+      '**Dificuldade, de 0 a 10:** de um erro de digitação até algo que ninguém tinha conseguido.',
+      '**Papelada:** todos os PRs de dificuldade 0 ou 1 que uma pessoa mesclou na mesma semana valem **1 ponto no total** (de segunda a domingo, em UTC).',
       '**Testes e provas, de 0 a 4:** de nada que dê para conferir até várias rodadas no jogo, com os números publicados.',
       '**As mesmas rodadas no jogo contam uma vez só:** se o código e o registro vêm em PRs separados, os pontos das rodadas ficam no PR que publicou os números primeiro.',
       '**Revisar o PR de outra pessoa:** 3 pontos se a revisão achou um erro técnico real que foi corrigido. Uma revisão com conteúdo, ou que só achou um link quebrado, um texto ou um detalhe, vale 1. Aprovação vazia não vale ponto.',
-      '**Notas às cegas:** a dificuldade, as provas e as revisões são avaliadas por IA, sem ver quem é o autor. Se alguém contestar uma nota, quem decide é o mantenedor.',
+      '**Notas às cegas:** a dificuldade, as provas e as revisões são avaliadas pelo **Claude Opus 5.5**, uma IA que não vê quem é o autor. O motivo de cada nota é privado, e quem pedir a própria nota recebe o motivo. Se alguém contestar uma nota, quem decide é o mantenedor.',
       '**Empate:** fica na frente quem teve um PR mesclado primeiro.',
       '**Fora da lista:** o mantenedor (os agentes também abrem PRs com a conta dele) e bots.',
     ],
@@ -85,6 +86,41 @@ export const pt: Content = {
     },
     generated: 'Calculado em',
     empty: 'O ranking ainda não foi calculado. Ele aparece no próximo merge.',
+    scale: {
+      title: 'A escala das notas',
+      intro: 'A mesma régua vale para todo mundo. Na dificuldade, uma nota entre dois níveis usa o número do meio.',
+      groups: [
+        {
+          name: 'Dificuldade',
+          levels: [
+            ['0', 'Um erro de digitação, um link ou uma linha óbvia.'],
+            ['2', 'Rotina: registrar um resultado, um ajuste pequeno, um documento curto.'],
+            ['4', 'Trabalho comum, com caminho conhecido.'],
+            ['6', 'Difícil: vários módulos, medições dentro do jogo ou um estudo com muitas fontes conferidas.'],
+            ['8', 'Muito difícil: descobrir como uma parte do jogo funciona, ou um desenho que outras tarefas vão seguir.'],
+            ['10', 'Destrava uma etapa do plano, ou resolve algo que ninguém tinha conseguido.'],
+          ],
+        },
+        {
+          name: 'Testes e provas',
+          levels: [
+            ['0', 'Nada que dê para conferir.'],
+            ['1', 'Os testes do projeto passam, ou as fontes estão citadas.'],
+            ['2', 'Um teste novo que falharia sem a mudança, ou a própria medida feita.'],
+            ['3', 'Rodou no jogo, com a chave ligada e desligada.'],
+            ['4', 'Várias rodadas, cenas ou máquinas, com os números publicados.'],
+          ],
+        },
+        {
+          name: 'Revisões de PRs de outra pessoa',
+          levels: [
+            ['0', 'Aprovação vazia ou comentário genérico.'],
+            ['1', 'Conteúdo concreto sobre aquele PR, ou só um detalhe: um link quebrado, um texto.'],
+            ['3', 'Achou um erro técnico real, e ele foi corrigido.'],
+          ],
+        },
+      ],
+    },
   },
   effort: {
     title: 'Onde está o esforço (estimativa)',

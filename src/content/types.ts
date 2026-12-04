@@ -58,6 +58,7 @@ export interface Content {
     detail: { size: string; difficulty: string; evidence: string; total: string; pending: string; reviewPoints: string; profile: string; hint: string }
     generated: string
     empty: string
+    scale: { title: string; intro: string; groups: { name: string; levels: [string, string][] }[] }
   }
   effort: { title: string; intro: string; head: [string, string, string, string]; rows: [string, string, string, string][] }
   simple: {
