@@ -1,5 +1,5 @@
 import type { Content, Lang } from '../content/types'
-import { ranking } from '../content'
+import { ranking, type RankingRow } from '../content'
 import { Card, Inline } from './ui'
 
 function formatPoints(n: number, lang: Lang) {
@@ -9,6 +9,42 @@ function formatDateTime(iso: string, lang: Lang) {
   return new Intl.DateTimeFormat(lang === 'pt' ? 'pt-BR' : 'en-GB', { dateStyle: 'long', timeStyle: 'short' }).format(new Date(iso))
 }
 const podium = ['text-amber-300', 'text-slate-300', 'text-orange-400']
+
+function Grades({ row, c, lang }: { row: RankingRow; c: Content; lang: Lang }) {
+  const r = c.ranking
+  const th = 'py-2 pl-2 text-right font-medium'
+  const td = 'num py-1.5 pl-2 text-right'
+  return (
+    <table className="w-full text-left text-xs sm:text-sm">
+      <thead>
+        <tr className="text-[11px] text-muted sm:text-xs">
+          <th scope="col" className="py-2 font-medium">{r.head.pr}</th>
+          <th scope="col" className={th}>{r.detail.size}</th>
+          <th scope="col" className={th}>{r.detail.difficulty}</th>
+          <th scope="col" className={th}>{r.detail.evidence}</th>
+          <th scope="col" className={th}>{r.detail.total}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {row.list.map((pr) => (
+          <tr key={`${pr.repo}#${pr.number}`} className="border-t border-line-soft text-ink-2">
+            <th scope="row" className="break-words py-1.5 font-normal">{pr.repo}#{pr.number}</th>
+            <td className={td}>{formatPoints(pr.size, lang)}</td>
+            {pr.difficulty === null ? (
+              <td colSpan={2} className="py-1.5 pl-2 text-right italic text-muted">{r.detail.pending}</td>
+            ) : (
+              <>
+                <td className={td}>{formatPoints(pr.difficulty, lang)}</td>
+                <td className={td}>{formatPoints(pr.evidence ?? 0, lang)}</td>
+              </>
+            )}
+            <td className={`${td} font-semibold text-ink`}>{formatPoints(pr.total, lang)}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  )
+}
 
 export function Ranking({ c, lang }: { c: Content; lang: Lang }) {
   const r = c.ranking
@@ -37,40 +73,38 @@ export function Ranking({ c, lang }: { c: Content; lang: Lang }) {
           <p className="text-muted">{r.empty}</p>
         ) : (
           <>
-            <Card className="overflow-x-auto p-0 sm:p-0">
-              <table className="w-full min-w-[22rem] text-left text-sm">
-                <thead>
-                  <tr className="border-b border-line text-xs uppercase tracking-wide text-muted">
-                    <th scope="col" className="w-14 px-5 py-3 font-medium">{r.head.rank}</th>
-                    <th scope="col" className="px-2 py-3 font-medium">{r.head.person}</th>
-                    <th scope="col" className="px-5 py-3 text-right font-medium">{r.head.points}</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {ranking.rows.map((row) => (
-                    <tr key={row.login} className="border-b border-line-soft last:border-0">
-                      <td className={`num px-5 py-3 font-semibold ${podium[row.rank - 1] ?? 'text-muted'}`}>{row.rank}</td>
-                      <td className="px-2 py-3">
-                        <a
-                          href={`https://github.com/${row.login}`}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="flex items-center gap-3 font-medium text-ink transition hover:text-accent"
-                        >
-                          <img src={row.avatar} alt="" width={32} height={32} loading="lazy" className="size-8 shrink-0 rounded-full border border-line bg-panel-2" />
-                          <span className="truncate">@{row.login}</span>
-                        </a>
-                      </td>
-                      <td className="px-5 py-3 text-right">
-                        <span className="num block text-base font-semibold text-ink">{formatPoints(row.points, lang)}</span>
-                        <span className="num block text-xs text-muted">
-                          {row.prs} {r.head.prs} · {row.reviews} {row.reviews === 1 ? r.head.review : r.head.reviews}
+            <Card className="p-0 sm:p-0">
+              <ol>
+                {ranking.rows.map((row) => (
+                  <li key={row.login} className="border-b border-line-soft last:border-0">
+                    <details className="group">
+                      <summary className="flex cursor-pointer list-none items-center gap-3 px-4 py-3 transition hover:bg-panel-2 sm:px-5 [&::-webkit-details-marker]:hidden">
+                        <span className={`num w-7 shrink-0 font-semibold ${podium[row.rank - 1] ?? 'text-muted'}`}>{row.rank}</span>
+                        <img src={row.avatar} alt="" width={32} height={32} loading="lazy" className="size-8 shrink-0 rounded-full border border-line bg-panel-2" />
+                        <span className="min-w-0 flex-1">
+                          <span className="block truncate font-medium text-ink">@{row.login}</span>
+                          <span className="block text-xs text-muted">
+                            {row.prs} {row.prs === 1 ? r.head.pr : r.head.prs} · {row.reviews} {row.reviews === 1 ? r.head.review : r.head.reviews}
+                          </span>
                         </span>
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
+                        <span className="shrink-0 text-right">
+                          <span className="num block text-base font-semibold text-ink">{formatPoints(row.points, lang)}</span>
+                          <span className="block text-xs text-muted">{r.head.points}</span>
+                        </span>
+                        <span className="shrink-0 text-muted transition group-open:rotate-90" aria-hidden>›</span>
+                        <span className="sr-only">{r.detail.hint}</span>
+                      </summary>
+                      <div className="border-t border-line-soft px-4 py-4 sm:px-5">
+                        {row.list.length > 0 && <Grades row={row} c={c} lang={lang} />}
+                        <p className="mt-3 flex flex-wrap justify-between gap-x-6 gap-y-1 text-xs text-muted">
+                          <span>{r.detail.reviewPoints}: <span className="num text-ink-2">{formatPoints(row.reviewPoints, lang)}</span></span>
+                          <a href={`https://github.com/${row.login}`} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">{r.detail.profile}</a>
+                        </p>
+                      </div>
+                    </details>
+                  </li>
+                ))}
+              </ol>
             </Card>
             <p className="mt-4 text-xs text-muted">
               {r.generated} <time dateTime={ranking.generatedAt}>{formatDateTime(ranking.generatedAt, lang)}</time>

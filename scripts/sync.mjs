@@ -125,17 +125,20 @@ for (const repo of ['moesuito-dev/porto', 'moesuito-dev/victory-native']) {
 }
 
 // Contributor ranking over the four public-facing repositories. If gh fails, keep the last one.
+let previousRanking = null
+try {
+  previousRanking = JSON.parse(readFileSync('src/content/data.json', 'utf8')).ranking ?? null
+} catch {
+  /* no previous data */
+}
 let ranking = null
 const rankingStart = Date.now()
 try {
-  ranking = contributorRanking()
-  console.log(`ranking: ${ranking.rows.length} people in ${((Date.now() - rankingStart) / 1000).toFixed(1)} s`)
+  ranking = contributorRanking({ previous: previousRanking, porto })
+  const pending = ranking.rows.flatMap((r) => r.list).filter((x) => x.difficulty === null).length
+  console.log(`ranking: ${ranking.rows.length} people in ${((Date.now() - rankingStart) / 1000).toFixed(1)} s, ${pending} pull requests to grade`)
 } catch (e) {
-  try {
-    ranking = JSON.parse(readFileSync('src/content/data.json', 'utf8')).ranking ?? null
-  } catch {
-    /* no previous data */
-  }
+  ranking = previousRanking
   console.warn(`ranking not refreshed (${String(e.message ?? e).split(/\r?\n/)[0].slice(0, 200)}); ${ranking ? 'kept the previous one' : 'none yet'}`)
 }
 
