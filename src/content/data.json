@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-04T05:02:58.001Z",
+  "syncedAt": "2026-12-04T05:10:47.759Z",
   "lastMerge": {
-    "at": "2026-12-04T05:02:19Z",
+    "at": "2026-12-04T05:10:13Z",
     "repo": "moesuito-dev/porto",
-    "number": 374,
-    "title": "docs(re): V6 pre-draw callback study for +0x1109bff (§5.4, #363)",
-    "url": "https://github.com/moesuito-dev/porto/pull/374"
+    "number": 432,
+    "title": "V6: the G5 cost rule, written before the first run",
+    "url": "https://github.com/moesuito-dev/porto/pull/432"
   },
   "tasks": [
     {
@@ -964,7 +964,8 @@
         "M11"
       ],
       "gates": [
-        "G6"
+        "G6",
+        "G9"
       ],
       "feeds": [],
       "state": "blocked"
@@ -1163,7 +1164,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-04T05:02:57.998Z",
+    "generatedAt": "2026-12-04T05:10:47.756Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
