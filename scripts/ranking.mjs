@@ -2,7 +2,8 @@
 //
 // Rule (also written on the page). Each merged pull request is worth 1 to 20 points:
 //   - size 0-6, computed here: (added lines of code + half the added lines of Markdown) / 250;
-//   - difficulty 0-10 and tests and evidence 0-4, graded by people who do not know the author.
+//   - difficulty 0-10 and tests and evidence 0-4, graded by AI without seeing the author.
+// Paperwork (difficulty 0 or 1) is worth 1 point in all.
 // Reviews of someone else's merged pull request are worth 0, 1 or 3 points, once per pull request.
 // Ties: whoever had a pull request merged first. Excluded: moesuito (the maintainer; the agents also
 // open pull requests with that account) and bots.
@@ -89,7 +90,8 @@ export function rank(prs, { sizes, grades, reviewPoints, reviewSums = null }) {
         size,
         difficulty: grade?.difficulty ?? null, // null: not graded yet, only the size counts
         evidence: grade?.evidence ?? null,
-        total: round1(clamp(size + (grade?.difficulty ?? 0) + (grade?.evidence ?? 0), 1, 20)),
+        // Paperwork (difficulty 0 or 1) is worth 1 point in all, so splitting it into more pull requests pays nothing extra.
+        total: grade && grade.difficulty <= 1 ? 1 : round1(clamp(size + (grade?.difficulty ?? 0) + (grade?.evidence ?? 0), 1, 20)),
       })
     }
     const reviewers = new Set()
