@@ -1,10 +1,10 @@
 {
-  "syncedAt": "2026-12-04T18:45:04.596Z",
+  "syncedAt": "2026-12-04T18:51:54.613Z",
   "lastMerge": {
-    "at": "2026-12-04T18:23:35Z",
-    "repo": "moesuito-dev/victory-native",
-    "number": 206,
-    "url": "https://github.com/moesuito-dev/victory-native/pull/206"
+    "at": "2026-12-04T18:46:12Z",
+    "repo": "moesuito-dev/porto",
+    "number": 468,
+    "url": "https://github.com/moesuito-dev/porto/pull/468"
   },
   "tasks": [
     {
@@ -880,6 +880,17 @@
       "state": "done"
     },
     {
+      "id": "V15",
+      "title": "Make drawing cheaper",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [],
+      "gates": [],
+      "feeds": [],
+      "state": "blocked"
+    },
+    {
       "id": "N0",
       "title": "The cut",
       "track": "core",
@@ -1123,8 +1134,8 @@
     },
     {
       "id": "G5",
-      "name": "One pass end to end",
-      "state": "not started"
+      "name": "One pass end to end: the image",
+      "state": "in progress"
     },
     {
       "id": "G6",
@@ -1163,7 +1174,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-04T18:45:04.594Z",
+    "generatedAt": "2026-12-04T18:51:54.611Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -2581,7 +2592,7 @@
         "avatar": "https://github.com/PedroHRamos.png?size=96",
         "points": 40.5,
         "prs": 10,
-        "reviews": 1,
+        "reviews": 2,
         "reviewPoints": 3,
         "firstMerge": "2026-12-01T18:49:22Z",
         "list": [
