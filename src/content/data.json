@@ -1,10 +1,10 @@
 {
-  "syncedAt": "2026-12-04T06:36:55.053Z",
+  "syncedAt": "2026-12-04T07:29:52.638Z",
   "lastMerge": {
-    "at": "2026-12-04T06:28:03Z",
+    "at": "2026-12-04T06:59:54Z",
     "repo": "moesuito-dev/victory-native",
-    "number": 175,
-    "url": "https://github.com/moesuito-dev/victory-native/pull/175"
+    "number": 180,
+    "url": "https://github.com/moesuito-dev/victory-native/pull/180"
   },
   "tasks": [
     {
@@ -1163,7 +1163,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-04T06:36:55.051Z",
+    "generatedAt": "2026-12-04T07:29:52.636Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1381,7 +1381,7 @@
         "avatar": "https://github.com/OnlyMaybe2030.png?size=96",
         "points": 101.2,
         "prs": 12,
-        "reviews": 7,
+        "reviews": 8,
         "reviewPoints": 11,
         "firstMerge": "2026-11-30T04:48:46Z",
         "list": [
@@ -1563,8 +1563,8 @@
         "rank": 4,
         "login": "LightzzN0C0DE",
         "avatar": "https://github.com/LightzzN0C0DE.png?size=96",
-        "points": 88.7,
-        "prs": 11,
+        "points": 89.7,
+        "prs": 12,
         "reviews": 0,
         "reviewPoints": 0,
         "firstMerge": "2026-12-01T21:19:43Z",
@@ -1647,6 +1647,14 @@
             "size": 0,
             "difficulty": 1,
             "evidence": 1,
+            "total": 1
+          },
+          {
+            "repo": "victory-native",
+            "number": 179,
+            "size": 0,
+            "difficulty": null,
+            "evidence": null,
             "total": 1
           },
           {
@@ -2387,8 +2395,8 @@
         "rank": 14,
         "login": "PedroHRamos",
         "avatar": "https://github.com/PedroHRamos.png?size=96",
-        "points": 30.4,
-        "prs": 8,
+        "points": 31.4,
+        "prs": 9,
         "reviews": 1,
         "reviewPoints": 3,
         "firstMerge": "2026-12-01T18:49:22Z",
@@ -2431,6 +2439,14 @@
             "size": 0,
             "difficulty": 1,
             "evidence": 1,
+            "total": 1
+          },
+          {
+            "repo": "porto",
+            "number": 435,
+            "size": 0.1,
+            "difficulty": null,
+            "evidence": null,
             "total": 1
           },
           {
