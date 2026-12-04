@@ -1,10 +1,10 @@
 {
-  "syncedAt": "2026-12-04T21:32:02.733Z",
+  "syncedAt": "2026-12-04T21:40:56.231Z",
   "lastMerge": {
-    "at": "2026-12-04T21:01:11Z",
-    "repo": "moesuito-dev/victory-native",
-    "number": 203,
-    "url": "https://github.com/moesuito-dev/victory-native/pull/203"
+    "at": "2026-12-04T21:38:30Z",
+    "repo": "moesuito-dev/porto",
+    "number": 497,
+    "url": "https://github.com/moesuito-dev/porto/pull/497"
   },
   "trackCounts": {
     "bench": {
@@ -1200,7 +1200,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-04T21:32:02.731Z",
+    "generatedAt": "2026-12-04T21:40:56.228Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -2358,7 +2358,7 @@
         "avatar": "https://github.com/filipesampay.png?size=96",
         "points": 56,
         "prs": 0,
-        "reviews": 22,
+        "reviews": 23,
         "reviewPoints": 56,
         "firstMerge": null,
         "list": []
