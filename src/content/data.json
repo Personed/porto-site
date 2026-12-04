@@ -1,10 +1,10 @@
 {
-  "syncedAt": "2026-12-04T12:36:32.698Z",
+  "syncedAt": "2026-12-04T13:29:48.533Z",
   "lastMerge": {
-    "at": "2026-12-04T12:33:28Z",
+    "at": "2026-12-04T13:12:46Z",
     "repo": "moesuito-dev/victory-native",
-    "number": 187,
-    "url": "https://github.com/moesuito-dev/victory-native/pull/187"
+    "number": 189,
+    "url": "https://github.com/moesuito-dev/victory-native/pull/189"
   },
   "tasks": [
     {
@@ -1163,7 +1163,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-04T12:36:32.697Z",
+    "generatedAt": "2026-12-04T13:29:48.531Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1177,7 +1177,7 @@
         "avatar": "https://github.com/lucassoarescode.png?size=96",
         "points": 133.4,
         "prs": 24,
-        "reviews": 1,
+        "reviews": 2,
         "reviewPoints": 1,
         "firstMerge": "2026-11-30T20:21:34Z",
         "list": [
@@ -1981,7 +1981,7 @@
         "avatar": "https://github.com/telleszin.png?size=96",
         "points": 64,
         "prs": 7,
-        "reviews": 5,
+        "reviews": 6,
         "reviewPoints": 11,
         "firstMerge": "2026-12-02T21:49:12Z",
         "list": [
@@ -2713,7 +2713,7 @@
         "avatar": "https://github.com/GabrielAndrade419.png?size=96",
         "points": 14.9,
         "prs": 3,
-        "reviews": 0,
+        "reviews": 1,
         "reviewPoints": 0,
         "firstMerge": "2026-12-03T14:21:24Z",
         "list": [
