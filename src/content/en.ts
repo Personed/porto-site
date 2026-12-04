@@ -87,7 +87,7 @@ export const en: Content = {
     empty: 'The ranking has not been computed yet. It shows up after the next merge.',
     scale: {
       title: 'The grading scale',
-      intro: 'The same ruler applies to everyone. A grade between two levels uses the number in the middle.',
+      intro: 'The same ruler applies to everyone. For difficulty, a grade between two levels uses the number in the middle.',
       groups: [
         {
           name: 'Difficulty',

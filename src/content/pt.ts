@@ -88,7 +88,7 @@ export const pt: Content = {
     empty: 'O ranking ainda não foi calculado. Ele aparece no próximo merge.',
     scale: {
       title: 'A escala das notas',
-      intro: 'A mesma régua vale para todo mundo. Uma nota entre dois níveis usa o número do meio.',
+      intro: 'A mesma régua vale para todo mundo. Na dificuldade, uma nota entre dois níveis usa o número do meio.',
       groups: [
         {
           name: 'Dificuldade',
