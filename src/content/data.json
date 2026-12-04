@@ -1,10 +1,10 @@
 {
-  "syncedAt": "2026-12-04T16:36:56.009Z",
+  "syncedAt": "2026-12-04T17:29:54.780Z",
   "lastMerge": {
-    "at": "2026-12-04T15:57:06Z",
+    "at": "2026-12-04T17:06:35Z",
     "repo": "moesuito-dev/porto",
-    "number": 453,
-    "url": "https://github.com/moesuito-dev/porto/pull/453"
+    "number": 454,
+    "url": "https://github.com/moesuito-dev/porto/pull/454"
   },
   "tasks": [
     {
@@ -1163,7 +1163,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-04T16:36:56.007Z",
+    "generatedAt": "2026-12-04T17:29:54.778Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1567,8 +1567,8 @@
         "rank": 3,
         "login": "OnlyMaybe2030",
         "avatar": "https://github.com/OnlyMaybe2030.png?size=96",
-        "points": 110.2,
-        "prs": 13,
+        "points": 111.2,
+        "prs": 14,
         "reviews": 8,
         "reviewPoints": 14,
         "firstMerge": "2026-11-30T04:48:46Z",
@@ -1675,6 +1675,14 @@
             "size": 0,
             "difficulty": 0,
             "evidence": 1,
+            "total": 1
+          },
+          {
+            "repo": "porto",
+            "number": 454,
+            "size": 0,
+            "difficulty": null,
+            "evidence": null,
             "total": 1
           }
         ]
@@ -2113,7 +2121,7 @@
         "avatar": "https://github.com/rafaelrabaco.png?size=96",
         "points": 63.7,
         "prs": 10,
-        "reviews": 6,
+        "reviews": 10,
         "reviewPoints": 8,
         "firstMerge": "2026-12-01T17:15:27Z",
         "list": [
@@ -2591,8 +2599,8 @@
         "rank": 15,
         "login": "GabrielAndrade419",
         "avatar": "https://github.com/GabrielAndrade419.png?size=96",
-        "points": 30.5,
-        "prs": 6,
+        "points": 32.5,
+        "prs": 8,
         "reviews": 1,
         "reviewPoints": 1,
         "firstMerge": "2026-12-03T14:21:24Z",
@@ -2644,11 +2652,71 @@
             "difficulty": 2,
             "evidence": 1,
             "total": 3.1
+          },
+          {
+            "repo": "victory-native",
+            "number": 198,
+            "size": 0.1,
+            "difficulty": null,
+            "evidence": null,
+            "total": 1
+          },
+          {
+            "repo": "victory-native",
+            "number": 199,
+            "size": 0.3,
+            "difficulty": null,
+            "evidence": null,
+            "total": 1
           }
         ]
       },
       {
         "rank": 16,
+        "login": "robertoeb",
+        "avatar": "https://github.com/robertoeb.png?size=96",
+        "points": 26.1,
+        "prs": 4,
+        "reviews": 3,
+        "reviewPoints": 3,
+        "firstMerge": "2026-12-04T03:09:09Z",
+        "list": [
+          {
+            "repo": "porto-site",
+            "number": 12,
+            "size": 1.8,
+            "difficulty": 4,
+            "evidence": 2,
+            "total": 7.8
+          },
+          {
+            "repo": "porto-site",
+            "number": 13,
+            "size": 1.6,
+            "difficulty": 4,
+            "evidence": 2,
+            "total": 7.6
+          },
+          {
+            "repo": "porto-site",
+            "number": 11,
+            "size": 0.5,
+            "difficulty": 3,
+            "evidence": 2,
+            "total": 5.5
+          },
+          {
+            "repo": "porto-site",
+            "number": 14,
+            "size": 2.2,
+            "difficulty": null,
+            "evidence": null,
+            "total": 2.2
+          }
+        ]
+      },
+      {
+        "rank": 17,
         "login": "mathz11",
         "avatar": "https://github.com/mathz11.png?size=96",
         "points": 24.8,
@@ -2688,42 +2756,6 @@
             "difficulty": 3,
             "evidence": 1,
             "total": 4.1
-          }
-        ]
-      },
-      {
-        "rank": 17,
-        "login": "robertoeb",
-        "avatar": "https://github.com/robertoeb.png?size=96",
-        "points": 23.9,
-        "prs": 3,
-        "reviews": 3,
-        "reviewPoints": 3,
-        "firstMerge": "2026-12-04T03:09:09Z",
-        "list": [
-          {
-            "repo": "porto-site",
-            "number": 12,
-            "size": 1.8,
-            "difficulty": 4,
-            "evidence": 2,
-            "total": 7.8
-          },
-          {
-            "repo": "porto-site",
-            "number": 13,
-            "size": 1.6,
-            "difficulty": 4,
-            "evidence": 2,
-            "total": 7.6
-          },
-          {
-            "repo": "porto-site",
-            "number": 11,
-            "size": 0.5,
-            "difficulty": 3,
-            "evidence": 2,
-            "total": 5.5
           }
         ]
       },
@@ -2837,7 +2869,7 @@
         "avatar": "https://github.com/filipesampay.png?size=96",
         "points": 11,
         "prs": 0,
-        "reviews": 7,
+        "reviews": 10,
         "reviewPoints": 11,
         "firstMerge": null,
         "list": []
