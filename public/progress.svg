@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="294" viewBox="0 0 820 294" role="img" aria-label="Porto progress: 92 of 153 tasks done (60%), as of porto b721b8d · 2026-12-05">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="294" viewBox="0 0 820 294" role="img" aria-label="Porto progress: 95 of 154 tasks done (62%), as of porto 595979b · 2026-12-05">
 <style>
   .t { fill: #1f2328; font: 600 15px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
   .s { fill: #59636e; font: 13px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
@@ -10,36 +10,36 @@
   }
 </style>
 <rect class="card" x="0.5" y="0.5" width="819" height="293" rx="12"/>
-<text class="big" x="24" y="46">60%</text>
+<text class="big" x="24" y="46">62%</text>
 <text class="t" x="116" y="32">Porto progress</text>
-<text class="s" x="796" y="32" text-anchor="end">as of porto b721b8d · 2026-12-05</text>
-<text class="s" x="116" y="51">92 of 153 tasks done · 38 in progress · 1 free to claim</text>
+<text class="s" x="796" y="32" text-anchor="end">as of porto 595979b · 2026-12-05</text>
+<text class="s" x="116" y="51">95 of 154 tasks done · 35 in progress · 2 free to claim</text>
 <rect class="bg" x="24" y="68" width="772" height="16" rx="8"/>
 <clipPath id="bar"><rect x="24" y="68" width="772" height="16" rx="8"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24" y="68" width="464.2" height="16" fill="#8250df"/>
-<rect x="488.2" y="68" width="191.7" height="16" fill="#d4a72c"/>
-<rect x="679.9" y="68" width="5" height="16" fill="#2da44e"/>
-<rect x="685" y="68" width="100.9" height="16" fill="#8c959f"/>
-<rect x="785.9" y="68" width="10.1" height="16" fill="#e16f24"/>
+<rect x="24" y="68" width="476.2" height="16" fill="#8250df"/>
+<rect x="500.2" y="68" width="175.5" height="16" fill="#d4a72c"/>
+<rect x="675.7" y="68" width="10" height="16" fill="#2da44e"/>
+<rect x="685.7" y="68" width="100.3" height="16" fill="#8c959f"/>
+<rect x="786" y="68" width="10" height="16" fill="#e16f24"/>
 </g>
-<rect x="24" y="98" width="11" height="11" rx="3" fill="#8250df"/><text class="s" x="40" y="108">Done 92</text>
-<rect x="105" y="98" width="11" height="11" rx="3" fill="#d4a72c"/><text class="s" x="121" y="108">In progress 38</text>
-<rect x="231" y="98" width="11" height="11" rx="3" fill="#2da44e"/><text class="s" x="247" y="108">Free 1</text>
+<rect x="24" y="98" width="11" height="11" rx="3" fill="#8250df"/><text class="s" x="40" y="108">Done 95</text>
+<rect x="105" y="98" width="11" height="11" rx="3" fill="#d4a72c"/><text class="s" x="121" y="108">In progress 35</text>
+<rect x="231" y="98" width="11" height="11" rx="3" fill="#2da44e"/><text class="s" x="247" y="108">Free 2</text>
 <rect x="306" y="98" width="11" height="11" rx="3" fill="#8c959f"/><text class="s" x="322" y="108">Blocked 20</text>
 <rect x="406" y="98" width="11" height="11" rx="3" fill="#e16f24"/><text class="s" x="422" y="108">Needs maintainer 2</text>
 <text class="s" x="24" y="150">Bench (M)</text><rect class="bg" x="214" y="140" width="512" height="10" rx="5"/>
 <clipPath id="cbench"><rect x="214" y="140" width="512" height="10" rx="5"/></clipPath><g clip-path="url(#cbench)"><rect x="214" y="140" width="387.9" height="10" fill="#8250df"/><rect x="601.9" y="140" width="108.6" height="10" fill="#d4a72c"/></g>
 <text class="s" x="796" y="150" text-anchor="end">25/33</text>
 <text class="s" x="24" y="176">Studies (E)</text><rect class="bg" x="214" y="166" width="512" height="10" rx="5"/>
-<clipPath id="cstudy"><rect x="214" y="166" width="512" height="10" rx="5"/></clipPath><g clip-path="url(#cstudy)"><rect x="214" y="166" width="416" height="10" fill="#8250df"/><rect x="630" y="166" width="74.7" height="10" fill="#d4a72c"/></g>
-<text class="s" x="796" y="176" text-anchor="end">39/48</text>
+<clipPath id="cstudy"><rect x="214" y="166" width="512" height="10" rx="5"/></clipPath><g clip-path="url(#cstudy)"><rect x="214" y="166" width="426.7" height="10" fill="#8250df"/><rect x="640.7" y="166" width="64" height="10" fill="#d4a72c"/></g>
+<text class="s" x="796" y="176" text-anchor="end">40/48</text>
 <text class="s" x="24" y="202">Proofs in VIctory (V)</text><rect class="bg" x="214" y="192" width="512" height="10" rx="5"/>
 <clipPath id="cpoc"><rect x="214" y="192" width="512" height="10" rx="5"/></clipPath><g clip-path="url(#cpoc)"><rect x="214" y="192" width="179.2" height="10" fill="#8250df"/><rect x="393.2" y="192" width="204.8" height="10" fill="#d4a72c"/></g>
 <text class="s" x="796" y="202" text-anchor="end">7/20</text>
 <text class="s" x="24" y="228">Porto core (N)</text><rect class="bg" x="214" y="218" width="512" height="10" rx="5"/>
-<clipPath id="ccore"><rect x="214" y="218" width="512" height="10" rx="5"/></clipPath><g clip-path="url(#ccore)"><rect x="214" y="218" width="206.8" height="10" fill="#8250df"/><rect x="420.8" y="218" width="157.5" height="10" fill="#d4a72c"/></g>
-<text class="s" x="796" y="228" text-anchor="end">21/52</text>
+<clipPath id="ccore"><rect x="214" y="218" width="512" height="10" rx="5"/></clipPath><g clip-path="url(#ccore)"><rect x="214" y="218" width="222.2" height="10" fill="#8250df"/><rect x="436.2" y="218" width="135.2" height="10" fill="#d4a72c"/></g>
+<text class="s" x="796" y="228" text-anchor="end">23/53</text>
 <text class="s" x="24" y="266">Gates (5 of 12 green)</text>
 <rect x="214" y="252" width="40" height="20" rx="10" fill="#2da44e"><title>G1: green</title></rect><text class="g" x="234" y="266" text-anchor="middle">G1</text>
 <rect x="260" y="252" width="40" height="20" rx="10" fill="#2da44e"><title>G2: green</title></rect><text class="g" x="280" y="266" text-anchor="middle">G2</text>
