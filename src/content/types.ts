@@ -100,6 +100,8 @@ export interface Content {
       byState: string
       results: string
       empty: string
+      /** A plain, public name for each task: the titles in the private repository are never published. */
+      labels: Record<string, string>
     }
     decisions: { title: string; intro: string; items: { id: string; title: string; proposed?: boolean }[]; living: string }
     contribute: { title: string; intro: string; steps: Titled[]; rules: string[] }

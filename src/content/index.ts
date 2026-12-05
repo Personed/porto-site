@@ -14,7 +14,6 @@ export const links = {
 
 export interface Task {
   id: string
-  title: string
   track: Track
   stage: number
   state: TaskState
@@ -24,7 +23,6 @@ export interface Task {
 }
 export interface Gate {
   id: string
-  name: string
   state: GateState
 }
 
@@ -36,7 +34,6 @@ export interface LastMerge {
   at: string
   repo: string
   number: number
-  url: string
 }
 export const lastMerge = (data.lastMerge ?? null) as LastMerge | null
 

@@ -144,7 +144,7 @@ export function ProgressCard({ c, compact = false }: { c: Content; compact?: boo
           return (
             <span
               key={g.id}
-              title={`${g.id} · ${c.progress.gateHelp[g.id] ?? g.name}: ${label}`}
+              title={`${g.id} · ${c.progress.gateHelp[g.id] ?? c.progress.gatesTitle}: ${label}`}
               className="rounded-full px-2.5 py-0.5 font-mono text-[11px] font-semibold"
               style={{ background: style.background, color: style.color }}
             >

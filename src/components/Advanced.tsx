@@ -314,7 +314,7 @@ function TaskList({ c }: { c: Content }) {
           <li key={t.id} className="flex flex-wrap items-center gap-3 rounded-xl border border-line bg-panel px-4 py-3">
             <span className="w-12 shrink-0 font-mono text-sm font-semibold text-accent">{t.id}</span>
             <span className="min-w-0 flex-1 text-sm text-ink-2">
-              {t.title}
+              {c.advanced.tasks.labels[t.id] ?? c.tracks[t.track]}
               {(t.blockedBy.length > 0 || t.gates.length > 0) && t.state !== 'done' && (
                 <span className="mt-0.5 block text-xs text-muted">← {[...t.blockedBy, ...t.gates].join(', ')}</span>
               )}

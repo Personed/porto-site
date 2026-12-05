@@ -22,6 +22,20 @@ function refsOf(task, field, label) {
 }
 
 /**
+ * The page is public: refuse task titles, gate names and links to the organisation's repositories.
+ * @param {{ tasks: object[], gates: object[] }} data
+ * @returns {true}
+ */
+export function assertPublic(data) {
+  for (const x of [...data.tasks, ...data.gates]) {
+    if ('title' in x || 'name' in x) fail(`${x.id}: titles and names from the private repository are not published`)
+  }
+  const link = JSON.stringify(data).match(/github\.com\/moesuito-dev\/[^"]*/i)
+  if (link) fail(`link to a private repository: ${link[0]}`)
+  return true
+}
+
+/**
  * @param {unknown} tasks
  * @param {unknown} gates
  * @returns {true}
@@ -35,7 +49,6 @@ export function validateData(tasks, gates) {
     const label = labelOf(task, index)
     if (!task || typeof task !== 'object') fail(`${label} must be an object`)
     if (typeof task.id !== 'string' || !task.id.trim()) fail(`${label}: id must be a non-empty string`)
-    if (typeof task.title !== 'string' || !task.title.trim()) fail(`${label}: title must be a non-empty string`)
     if (taskIds.has(task.id)) fail(`${label}: duplicate task id "${task.id}"`)
     taskIds.add(task.id)
     if (!TRACKS.includes(task.track)) fail(`${label}: unknown track "${task.track}" (expected one of ${TRACKS.join(', ')})`)
