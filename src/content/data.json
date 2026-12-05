@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-05T09:29:52.220Z",
+  "syncedAt": "2026-12-05T09:32:43.379Z",
   "lastMerge": {
     "at": "2026-12-05T08:58:28Z",
     "repo": "moesuito-dev/victory-native",
@@ -1102,7 +1102,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-05T09:29:52.219Z",
+    "generatedAt": "2026-12-05T09:32:43.378Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -2205,7 +2205,7 @@
         "rank": 8,
         "login": "PedroHRamos",
         "avatar": "https://github.com/PedroHRamos.png?size=96",
-        "points": 123.5,
+        "points": 129,
         "prs": 17,
         "reviews": 9,
         "reviewPoints": 15,
@@ -2277,6 +2277,14 @@
           },
           {
             "repo": "victory-native",
+            "number": 295,
+            "size": 0.5,
+            "difficulty": 4,
+            "evidence": 2,
+            "total": 6.5
+          },
+          {
+            "repo": "victory-native",
             "number": 112,
             "size": 0.1,
             "difficulty": 3,
@@ -2313,14 +2321,6 @@
             "size": 0,
             "difficulty": 1,
             "evidence": 1,
-            "total": 1
-          },
-          {
-            "repo": "victory-native",
-            "number": 295,
-            "size": 0.5,
-            "difficulty": null,
-            "evidence": null,
             "total": 1
           },
           {
@@ -3363,6 +3363,17 @@
       },
       {
         "rank": 22,
+        "login": "julianu37",
+        "avatar": "https://github.com/julianu37.png?size=96",
+        "points": 26,
+        "prs": 0,
+        "reviews": 17,
+        "reviewPoints": 26,
+        "firstMerge": null,
+        "list": []
+      },
+      {
+        "rank": 23,
         "login": "mathz11",
         "avatar": "https://github.com/mathz11.png?size=96",
         "points": 24.8,
@@ -3404,17 +3415,6 @@
             "total": 4.1
           }
         ]
-      },
-      {
-        "rank": 23,
-        "login": "julianu37",
-        "avatar": "https://github.com/julianu37.png?size=96",
-        "points": 24,
-        "prs": 0,
-        "reviews": 17,
-        "reviewPoints": 24,
-        "firstMerge": null,
-        "list": []
       },
       {
         "rank": 24,
