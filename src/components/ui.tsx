@@ -1,6 +1,6 @@
 import { Fragment, type ComponentProps, type ReactNode } from 'react'
 import type { Content, Evidence, TaskState } from '../content/types'
-import { gates, stateOrder, sum, tasks, trackCounts, trackOrder } from '../content'
+import { gates, stateOrder, sum, trackCounts, trackOrder } from '../content'
 
 /** Renders **bold** and `code` inside content strings. */
 export function Inline({ text }: { text: string }) {
@@ -85,7 +85,7 @@ export function ProgressCard({ c, compact = false }: { c: Content; compact?: boo
   const n = Object.fromEntries(stateOrder.map((s) => [s, trackOrder.reduce((a, t) => a + trackCounts[t][s], 0)])) as Record<TaskState, number>
   const total = sum(n)
   const pct = total ? Math.round((100 * n.done) / total) : 0
-  const wip = tasks.filter((t) => t.state === 'in-progress')
+  const wip = trackOrder.filter((t) => trackCounts[t]['in-progress'])
   const green = gates.filter((g) => g.state === 'green').length
   return (
     <Card className="relative overflow-hidden">
@@ -144,7 +144,7 @@ export function ProgressCard({ c, compact = false }: { c: Content; compact?: boo
           return (
             <span
               key={g.id}
-              title={`${g.id} · ${g.name}: ${label}`}
+              title={`${g.id} · ${c.progress.gateHelp[g.id] ?? c.progress.gatesTitle}: ${label}`}
               className="rounded-full px-2.5 py-0.5 font-mono text-[11px] font-semibold"
               style={{ background: style.background, color: style.color }}
             >
@@ -157,9 +157,9 @@ export function ProgressCard({ c, compact = false }: { c: Content; compact?: boo
 
       <p className="mt-5 text-sm text-muted">
         <span className="font-medium text-ink-2">{c.progress.inProgressNow}:</span>{' '}
-        {wip.length ? wip.map((t) => `${t.id} — ${t.title}`).join(' · ') : c.progress.nothingInProgress}
+        {wip.length ? wip.map((t) => `${c.tracks[t]}: ${trackCounts[t]['in-progress']}`).join(' · ') : c.progress.nothingInProgress}
       </p>
-      {!compact && <p className="mt-2 text-xs text-muted/80">{c.progress.note}</p>}
+      <p className="mt-2 text-xs text-muted/80">{c.progress.note}</p>
     </Card>
   )
 }

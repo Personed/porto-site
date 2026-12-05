@@ -1,11 +1,10 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { validateData } from './validate-data.mjs'
+import { assertPublic, validateData } from './validate-data.mjs'
 
 const task = (overrides = {}) => ({
   id: 'M1',
-  title: 'A task',
   track: 'bench',
   stage: 0,
   state: 'done',
@@ -15,7 +14,7 @@ const task = (overrides = {}) => ({
   ...overrides,
 })
 
-const gate = (overrides = {}) => ({ id: 'G1', name: 'A gate', state: 'green', ...overrides })
+const gate = (overrides = {}) => ({ id: 'G1', state: 'green', ...overrides })
 
 test('accepts valid tasks, gates and references', () => {
   const data = [
@@ -30,13 +29,20 @@ test('accepts the current generated data.json', () => {
   assert.equal(validateData(data.tasks, data.gates), true)
 })
 
-test('rejects empty ids and titles', () => {
+test('rejects empty ids', () => {
   assert.throws(() => validateData([task({ id: '' })], [gate()]), /id must be a non-empty string/)
-  assert.throws(() => validateData([task({ title: '   ' })], [gate()]), /title must be a non-empty string/)
 })
 
 test('rejects duplicate task ids', () => {
-  assert.throws(() => validateData([task(), task({ title: 'Other' })], [gate()]), /duplicate task id "M1"/)
+  assert.throws(() => validateData([task(), task({ stage: 1 })], [gate()]), /duplicate task id "M1"/)
+})
+
+test('refuses to publish private titles, names and links', () => {
+  const data = (extra = {}) => ({ tasks: [task()], gates: [gate()], lastMerge: { repo: 'moesuito-dev/porto', number: 1 }, ...extra })
+  assert.equal(assertPublic(data()), true)
+  assert.throws(() => assertPublic(data({ tasks: [task({ title: 'X' })] })), /not published/)
+  assert.throws(() => assertPublic(data({ gates: [gate({ name: 'X' })] })), /not published/)
+  assert.throws(() => assertPublic(data({ lastMerge: { url: 'https://github.com/moesuito-dev/porto/pull/1' } })), /private repository/)
 })
 
 test('rejects unknown tracks', () => {

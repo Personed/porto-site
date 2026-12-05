@@ -1,6 +1,7 @@
 // Pulls the public progress data from a local checkout of the (private) porto repository
-// into src/content/data.json: task IDs, titles, tracks, stages and states, and the gates.
-// Nothing else crosses: no file paths, no issue text, and no people except the contributor
+// into src/content/data.json: task IDs, tracks, stages and states, and the gates.
+// Nothing else crosses: no titles (the page has its own plain labels, in src/content/en.ts and pt.ts),
+// no links to the private repositories, no file paths, no issue text, and no people except the contributor
 // ranking (scripts/ranking.mjs), which keeps only public GitHub logins and avatar URLs.
 //
 //   PORTO_DIR=../porto npm run sync        (default: ../porto)
@@ -15,7 +16,7 @@ import { join, resolve } from 'node:path'
 import { parseFrontMatter, requireKeys } from './frontmatter.mjs'
 import { contributorRanking } from './ranking.mjs'
 import { trackCounts } from './track-counts.mjs'
-import { validateData } from './validate-data.mjs'
+import { assertPublic, validateData } from './validate-data.mjs'
 
 const porto = resolve(process.env.PORTO_DIR ?? '../porto')
 if (!existsSync(join(porto, 'docs/tasks'))) {
@@ -33,11 +34,10 @@ for (const dir of readdirSync(join(porto, 'docs/tasks'))) {
     const fm = parseFrontMatter(readFileSync(join(full, f), 'utf8'))
     if (fm?.kind === 'parent') parents.add(Number(fm.issue))
     if (!fm || fm.kind === 'parent') continue
-    requireKeys(fm, ['id', 'title', 'track', 'stage'], f)
+    requireKeys(fm, ['id', 'track', 'stage'], f)
     const field = (key) => fm[key] ?? fm[key.replaceAll('_', '-')]
     tasks.push({
       id: fm.id,
-      title: fm.title,
       track: fm.track,
       stage: Number(fm.stage),
       status: fm.status,
@@ -100,7 +100,7 @@ const gateState = (cell) => {
 const gates = []
 for (const line of readFileSync(join(porto, 'docs/STATUS.md'), 'utf8').split(/\r?\n/)) {
   const m = line.match(/^\| ((?:G|R)\d) \| ([^|]+)\| ([^|]+)\|/)
-  if (m) gates.push({ id: m[1], name: m[2].trim(), state: gateState(m[3]) })
+  if (m) gates.push({ id: m[1], state: gateState(m[3]) })
 }
 
 // Most recent merged PR across the public-facing repos; null when gh is unavailable.
@@ -108,12 +108,12 @@ function lastMergedPr(repo) {
   try {
     // `gh pr list` orders by creation, not by merge time: take a window and keep the latest merge.
     const prs = JSON.parse(
-      execFileSync('gh', ['pr', 'list', '--repo', repo, '--state', 'merged', '--limit', '100', '--json', 'number,mergedAt,url'], {
+      execFileSync('gh', ['pr', 'list', '--repo', repo, '--state', 'merged', '--limit', '100', '--json', 'number,mergedAt'], {
         encoding: 'utf8',
       }),
     )
     const pr = prs.sort((x, y) => Date.parse(y.mergedAt) - Date.parse(x.mergedAt))[0]
-    return pr ? { at: pr.mergedAt, repo, number: pr.number, url: pr.url } : null
+    return pr ? { at: pr.mergedAt, repo, number: pr.number } : null
   } catch {
     return null
   }
@@ -152,6 +152,7 @@ if (!counts) {
 const data = { syncedAt: new Date().toISOString(), lastMerge, trackCounts: counts ?? undefined, tasks: out, gates, ranking }
 // Refuse to publish broken data: a bad reference or state is a sync bug, not a page value.
 validateData(out, gates)
+assertPublic(data)
 writeFileSync('src/content/data.json', JSON.stringify(data, null, 2) + '\n')
 const count = (s) => out.filter((t) => t.state === s).length
 const perTrack = Object.entries(counts ?? {}).map(([t, n]) => `${t} ${n.done}/${Object.values(n).reduce((a, b) => a + b, 0)}`)
