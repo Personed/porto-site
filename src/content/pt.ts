@@ -100,6 +100,18 @@ export const pt: Content = {
     },
     generated: 'Calculado em',
     empty: 'O ranking ainda não foi calculado. Ele aparece no próximo merge.',
+    prizes: {
+      title: 'Prêmios',
+      intro: 'Os lugares vêm do ranking ponderado desta página, e os prêmios são pagos no fim do projeto.',
+      places: [
+        ['1º', 'R$ 500'],
+        ['2º', 'R$ 400'],
+        ['3º', 'R$ 300'],
+        ['4º', 'R$ 250'],
+        ['5º', 'R$ 150'],
+        ['6º a 10º', 'Acesso gratuito ao curso "Método Mapa"'],
+      ],
+    },
     scale: {
       title: 'A escala das notas',
       intro: 'A mesma régua vale para todo mundo. Na dificuldade, uma nota entre dois níveis usa o número do meio.',

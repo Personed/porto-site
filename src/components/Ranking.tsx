@@ -114,6 +114,23 @@ export function Ranking({ c, lang }: { c: Content; lang: Lang }) {
         </div>
       </section>
 
+      <section className="border-t border-line-soft py-12 sm:py-16" aria-labelledby="ranking-prizes">
+        <div className="wrap">
+          <h2 id="ranking-prizes" className="text-2xl font-semibold tracking-tight text-ink">{r.prizes.title}</h2>
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted">{r.prizes.intro}</p>
+          <Card className="mt-8 p-0 sm:p-0">
+            <ol>
+              {r.prizes.places.map(([place, prize]) => (
+                <li key={place} className="flex items-baseline justify-between gap-4 border-b border-line-soft px-4 py-3 last:border-0 sm:px-5">
+                  <span className="font-medium text-ink">{place}</span>
+                  <span className="text-right text-ink-2">{prize}</span>
+                </li>
+              ))}
+            </ol>
+          </Card>
+        </div>
+      </section>
+
       <section className="border-t border-line-soft py-12 sm:py-16" aria-labelledby="ranking-scale">
         <div className="wrap">
           <h2 id="ranking-scale" className="text-2xl font-semibold tracking-tight text-ink">{r.scale.title}</h2>

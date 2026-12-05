@@ -99,6 +99,18 @@ export const en: Content = {
     },
     generated: 'Computed',
     empty: 'The ranking has not been computed yet. It shows up after the next merge.',
+    prizes: {
+      title: 'Prizes',
+      intro: 'The places come from the weighted ranking on this page, and the prizes are paid at the end of the project.',
+      places: [
+        ['1st', 'R$ 500'],
+        ['2nd', 'R$ 400'],
+        ['3rd', 'R$ 300'],
+        ['4th', 'R$ 250'],
+        ['5th', 'R$ 150'],
+        ['6th to 10th', 'Free access to the "Método Mapa" course'],
+      ],
+    },
     scale: {
       title: 'The grading scale',
       intro: 'The same ruler applies to everyone. For difficulty, a grade between two levels uses the number in the middle.',
