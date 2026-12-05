@@ -48,6 +48,8 @@ export interface Content {
     gatesGreen: string
     gateStates: Record<GateState, string>
     note: string
+    /** What each gate asks, in plain words (the tooltip of its pill). */
+    gateHelp: Record<string, string>
   }
   ranking: {
     eyebrow: string

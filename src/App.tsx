@@ -239,9 +239,10 @@ function Page() {
             <p>
               {c.meta.lastMerge}{' '}
               <time dateTime={lastMerge.at} className="font-medium text-ink-2">{formatDateTime(lastMerge.at, lang)}</time>{' · '}
-              <a href={lastMerge.url} target="_blank" rel="noopener noreferrer" className="font-medium text-ink-2 underline underline-offset-4 transition hover:text-ink">
+              {/* Not a link: the repositories are private, so a visitor would only get a 404. */}
+              <span className="font-medium text-ink-2">
                 {lastMerge.repo.split('/')[1]}#{lastMerge.number}
-              </a>
+              </span>
             </p>
           )}
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1">

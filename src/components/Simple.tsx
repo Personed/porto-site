@@ -55,9 +55,9 @@ export function Simple({ c, lang, onAdvanced }: { c: Content; lang: Lang; onAdva
         <ol className="grid gap-4 md:grid-cols-3">
           {s.now.items.map((it, i) => (
             <li key={it.title}>
-              <Card className={`h-full ${i === 0 ? 'border-orange-400/20' : i === 1 ? 'border-line' : 'border-accent/30'}`}>
-                <p className={`mb-3 inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider ${i === 0 ? 'text-orange-300' : i === 1 ? 'text-muted' : 'text-accent'}`}>
-                  <span className={`size-2 rounded-full ${i === 0 ? 'bg-orange-300' : i === 1 ? 'bg-muted' : 'bg-accent'}`} aria-hidden /> {it.tag}
+              <Card className={`h-full ${i === 0 ? 'border-orange-400/20' : i === 1 ? 'border-accent/30' : 'border-line'}`}>
+                <p className={`mb-3 inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider ${i === 0 ? 'text-orange-300' : i === 1 ? 'text-accent' : 'text-muted'}`}>
+                  <span className={`size-2 rounded-full ${i === 0 ? 'bg-orange-300' : i === 1 ? 'bg-accent' : 'bg-muted'}`} aria-hidden /> {it.tag}
                 </p>
                 <h3 className="text-lg font-semibold text-ink">{it.title}</h3>
                 <p className="mt-2 leading-relaxed text-muted"><Inline text={it.text} /></p>
@@ -124,11 +124,11 @@ export function Simple({ c, lang, onAdvanced }: { c: Content; lang: Lang; onAdva
         <ol className="grid gap-3 md:grid-cols-5">
           {s.road.stages.map((st, i) => (
             <li key={st.title} className="relative">
-              <Card className={`h-full ${i < 2 ? 'border-accent/30' : ''}`}>
+              <Card className={`h-full ${i < 3 ? 'border-accent/30' : ''}`}>
                 <p className="font-mono text-xs text-muted">0{i}</p>
                 <h3 className="mt-1 font-semibold text-ink">{st.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted">{st.text}</p>
-                <p className={`mt-4 inline-block rounded-full px-2.5 py-0.5 text-xs font-medium ${i < 2 ? 'bg-accent/15 text-accent' : i === 2 ? 'bg-yellow-300/10 text-yellow-200' : 'bg-line text-muted'}`}>
+                <p className={`mt-4 inline-block rounded-full px-2.5 py-0.5 text-xs font-medium ${i < 3 ? 'bg-accent/15 text-accent' : i === 3 ? 'bg-yellow-300/10 text-yellow-200' : 'bg-line text-muted'}`}>
                   {st.when}
                 </p>
               </Card>

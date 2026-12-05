@@ -25,7 +25,7 @@ export function Advanced({ c }: { c: Content }) {
       <section className="relative overflow-hidden">
         <div className="grid-bg pointer-events-none absolute inset-0" aria-hidden />
         <div className="wrap relative py-14 sm:py-20">
-          <p className="enter mb-4 font-mono text-xs uppercase tracking-[0.2em] text-accent">PLAN.md · v3</p>
+          <p className="enter mb-4 font-mono text-xs uppercase tracking-[0.2em] text-accent">plan · v3</p>
           <h1 className="enter enter-2 max-w-3xl text-4xl font-semibold tracking-tight text-ink sm:text-5xl">{a.intro.title}</h1>
           <p className="enter enter-3 mt-6 max-w-3xl text-lg leading-relaxed text-ink-2"><Inline text={a.intro.lead} /></p>
           <nav className="enter enter-3 mt-8 flex flex-wrap gap-2" aria-label={a.intro.title}>
@@ -38,7 +38,7 @@ export function Advanced({ c }: { c: Content }) {
         </div>
       </section>
 
-      <Section id="state" eyebrow="STATUS.md" title={a.state.title} intro={a.state.intro}>
+      <Section id="state" eyebrow="status" title={a.state.title} intro={a.state.intro}>
         <Card className="overflow-x-auto p-0 sm:p-0" role="region" aria-label={a.state.title} tabIndex={0}>
           <table className="w-full min-w-[36rem] text-left text-sm">
             <tbody>
@@ -201,14 +201,14 @@ export function Advanced({ c }: { c: Content }) {
         </div>
       </Section>
 
-      <Section id="tasks" eyebrow="docs/tasks" title={a.tasks.title} intro={a.tasks.intro}>
+      <Section id="tasks" eyebrow="tasks" title={a.tasks.title} intro={a.tasks.intro}>
         <ProgressCard c={c} />
         <TaskList c={c} />
       </Section>
 
       <EffortSection c={c} id="effort" eyebrow="estimate" />
 
-      <Section id="decisions" eyebrow="docs/adr" title={a.decisions.title} intro={a.decisions.intro}>
+      <Section id="decisions" eyebrow="decisions" title={a.decisions.title} intro={a.decisions.intro}>
         <div className="grid gap-2 md:grid-cols-2">
           {a.decisions.items.map((d) => (
             <div key={d.id} className="flex items-start gap-3 rounded-xl border border-line bg-panel px-4 py-3">
@@ -221,7 +221,7 @@ export function Advanced({ c }: { c: Content }) {
         <p className="mt-4 text-sm text-ink-2">{a.decisions.living}</p>
       </Section>
 
-      <Section id="contribute" eyebrow="AGENTS.md" title={a.contribute.title} intro={a.contribute.intro}>
+      <Section id="contribute" eyebrow="contribute" title={a.contribute.title} intro={a.contribute.intro}>
         <ol className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
           {a.contribute.steps.map((s, i) => (
             <li key={s.title}>
