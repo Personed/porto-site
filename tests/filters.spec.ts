@@ -13,7 +13,7 @@ test('task filter chips are pressed buttons in two distinctly labelled groups', 
   await expect(allTracks).toHaveAttribute('aria-pressed', 'true')
   await expect(allStates).toHaveAttribute('aria-pressed', 'true')
 
-  const bench = tracks.getByRole('button', { name: 'Bench (M)' })
+  const bench = tracks.getByRole('button', { name: 'Test bench (M)' })
   await bench.click()
   await expect(bench).toHaveAttribute('aria-pressed', 'true')
   await expect(allTracks).toHaveAttribute('aria-pressed', 'false')

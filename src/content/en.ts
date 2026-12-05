@@ -53,7 +53,7 @@ export const en: Content = {
       green: 'green',
       red: 'red',
     },
-    note: 'This counts tasks, not effort: a small task and a big one count the same.',
+    note: 'This counts tasks, not effort: a small task and a big one count the same. It includes tasks that are not in the list on the Advanced tab.',
     gateHelp: {
       G1: 'we know every place where the game asks for a drawing',
       G2: 'we understand what the game is asking for',
@@ -404,8 +404,8 @@ export const en: Content = {
       ],
     },
     tasks: {
-      title: 'Every task',
-      intro: 'Each task has a file with a closed scope and acceptance criteria, and an issue with its live state. One task, one owner: claims go through a script that refuses a task that is taken or blocked.',
+      title: 'Tasks in detail',
+      intro: 'These are the tasks with a written scope and acceptance criteria. The progress card also counts tasks that are not written up that way, so its total is higher. One task, one owner: claims go through a script that refuses a task that is taken or blocked.',
       allTracks: 'All tracks',
       allStates: 'All states',
       byTrack: 'Filter by track',

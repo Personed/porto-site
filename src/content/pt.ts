@@ -54,7 +54,7 @@ export const pt: Content = {
       green: 'verde',
       red: 'vermelho',
     },
-    note: 'Aqui contam as tarefas, não o esforço: uma tarefa pequena e uma grande valem o mesmo.',
+    note: 'Aqui contam as tarefas, não o esforço: uma tarefa pequena e uma grande valem o mesmo. Entram também tarefas que não estão na lista da aba Avançado.',
     gateHelp: {
       G1: 'sabemos todos os lugares em que o jogo pede um desenho',
       G2: 'entendemos o que o jogo está pedindo',
@@ -405,8 +405,8 @@ export const pt: Content = {
       ],
     },
     tasks: {
-      title: 'Todas as tarefas',
-      intro: 'Cada tarefa tem um arquivo com escopo fechado e critérios de aceite, e uma issue com o estado ao vivo. Uma tarefa, um dono: o claim é feito por um script que recusa tarefa ocupada ou bloqueada.',
+      title: 'Tarefas em detalhe',
+      intro: 'Estas são as tarefas com escopo e critérios de aceite escritos. O cartão de progresso também conta tarefas sem esse detalhamento, por isso o total dele é maior. Uma tarefa, um dono: o claim é feito por um script que recusa tarefa ocupada ou bloqueada.',
       allTracks: 'Todas as trilhas',
       allStates: 'Todos os estados',
       byTrack: 'Filtrar por trilha',
