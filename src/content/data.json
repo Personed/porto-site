@@ -1,15 +1,15 @@
 {
-  "syncedAt": "2026-12-05T08:33:09.307Z",
+  "syncedAt": "2026-12-05T09:29:52.220Z",
   "lastMerge": {
-    "at": "2026-12-05T08:03:47Z",
+    "at": "2026-12-05T08:58:28Z",
     "repo": "moesuito-dev/victory-native",
-    "number": 293
+    "number": 297
   },
   "trackCounts": {
     "bench": {
-      "done": 26,
+      "done": 27,
       "free": 2,
-      "in-progress": 9,
+      "in-progress": 8,
       "needs-maintainer": 1
     },
     "study": {
@@ -26,7 +26,7 @@
     },
     "core": {
       "done": 40,
-      "free": 7,
+      "free": 8,
       "in-progress": 18,
       "blocked": 14,
       "needs-maintainer": 1
@@ -1102,7 +1102,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-05T08:33:09.306Z",
+    "generatedAt": "2026-12-05T09:29:52.219Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -2205,8 +2205,8 @@
         "rank": 8,
         "login": "PedroHRamos",
         "avatar": "https://github.com/PedroHRamos.png?size=96",
-        "points": 122.5,
-        "prs": 16,
+        "points": 123.5,
+        "prs": 17,
         "reviews": 9,
         "reviewPoints": 15,
         "firstMerge": "2026-12-01T18:49:22Z",
@@ -2313,6 +2313,14 @@
             "size": 0,
             "difficulty": 1,
             "evidence": 1,
+            "total": 1
+          },
+          {
+            "repo": "victory-native",
+            "number": 295,
+            "size": 0.5,
+            "difficulty": null,
+            "evidence": null,
             "total": 1
           },
           {
@@ -3403,7 +3411,7 @@
         "avatar": "https://github.com/julianu37.png?size=96",
         "points": 24,
         "prs": 0,
-        "reviews": 15,
+        "reviews": 17,
         "reviewPoints": 24,
         "firstMerge": null,
         "list": []
