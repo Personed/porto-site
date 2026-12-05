@@ -1,15 +1,15 @@
 {
-  "syncedAt": "2026-12-05T06:35:08.389Z",
+  "syncedAt": "2026-12-05T06:40:37.538Z",
   "lastMerge": {
-    "at": "2026-12-05T05:58:27Z",
-    "repo": "moesuito-dev/victory-native",
-    "number": 285
+    "at": "2026-12-05T06:39:27Z",
+    "repo": "moesuito-dev/porto",
+    "number": 554
   },
   "trackCounts": {
     "bench": {
       "done": 26,
-      "free": 2,
-      "in-progress": 6,
+      "free": 1,
+      "in-progress": 7,
       "needs-maintainer": 1
     },
     "study": {
@@ -19,16 +19,17 @@
       "blocked": 1
     },
     "poc": {
-      "done": 9,
+      "done": 11,
       "blocked": 4,
       "needs-maintainer": 1,
-      "in-progress": 7
+      "in-progress": 5
     },
     "core": {
       "done": 37,
       "in-progress": 22,
       "free": 5,
-      "blocked": 15
+      "blocked": 14,
+      "needs-maintainer": 1
     }
   },
   "tasks": [
@@ -660,7 +661,7 @@
       "id": "V5",
       "track": "poc",
       "stage": 2,
-      "status": "open",
+      "status": "done",
       "blockedBy": [
         "V4",
         "E3"
@@ -669,13 +670,13 @@
       "feeds": [
         "G5"
       ],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "V6",
       "track": "poc",
       "stage": 2,
-      "status": "open",
+      "status": "done",
       "blockedBy": [
         "V5",
         "V4"
@@ -684,7 +685,7 @@
       "feeds": [
         "G5"
       ],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "V7a",
@@ -859,7 +860,7 @@
         "G8"
       ],
       "feeds": [],
-      "state": "blocked"
+      "state": "needs-maintainer"
     },
     {
       "id": "N1",
@@ -1069,7 +1070,7 @@
     },
     {
       "id": "G5",
-      "state": "in progress"
+      "state": "green"
     },
     {
       "id": "G6",
@@ -1101,7 +1102,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-05T06:35:08.387Z",
+    "generatedAt": "2026-12-05T06:40:37.536Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -2222,7 +2223,7 @@
         "avatar": "https://github.com/telleszin.png?size=96",
         "points": 119.1,
         "prs": 9,
-        "reviews": 25,
+        "reviews": 26,
         "reviewPoints": 49,
         "firstMerge": "2026-12-02T21:49:12Z",
         "list": [
