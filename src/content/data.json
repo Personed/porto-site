@@ -1,20 +1,20 @@
 {
-  "syncedAt": "2026-12-05T11:34:00.899Z",
+  "syncedAt": "2026-12-05T12:30:00.530Z",
   "lastMerge": {
-    "at": "2026-12-05T11:30:44Z",
+    "at": "2026-12-05T12:18:31Z",
     "repo": "moesuito-dev/victory-native",
-    "number": 304
+    "number": 257
   },
   "trackCounts": {
     "bench": {
       "done": 30,
-      "in-progress": 8,
+      "in-progress": 9,
       "free": 2,
       "needs-maintainer": 1
     },
     "study": {
       "done": 41,
-      "in-progress": 6,
+      "in-progress": 7,
       "blocked": 1,
       "free": 1
     },
@@ -25,9 +25,9 @@
       "in-progress": 5
     },
     "core": {
-      "done": 45,
+      "done": 49,
       "in-progress": 16,
-      "free": 5,
+      "free": 1,
       "blocked": 14,
       "needs-maintainer": 1
     }
@@ -1102,7 +1102,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-05T11:34:00.898Z",
+    "generatedAt": "2026-12-05T12:30:00.529Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1114,8 +1114,8 @@
         "rank": 1,
         "login": "LightzzN0C0DE",
         "avatar": "https://github.com/LightzzN0C0DE.png?size=96",
-        "points": 256.7,
-        "prs": 34,
+        "points": 257.8,
+        "prs": 35,
         "reviews": 1,
         "reviewPoints": 1,
         "firstMerge": "2026-12-01T21:19:43Z",
@@ -1361,6 +1361,14 @@
             "total": 3
           },
           {
+            "repo": "victory-native",
+            "number": 296,
+            "size": 1.1,
+            "difficulty": null,
+            "evidence": null,
+            "total": 1.1
+          },
+          {
             "repo": "porto",
             "number": 203,
             "size": 0,
@@ -1400,7 +1408,7 @@
         "avatar": "https://github.com/lucassoarescode.png?size=96",
         "points": 215.5,
         "prs": 33,
-        "reviews": 6,
+        "reviews": 7,
         "reviewPoints": 10,
         "firstMerge": "2026-11-30T20:21:34Z",
         "list": [
@@ -1864,7 +1872,7 @@
         "avatar": "https://github.com/rafaelrabaco.png?size=96",
         "points": 168.4,
         "prs": 15,
-        "reviews": 24,
+        "reviews": 27,
         "reviewPoints": 60,
         "firstMerge": "2026-12-01T17:15:27Z",
         "list": [
@@ -1994,9 +2002,9 @@
         "rank": 5,
         "login": "telleszin",
         "avatar": "https://github.com/telleszin.png?size=96",
-        "points": 145.9,
-        "prs": 12,
-        "reviews": 28,
+        "points": 146.9,
+        "prs": 13,
+        "reviews": 30,
         "reviewPoints": 56,
         "firstMerge": "2026-12-02T21:49:12Z",
         "list": [
@@ -2095,26 +2103,23 @@
             "difficulty": 1,
             "evidence": 1,
             "total": 1
+          },
+          {
+            "repo": "victory-native",
+            "number": 303,
+            "size": 0.3,
+            "difficulty": null,
+            "evidence": null,
+            "total": 1
           }
         ]
       },
       {
         "rank": 6,
-        "login": "filipesampay",
-        "avatar": "https://github.com/filipesampay.png?size=96",
-        "points": 143,
-        "prs": 0,
-        "reviews": 55,
-        "reviewPoints": 143,
-        "firstMerge": null,
-        "list": []
-      },
-      {
-        "rank": 7,
         "login": "PedroHRamos",
         "avatar": "https://github.com/PedroHRamos.png?size=96",
-        "points": 138.1,
-        "prs": 18,
+        "points": 143.9,
+        "prs": 20,
         "reviews": 9,
         "reviewPoints": 15,
         "firstMerge": "2026-12-01T18:49:22Z",
@@ -2216,6 +2221,14 @@
             "total": 5
           },
           {
+            "repo": "victory-native",
+            "number": 288,
+            "size": 4.8,
+            "difficulty": null,
+            "evidence": null,
+            "total": 4.8
+          },
+          {
             "repo": "porto",
             "number": 236,
             "size": 0,
@@ -2237,6 +2250,14 @@
             "size": 0,
             "difficulty": 1,
             "evidence": 1,
+            "total": 1
+          },
+          {
+            "repo": "victory-native",
+            "number": 305,
+            "size": 1,
+            "difficulty": null,
+            "evidence": null,
             "total": 1
           },
           {
@@ -2264,6 +2285,17 @@
             "total": 0
           }
         ]
+      },
+      {
+        "rank": 7,
+        "login": "filipesampay",
+        "avatar": "https://github.com/filipesampay.png?size=96",
+        "points": 143,
+        "prs": 0,
+        "reviews": 55,
+        "reviewPoints": 143,
+        "firstMerge": null,
+        "list": []
       },
       {
         "rank": 8,
@@ -2823,7 +2855,7 @@
         "avatar": "https://github.com/GabrielAndrade419.png?size=96",
         "points": 71.4,
         "prs": 12,
-        "reviews": 2,
+        "reviews": 3,
         "reviewPoints": 6,
         "firstMerge": "2026-12-03T14:21:24Z",
         "list": [
@@ -3361,9 +3393,9 @@
         "rank": 21,
         "login": "julianu37",
         "avatar": "https://github.com/julianu37.png?size=96",
-        "points": 33.2,
-        "prs": 1,
-        "reviews": 22,
+        "points": 35.3,
+        "prs": 2,
+        "reviews": 26,
         "reviewPoints": 30,
         "firstMerge": "2026-12-05T10:45:04Z",
         "list": [
@@ -3374,6 +3406,14 @@
             "difficulty": 2,
             "evidence": 1,
             "total": 3.2
+          },
+          {
+            "repo": "victory-native",
+            "number": 257,
+            "size": 2.1,
+            "difficulty": null,
+            "evidence": null,
+            "total": 2.1
           }
         ]
       },
