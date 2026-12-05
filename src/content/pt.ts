@@ -166,7 +166,7 @@ export const pt: Content = {
       items: [
         { tag: 'hoje', title: 'O jogo ainda roda pelo VIctory', text: 'Na live, o jogo roda no **VIctory**, o programa que imita o console. Ele também é a nossa **bancada de testes**: cada ideia nova é testada ali primeiro, com uma chave para desligar.' },
         { tag: 'começou', title: 'O motor novo está sendo escrito', text: 'O motor é a parte que desenha a imagem e cuida da memória. As **primeiras peças estão prontas**, escritas por colaboradores, e outras estão a caminho. Cada peça é testada sozinha. **Nenhuma delas roda no jogo ainda.**' },
-        { tag: 'depois', title: 'Falta um teste para ele entrar no jogo', text: 'O motor novo precisa passar em testes que a gente chama de **portões**. O que falta é o da imagem: o que a gente desenha tem que sair **idêntico ao original**. O nosso primeiro desenho já saiu igualzinho. Agora falta testar com o desenho original desligado. **Não tem data**: quem decide são os testes.' },
+        { tag: 'depois', title: 'Falta um teste para ele entrar no jogo', text: 'O motor novo precisa passar em testes que a gente chama de **portões**. O último é o da imagem: o que a gente desenha tem que sair **idêntico ao original**. O que falta: o nosso próprio desenho precisa funcionar sozinho, com o original do jogo desligado. Estamos testando isso agora. **Não tem data**: quem decide são os testes.' },
       ],
     },
     analogy: {

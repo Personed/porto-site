@@ -165,7 +165,7 @@ export const en: Content = {
       items: [
         { tag: 'today', title: 'The game still runs through VIctory', text: 'On the stream, the game runs on **VIctory**, the program that imitates the console. It is also our **test bench**: every new idea is tried there first, with a switch to turn it off.' },
         { tag: 'started', title: 'The new engine is being written', text: 'The engine is the part that draws the picture and looks after the memory. Its **first pieces are ready**, written by contributors, and more are on the way. Each piece is tested on its own. **None of them runs in the game yet.**' },
-        { tag: 'next', title: 'One test left before it goes into the game', text: 'The new engine has to pass tests that we call **gates**. The one still missing is the picture: what we draw must come out **identical to the original**. Our first drawing already matched exactly. What is left is to test it with the original drawing turned off. There is **no date**: the tests decide.' },
+        { tag: 'next', title: 'One test left before it goes into the game', text: 'The new engine has to pass tests that we call **gates**. The last one is the picture: what we draw must come out **identical to the original**. What's missing: our own drawing has to work on its own, with the game's original turned off. We're testing it now. There is **no date**: the tests decide.' },
       ],
     },
     analogy: {
