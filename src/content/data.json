@@ -1,10 +1,9 @@
 {
-  "syncedAt": "2026-12-05T00:34:35.998Z",
+  "syncedAt": "2026-12-05T01:07:25.946Z",
   "lastMerge": {
     "at": "2026-12-05T00:13:52Z",
     "repo": "moesuito-dev/porto",
-    "number": 498,
-    "url": "https://github.com/moesuito-dev/porto/pull/498"
+    "number": 498
   },
   "trackCounts": {
     "bench": {
@@ -14,7 +13,7 @@
     },
     "study": {
       "done": 39,
-      "in-progress": 4,
+      "in-progress": 6,
       "blocked": 1,
       "free": 1
     },
@@ -26,15 +25,14 @@
     },
     "core": {
       "done": 18,
-      "in-progress": 17,
-      "free": 2,
+      "in-progress": 18,
+      "free": 1,
       "blocked": 15
     }
   },
   "tasks": [
     {
       "id": "M1",
-      "title": "Local gates before every PR",
       "track": "bench",
       "stage": 0,
       "status": "done",
@@ -45,7 +43,6 @@
     },
     {
       "id": "M2",
-      "title": "The fmt decision",
       "track": "bench",
       "stage": 0,
       "status": "done",
@@ -56,7 +53,6 @@
     },
     {
       "id": "M3",
-      "title": "List of flaky tests",
       "track": "bench",
       "stage": 0,
       "status": "done",
@@ -67,7 +63,6 @@
     },
     {
       "id": "M4",
-      "title": "Portable harness",
       "track": "bench",
       "stage": 0,
       "status": "done",
@@ -78,7 +73,6 @@
     },
     {
       "id": "M5",
-      "title": "Load crash rate",
       "track": "bench",
       "stage": 0,
       "status": "open",
@@ -91,7 +85,6 @@
     },
     {
       "id": "M6",
-      "title": "Task board",
       "track": "bench",
       "stage": 0,
       "status": "done",
@@ -102,7 +95,6 @@
     },
     {
       "id": "M7",
-      "title": "F3.2 verdict",
       "track": "bench",
       "stage": 0,
       "status": "done",
@@ -115,7 +107,6 @@
     },
     {
       "id": "M8",
-      "title": "Multi-machine protocol",
       "track": "bench",
       "stage": 0,
       "status": "done",
@@ -126,7 +117,6 @@
     },
     {
       "id": "M9",
-      "title": "Measurement scenes beyond the street",
       "track": "bench",
       "stage": 0,
       "status": "done",
@@ -139,7 +129,6 @@
     },
     {
       "id": "M10",
-      "title": "Probe for E11's open points",
       "track": "bench",
       "stage": 0,
       "status": "done",
@@ -150,7 +139,6 @@
     },
     {
       "id": "M11",
-      "title": "Fail loudly when the host wait fails",
       "track": "bench",
       "stage": 0,
       "status": "done",
@@ -163,7 +151,6 @@
     },
     {
       "id": "M12",
-      "title": "Root cause of the boot stall",
       "track": "bench",
       "stage": 0,
       "status": "done",
@@ -176,7 +163,6 @@
     },
     {
       "id": "M13",
-      "title": "Reproduce the boot stall with a controlled load",
       "track": "bench",
       "stage": 0,
       "status": "done",
@@ -189,7 +175,6 @@
     },
     {
       "id": "M14",
-      "title": "Boot-only watchdog hold as a mitigation",
       "track": "bench",
       "stage": 0,
       "status": "open",
@@ -202,7 +187,6 @@
     },
     {
       "id": "M15",
-      "title": "Build turns in the harness queue",
       "track": "bench",
       "stage": 0,
       "status": "done",
@@ -213,7 +197,6 @@
     },
     {
       "id": "M16",
-      "title": "Translation-added barriers in multi-wave thread groups",
       "track": "bench",
       "stage": 0,
       "status": "done",
@@ -226,7 +209,6 @@
     },
     {
       "id": "M17",
-      "title": "The boot stall under the stream condition",
       "track": "bench",
       "stage": 0,
       "status": "open",
@@ -239,7 +221,6 @@
     },
     {
       "id": "M18",
-      "title": "Asset-policy evidence checklist",
       "track": "bench",
       "stage": 0,
       "status": "done",
@@ -250,7 +231,6 @@
     },
     {
       "id": "M19",
-      "title": "Synthetic filename regression tests for the asset policy",
       "track": "bench",
       "stage": 0,
       "status": "done",
@@ -261,7 +241,6 @@
     },
     {
       "id": "M20",
-      "title": "Synthetic measurement report example",
       "track": "bench",
       "stage": 0,
       "status": "done",
@@ -272,7 +251,6 @@
     },
     {
       "id": "E1",
-      "title": "Caller probe",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -285,7 +263,6 @@
     },
     {
       "id": "E2a",
-      "title": "Engine context: render targets (E2 group)",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -298,7 +275,6 @@
     },
     {
       "id": "E2b",
-      "title": "Engine context: pipeline state and root bindings (E2 group)",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -311,7 +287,6 @@
     },
     {
       "id": "E2c",
-      "title": "Engine context: input assembly (E2 group)",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -324,7 +299,6 @@
     },
     {
       "id": "E2d",
-      "title": "Engine context: the compute context's flushes (E2 group)",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -337,7 +311,6 @@
     },
     {
       "id": "E2e",
-      "title": "Engine context: the remaining graphics state in the state flush (E2 group)",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -350,7 +323,6 @@
     },
     {
       "id": "E2f",
-      "title": "Engine context: viewport and scissor (E2 group)",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -363,7 +335,6 @@
     },
     {
       "id": "E3",
-      "title": "Resource object and resources at the same address",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -374,7 +345,6 @@
     },
     {
       "id": "E4",
-      "title": "Batched barriers",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -385,7 +355,6 @@
     },
     {
       "id": "E5",
-      "title": "Queues, fences, submission and watchdog",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -396,7 +365,6 @@
     },
     {
       "id": "E6",
-      "title": "Frame loop and presentation",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -407,7 +375,6 @@
     },
     {
       "id": "E7",
-      "title": "ExecuteIndirect and bundles",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -418,7 +385,6 @@
     },
     {
       "id": "E8",
-      "title": "Tiling and layout",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -429,7 +395,6 @@
     },
     {
       "id": "E9",
-      "title": "Link between the UI and the draws",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -440,7 +405,6 @@
     },
     {
       "id": "E10",
-      "title": "Break down the submission thread (~43 ms)",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -451,7 +415,6 @@
     },
     {
       "id": "E11",
-      "title": "keep_ref conditions",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -462,7 +425,6 @@
     },
     {
       "id": "E12a",
-      "title": "Memory probe: page pool live set",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -475,7 +437,6 @@
     },
     {
       "id": "E12b",
-      "title": "Memory probe: the mapping's 2 MB flag",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -488,7 +449,6 @@
     },
     {
       "id": "E12c",
-      "title": "Memory probe: faults per block in the CPU-only reservation",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -501,7 +461,6 @@
     },
     {
       "id": "E12d",
-      "title": "Memory probe: the ReBAR Map pointer",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -514,7 +473,6 @@
     },
     {
       "id": "E12e",
-      "title": "Memory probe: RAM ledger per pool on a 16 GB machine",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -527,7 +485,6 @@
     },
     {
       "id": "E12f",
-      "title": "Memory attribution instrumentation",
       "track": "study",
       "stage": 1,
       "status": "open",
@@ -538,7 +495,6 @@
     },
     {
       "id": "E13",
-      "title": "Ray tracing reverse engineering",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -551,7 +507,6 @@
     },
     {
       "id": "E14",
-      "title": "Measure emulated ray tracing",
       "track": "study",
       "stage": 1,
       "status": "open",
@@ -564,7 +519,6 @@
     },
     {
       "id": "E15",
-      "title": "The maintainer's RAM test",
       "track": "study",
       "stage": 1,
       "status": "open",
@@ -575,7 +529,6 @@
     },
     {
       "id": "E16",
-      "title": "Samplers and per-frame descriptor versions",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -586,7 +539,6 @@
     },
     {
       "id": "E17",
-      "title": "Shared symbols",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -597,7 +549,6 @@
     },
     {
       "id": "E18",
-      "title": "Vulkan probe",
       "track": "study",
       "stage": 4,
       "status": "open",
@@ -610,7 +561,6 @@
     },
     {
       "id": "E19a",
-      "title": "Memory map: readers the scenes cannot see",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -621,7 +571,6 @@
     },
     {
       "id": "E19b",
-      "title": "Memory map: live bytes by creator and pool class",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -632,7 +581,6 @@
     },
     {
       "id": "E19c",
-      "title": "Memory map: the title's CPU-only heap",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -643,7 +591,6 @@
     },
     {
       "id": "E20",
-      "title": "RAM capacity on contributors' machines (32 GB against 16 GB)",
       "track": "study",
       "stage": 1,
       "status": "done",
@@ -654,7 +601,6 @@
     },
     {
       "id": "V1",
-      "title": "Minimal hook engine",
       "track": "poc",
       "stage": 2,
       "status": "done",
@@ -667,7 +613,6 @@
     },
     {
       "id": "V2",
-      "title": "Pass-through hooks",
       "track": "poc",
       "stage": 2,
       "status": "done",
@@ -683,7 +628,6 @@
     },
     {
       "id": "V3",
-      "title": "Game floor",
       "track": "poc",
       "stage": 2,
       "status": "open",
@@ -699,7 +643,6 @@
     },
     {
       "id": "V4",
-      "title": "Differential context oracle",
       "track": "poc",
       "stage": 2,
       "status": "done",
@@ -714,7 +657,6 @@
     },
     {
       "id": "V5",
-      "title": "One compute pass recorded by us",
       "track": "poc",
       "stage": 2,
       "status": "open",
@@ -730,7 +672,6 @@
     },
     {
       "id": "V6",
-      "title": "One graphics pass recorded by us",
       "track": "poc",
       "stage": 2,
       "status": "open",
@@ -746,7 +687,6 @@
     },
     {
       "id": "V7a",
-      "title": "Memory: ST pool without RAM pages",
       "track": "poc",
       "stage": 2,
       "status": "done",
@@ -759,7 +699,6 @@
     },
     {
       "id": "V7b",
-      "title": "Memory: garlic per machine class",
       "track": "poc",
       "stage": 2,
       "status": "open",
@@ -774,7 +713,6 @@
     },
     {
       "id": "V7c-1",
-      "title": "Memory: the page pool's alias as our own tiled mirror",
       "track": "poc",
       "stage": 2,
       "status": "open",
@@ -787,7 +725,6 @@
     },
     {
       "id": "V7c-2",
-      "title": "Memory: retiring the page pool's RAM pages",
       "track": "poc",
       "stage": 2,
       "status": "open",
@@ -800,7 +737,6 @@
     },
     {
       "id": "V7d",
-      "title": "Memory: 64 KiB sparse heap as private memory",
       "track": "poc",
       "stage": 2,
       "status": "open",
@@ -815,7 +751,6 @@
     },
     {
       "id": "V8",
-      "title": "Descriptors",
       "track": "poc",
       "stage": 2,
       "status": "open",
@@ -831,7 +766,6 @@
     },
     {
       "id": "V9",
-      "title": "Pacing at 30 fps",
       "track": "poc",
       "stage": 2,
       "status": "done",
@@ -844,7 +778,6 @@
     },
     {
       "id": "V10",
-      "title": "Black skin",
       "track": "poc",
       "stage": 2,
       "status": "open",
@@ -855,7 +788,6 @@
     },
     {
       "id": "V11",
-      "title": "Bring the DXR track into victory-native",
       "track": "poc",
       "stage": 2,
       "status": "done",
@@ -866,7 +798,6 @@
     },
     {
       "id": "V12",
-      "title": "PC features in VIctory's presentation",
       "track": "poc",
       "stage": 2,
       "status": "open",
@@ -879,7 +810,6 @@
     },
     {
       "id": "V13",
-      "title": "Second vendor",
       "track": "poc",
       "stage": 2,
       "status": "open",
@@ -895,7 +825,6 @@
     },
     {
       "id": "V14",
-      "title": "Mode without RT",
       "track": "poc",
       "stage": 2,
       "status": "done",
@@ -906,7 +835,6 @@
     },
     {
       "id": "V15",
-      "title": "Make drawing cheaper",
       "track": "poc",
       "stage": 2,
       "status": "open",
@@ -917,7 +845,6 @@
     },
     {
       "id": "N0",
-      "title": "The cut",
       "track": "core",
       "stage": 3,
       "status": "open",
@@ -935,7 +862,6 @@
     },
     {
       "id": "N1",
-      "title": "Measurement in Porto",
       "track": "core",
       "stage": 3,
       "status": "open",
@@ -948,7 +874,6 @@
     },
     {
       "id": "N2",
-      "title": "Final hooks and engine model",
       "track": "core",
       "stage": 3,
       "status": "open",
@@ -961,7 +886,6 @@
     },
     {
       "id": "N3",
-      "title": "Hybrid mode per whole list or context",
       "track": "core",
       "stage": 3,
       "status": "open",
@@ -974,7 +898,6 @@
     },
     {
       "id": "N3b",
-      "title": "Recorder and player at the hook boundary",
       "track": "core",
       "stage": 3,
       "status": "open",
@@ -987,7 +910,6 @@
     },
     {
       "id": "N4",
-      "title": "Native resources",
       "track": "core",
       "stage": 3,
       "status": "open",
@@ -1007,7 +929,6 @@
     },
     {
       "id": "N5",
-      "title": "Native descriptors",
       "track": "core",
       "stage": 3,
       "status": "open",
@@ -1023,7 +944,6 @@
     },
     {
       "id": "N6",
-      "title": "Command recorder",
       "track": "core",
       "stage": 3,
       "status": "open",
@@ -1038,7 +958,6 @@
     },
     {
       "id": "N7",
-      "title": "Real barriers and queues",
       "track": "core",
       "stage": 3,
       "status": "open",
@@ -1053,7 +972,6 @@
     },
     {
       "id": "N8",
-      "title": "Migration per list or context",
       "track": "core",
       "stage": 3,
       "status": "open",
@@ -1067,7 +985,6 @@
     },
     {
       "id": "N9",
-      "title": "Final memory",
       "track": "core",
       "stage": 3,
       "status": "open",
@@ -1082,7 +999,6 @@
     },
     {
       "id": "N10",
-      "title": "Native ray tracing",
       "track": "core",
       "stage": 4,
       "status": "open",
@@ -1100,7 +1016,6 @@
     },
     {
       "id": "N11",
-      "title": "PC features on the native backend",
       "track": "core",
       "stage": 4,
       "status": "open",
@@ -1113,7 +1028,6 @@
     },
     {
       "id": "N12",
-      "title": "User tool",
       "track": "core",
       "stage": 4,
       "status": "open",
@@ -1124,7 +1038,6 @@
     },
     {
       "id": "N13",
-      "title": "Vulkan",
       "track": "core",
       "stage": 4,
       "status": "open",
@@ -1139,67 +1052,55 @@
   "gates": [
     {
       "id": "G1",
-      "name": "Hook coverage",
       "state": "green"
     },
     {
       "id": "G2",
-      "name": "Context model",
       "state": "green"
     },
     {
       "id": "G3",
-      "name": "Stable hooks",
       "state": "green"
     },
     {
       "id": "G4",
-      "name": "Game floor",
       "state": "green"
     },
     {
       "id": "G5",
-      "name": "One pass end to end: the image",
       "state": "in progress"
     },
     {
       "id": "G6",
-      "name": "Memory",
       "state": "not started"
     },
     {
       "id": "G7",
-      "name": "Descriptors",
       "state": "in progress"
     },
     {
       "id": "G8",
-      "name": "Bench stability",
       "state": "green"
     },
     {
       "id": "G9",
-      "name": "Second vendor",
       "state": "not started"
     },
     {
       "id": "R1",
-      "name": "Static structures without a partial builder",
       "state": "not started"
     },
     {
       "id": "R2",
-      "name": "Structures accepted",
       "state": "not started"
     },
     {
       "id": "R3",
-      "name": "Target written",
       "state": "not started"
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-05T00:34:35.996Z",
+    "generatedAt": "2026-12-05T01:07:25.945Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
