@@ -124,6 +124,12 @@ test.describe('lazy Portuguese content', () => {
   })
 
   test('switching language and tabs logs no errors', async ({ page }) => {
+    await page.route(/^https:\/\/(github\.com\/[^/]+\.png(?:\?.*)?$|avatars\.githubusercontent\.com\/)/, (route) =>
+      route.fulfill({
+        contentType: 'image/svg+xml',
+        body: '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"/>',
+      }),
+    )
     const errors: string[] = []
     page.on('console', (message) => {
       if (message.type() === 'error') errors.push(message.text())
