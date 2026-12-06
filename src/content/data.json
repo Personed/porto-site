@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-06T21:32:25.562Z",
+  "syncedAt": "2026-12-06T21:45:48.156Z",
   "lastMerge": {
     "at": "2026-12-06T20:34:59Z",
     "repo": "moesuito-dev/porto",
@@ -1056,7 +1056,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-06T21:32:25.560Z",
+    "generatedAt": "2026-12-06T21:45:48.154Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1743,7 +1743,7 @@
         "avatar": "https://github.com/OnlyMaybe2030.png?size=96",
         "points": 254.7,
         "prs": 27,
-        "reviews": 43,
+        "reviews": 45,
         "reviewPoints": 74,
         "firstMerge": "2026-11-30T04:48:46Z",
         "list": [
@@ -1969,9 +1969,9 @@
         "rank": 4,
         "login": "julianu37",
         "avatar": "https://github.com/julianu37.png?size=96",
-        "points": 226.6,
-        "prs": 14,
-        "reviews": 101,
+        "points": 227.7,
+        "prs": 15,
+        "reviews": 102,
         "reviewPoints": 144,
         "firstMerge": "2026-12-05T10:45:04Z",
         "list": [
@@ -2078,6 +2078,14 @@
             "difficulty": 2,
             "evidence": 1,
             "total": 3.2
+          },
+          {
+            "repo": "larp",
+            "number": 31,
+            "size": 1.1,
+            "difficulty": null,
+            "evidence": null,
+            "total": 1.1
           },
           {
             "repo": "porto",
@@ -2800,8 +2808,8 @@
         "rank": 10,
         "login": "GabrielAndrade419",
         "avatar": "https://github.com/GabrielAndrade419.png?size=96",
-        "points": 123.1,
-        "prs": 17,
+        "points": 124.8,
+        "prs": 18,
         "reviews": 4,
         "reviewPoints": 8,
         "firstMerge": "2026-12-03T14:21:24Z",
@@ -2941,6 +2949,14 @@
             "difficulty": 2,
             "evidence": 1,
             "total": 3.1
+          },
+          {
+            "repo": "larp",
+            "number": 37,
+            "size": 1.7,
+            "difficulty": null,
+            "evidence": null,
+            "total": 1.7
           }
         ]
       },
@@ -3550,7 +3566,7 @@
         "avatar": "https://github.com/Personed.png?size=96",
         "points": 63.9,
         "prs": 13,
-        "reviews": 1,
+        "reviews": 2,
         "reviewPoints": 1,
         "firstMerge": "2026-11-30T00:32:47Z",
         "list": [
