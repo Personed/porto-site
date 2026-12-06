@@ -42,6 +42,16 @@ test.describe('hash routing', () => {
     await expect(page.locator('#content')).toBeFocused()
   })
 
+  test('an Advanced section hash opens Advanced from Ranking', async ({ page }) => {
+    await open(page, '?lang=en#ranking')
+    await expect(page.getByRole('tab', { name: /Ranking/ })).toHaveAttribute('aria-selected', 'true')
+
+    await page.evaluate(() => { window.location.hash = '#gates' })
+
+    await expect(page.getByRole('tab', { name: /Advanced/ })).toHaveAttribute('aria-selected', 'true')
+    await expect(page.locator('#gates')).toBeInViewport()
+  })
+
   test('ArrowRight, Home and End move between tabs', async ({ page }) => {
     await open(page, '?lang=en')
     await expect(page.getByRole('heading', { level: 1, name: SIMPLE })).toBeVisible()
