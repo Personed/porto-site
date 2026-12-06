@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-12-06T14:26:08.505Z",
+  "syncedAt": "2026-12-06T15:39:43.141Z",
   "lastMerge": {
-    "at": "2026-12-06T11:40:15Z",
+    "at": "2026-12-06T15:32:57Z",
     "repo": "moesuito-dev/porto",
-    "number": 634
+    "number": 635
   },
   "trackCounts": {
     "bench": {
@@ -13,9 +13,8 @@
     },
     "study": {
       "done": 45,
-      "in-progress": 2,
-      "blocked": 1,
-      "free": 1
+      "in-progress": 3,
+      "blocked": 1
     },
     "poc": {
       "done": 12,
@@ -513,7 +512,7 @@
       ],
       "gates": [],
       "feeds": [],
-      "state": "free"
+      "state": "in-progress"
     },
     {
       "id": "E16",
@@ -997,7 +996,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-06T14:26:08.504Z",
+    "generatedAt": "2026-12-06T15:39:43.140Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1791,7 +1790,7 @@
         "avatar": "https://github.com/OnlyMaybe2030.png?size=96",
         "points": 215.7,
         "prs": 27,
-        "reviews": 34,
+        "reviews": 36,
         "reviewPoints": 49,
         "firstMerge": "2026-11-30T04:48:46Z",
         "list": [
@@ -2862,7 +2861,7 @@
         "avatar": "https://github.com/julianu37.png?size=96",
         "points": 83.2,
         "prs": 5,
-        "reviews": 74,
+        "reviews": 76,
         "reviewPoints": 60,
         "firstMerge": "2026-12-05T10:45:04Z",
         "list": [
@@ -3196,8 +3195,8 @@
         "rank": 16,
         "login": "wagney",
         "avatar": "https://github.com/wagney.png?size=96",
-        "points": 65.6,
-        "prs": 10,
+        "points": 68.8,
+        "prs": 12,
         "reviews": 9,
         "reviewPoints": 9,
         "firstMerge": "2026-12-04T01:48:24Z",
@@ -3260,6 +3259,14 @@
           },
           {
             "repo": "porto",
+            "number": 635,
+            "size": 2.2,
+            "difficulty": null,
+            "evidence": null,
+            "total": 2.2
+          },
+          {
+            "repo": "porto",
             "number": 627,
             "size": 0.4,
             "difficulty": null,
@@ -3278,6 +3285,14 @@
             "repo": "porto",
             "number": 634,
             "size": 0,
+            "difficulty": null,
+            "evidence": null,
+            "total": 1
+          },
+          {
+            "repo": "porto",
+            "number": 636,
+            "size": 0.2,
             "difficulty": null,
             "evidence": null,
             "total": 1
