@@ -13,25 +13,24 @@
 <text class="big" x="24" y="46">84%</text>
 <text class="t" x="116" y="32">Porto progress</text>
 <text class="s" x="796" y="32" text-anchor="end">as of porto dd5e7b2 · 2026-12-06</text>
-<text class="s" x="116" y="51">163 of 193 tasks done · 22 in progress · 1 free to claim</text>
+<text class="s" x="116" y="51">163 of 193 tasks done · 23 in progress · 0 free to claim</text>
 <rect class="bg" x="24" y="68" width="772" height="16" rx="8"/>
 <clipPath id="bar"><rect x="24" y="68" width="772" height="16" rx="8"/></clipPath>
 <g clip-path="url(#bar)">
 <rect x="24" y="68" width="652" height="16" fill="#8250df"/>
-<rect x="676" y="68" width="88" height="16" fill="#d4a72c"/>
-<rect x="764" y="68" width="4" height="16" fill="#2da44e"/>
+<rect x="676" y="68" width="92" height="16" fill="#d4a72c"/>
 <rect x="768" y="68" width="28" height="16" fill="#8c959f"/>
 </g>
 <rect x="24" y="98" width="11" height="11" rx="3" fill="#8250df"/><text class="s" x="40" y="108">Done 163</text>
-<rect x="112" y="98" width="11" height="11" rx="3" fill="#d4a72c"/><text class="s" x="128" y="108">In progress 22</text>
-<rect x="238" y="98" width="11" height="11" rx="3" fill="#2da44e"/><text class="s" x="254" y="108">Free 1</text>
+<rect x="112" y="98" width="11" height="11" rx="3" fill="#d4a72c"/><text class="s" x="128" y="108">In progress 23</text>
+<rect x="238" y="98" width="11" height="11" rx="3" fill="#2da44e"/><text class="s" x="254" y="108">Free 0</text>
 <rect x="313" y="98" width="11" height="11" rx="3" fill="#8c959f"/><text class="s" x="329" y="108">Blocked 7</text>
 <rect x="407" y="98" width="11" height="11" rx="3" fill="#e16f24"/><text class="s" x="423" y="108">Needs maintainer 0</text>
 <text class="s" x="24" y="150">Bench (M)</text><rect class="bg" x="214" y="140" width="512" height="10" rx="5"/>
 <clipPath id="cbench"><rect x="214" y="140" width="512" height="10" rx="5"/></clipPath><g clip-path="url(#cbench)"><rect x="214" y="140" width="451" height="10" fill="#8250df"/><rect x="665" y="140" width="48.8" height="10" fill="#d4a72c"/></g>
 <text class="s" x="796" y="150" text-anchor="end">37/42</text>
 <text class="s" x="24" y="176">Studies (E)</text><rect class="bg" x="214" y="166" width="512" height="10" rx="5"/>
-<clipPath id="cstudy"><rect x="214" y="166" width="512" height="10" rx="5"/></clipPath><g clip-path="url(#cstudy)"><rect x="214" y="166" width="451.8" height="10" fill="#8250df"/><rect x="665.8" y="166" width="40.2" height="10" fill="#d4a72c"/></g>
+<clipPath id="cstudy"><rect x="214" y="166" width="512" height="10" rx="5"/></clipPath><g clip-path="url(#cstudy)"><rect x="214" y="166" width="451.8" height="10" fill="#8250df"/><rect x="665.8" y="166" width="50.2" height="10" fill="#d4a72c"/></g>
 <text class="s" x="796" y="176" text-anchor="end">45/51</text>
 <text class="s" x="24" y="202">Proofs: LARP and VIctory (V)</text><rect class="bg" x="214" y="192" width="512" height="10" rx="5"/>
 <clipPath id="cpoc"><rect x="214" y="192" width="512" height="10" rx="5"/></clipPath><g clip-path="url(#cpoc)"><rect x="214" y="192" width="246.5" height="10" fill="#8250df"/><rect x="460.5" y="192" width="208.6" height="10" fill="#d4a72c"/></g>
