@@ -1,21 +1,21 @@
 {
-  "syncedAt": "2026-12-06T10:36:00.903Z",
+  "syncedAt": "2026-12-06T14:26:08.505Z",
   "lastMerge": {
-    "at": "2026-12-06T10:35:23Z",
+    "at": "2026-12-06T11:40:15Z",
     "repo": "moesuito-dev/porto",
-    "number": 627
+    "number": 634
   },
   "trackCounts": {
     "bench": {
       "done": 37,
-      "in-progress": 3,
-      "needs-maintainer": 1,
+      "in-progress": 4,
       "blocked": 1
     },
     "study": {
       "done": 45,
-      "in-progress": 3,
-      "blocked": 1
+      "in-progress": 2,
+      "blocked": 1,
+      "free": 1
     },
     "poc": {
       "done": 12,
@@ -513,7 +513,7 @@
       ],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "free"
     },
     {
       "id": "E16",
@@ -997,7 +997,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-06T10:36:00.902Z",
+    "generatedAt": "2026-12-06T14:26:08.504Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -2862,7 +2862,7 @@
         "avatar": "https://github.com/julianu37.png?size=96",
         "points": 83.2,
         "prs": 5,
-        "reviews": 72,
+        "reviews": 74,
         "reviewPoints": 60,
         "firstMerge": "2026-12-05T10:45:04Z",
         "list": [
@@ -3196,8 +3196,8 @@
         "rank": 16,
         "login": "wagney",
         "avatar": "https://github.com/wagney.png?size=96",
-        "points": 63.6,
-        "prs": 8,
+        "points": 65.6,
+        "prs": 10,
         "reviews": 9,
         "reviewPoints": 9,
         "firstMerge": "2026-12-04T01:48:24Z",
@@ -3262,6 +3262,22 @@
             "repo": "porto",
             "number": 627,
             "size": 0.4,
+            "difficulty": null,
+            "evidence": null,
+            "total": 1
+          },
+          {
+            "repo": "porto",
+            "number": 633,
+            "size": 0,
+            "difficulty": null,
+            "evidence": null,
+            "total": 1
+          },
+          {
+            "repo": "porto",
+            "number": 634,
+            "size": 0,
             "difficulty": null,
             "evidence": null,
             "total": 1
