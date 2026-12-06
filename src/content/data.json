@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-12-06T17:00:38.833Z",
+  "syncedAt": "2026-12-06T17:49:14.380Z",
   "lastMerge": {
-    "at": "2026-12-06T16:28:04Z",
+    "at": "2026-12-06T17:48:41Z",
     "repo": "moesuito-dev/porto",
-    "number": 641
+    "number": 640
   },
   "trackCounts": {
     "bench": {
@@ -17,8 +17,8 @@
       "blocked": 1
     },
     "poc": {
-      "done": 12,
-      "in-progress": 10,
+      "done": 13,
+      "in-progress": 9,
       "blocked": 2
     },
     "core": {
@@ -996,7 +996,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-06T17:00:38.832Z",
+    "generatedAt": "2026-12-06T17:49:14.379Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -1010,7 +1010,7 @@
         "avatar": "https://github.com/LightzzN0C0DE.png?size=96",
         "points": 281.3,
         "prs": 41,
-        "reviews": 1,
+        "reviews": 2,
         "reviewPoints": 1,
         "firstMerge": "2026-12-01T21:19:43Z",
         "list": [
@@ -2737,7 +2737,7 @@
         "avatar": "https://github.com/julianu37.png?size=96",
         "points": 85.2,
         "prs": 7,
-        "reviews": 77,
+        "reviews": 78,
         "reviewPoints": 60,
         "firstMerge": "2026-12-05T10:45:04Z",
         "list": [
@@ -3219,8 +3219,8 @@
         "rank": 16,
         "login": "wagney",
         "avatar": "https://github.com/wagney.png?size=96",
-        "points": 68.8,
-        "prs": 12,
+        "points": 69.8,
+        "prs": 13,
         "reviews": 9,
         "reviewPoints": 9,
         "firstMerge": "2026-12-04T01:48:24Z",
@@ -3317,6 +3317,14 @@
             "repo": "porto",
             "number": 636,
             "size": 0.2,
+            "difficulty": null,
+            "evidence": null,
+            "total": 1
+          },
+          {
+            "repo": "porto",
+            "number": 640,
+            "size": 0.3,
             "difficulty": null,
             "evidence": null,
             "total": 1
