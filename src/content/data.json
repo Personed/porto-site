@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-12-06T04:48:59.595Z",
+  "syncedAt": "2026-12-06T05:08:57.954Z",
   "lastMerge": {
-    "at": "2026-12-06T04:48:19Z",
+    "at": "2026-12-06T05:08:16Z",
     "repo": "moesuito-dev/porto",
-    "number": 604
+    "number": 615
   },
   "trackCounts": {
     "bench": {
@@ -20,8 +20,8 @@
     },
     "poc": {
       "done": 11,
-      "blocked": 9,
       "needs-maintainer": 2,
+      "blocked": 8,
       "in-progress": 5
     },
     "core": {
@@ -258,7 +258,7 @@
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "open"
+      "state": "in-progress"
     },
     {
       "id": "M25",
@@ -270,7 +270,7 @@
       ],
       "gates": [],
       "feeds": [],
-      "state": "open"
+      "state": "blocked"
     },
     {
       "id": "E1",
@@ -632,7 +632,7 @@
       ],
       "gates": [],
       "feeds": [],
-      "state": "open"
+      "state": "blocked"
     },
     {
       "id": "V1",
@@ -888,7 +888,7 @@
       ],
       "gates": [],
       "feeds": [],
-      "state": "open"
+      "state": "blocked"
     },
     {
       "id": "V17",
@@ -900,7 +900,7 @@
       ],
       "gates": [],
       "feeds": [],
-      "state": "open"
+      "state": "blocked"
     },
     {
       "id": "V18",
@@ -912,7 +912,7 @@
       ],
       "gates": [],
       "feeds": [],
-      "state": "open"
+      "state": "blocked"
     },
     {
       "id": "V19",
@@ -924,7 +924,7 @@
       ],
       "gates": [],
       "feeds": [],
-      "state": "open"
+      "state": "blocked"
     },
     {
       "id": "V20",
@@ -936,7 +936,7 @@
       ],
       "gates": [],
       "feeds": [],
-      "state": "open"
+      "state": "needs-maintainer"
     },
     {
       "id": "N0",
@@ -1195,7 +1195,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-06T04:48:59.594Z",
+    "generatedAt": "2026-12-06T05:08:57.953Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -3060,7 +3060,7 @@
         "avatar": "https://github.com/julianu37.png?size=96",
         "points": 81.2,
         "prs": 3,
-        "reviews": 65,
+        "reviews": 66,
         "reviewPoints": 60,
         "firstMerge": "2026-12-05T10:45:04Z",
         "list": [
@@ -4044,30 +4044,10 @@
       },
       {
         "rank": 27,
-        "login": "Mrppkk",
-        "avatar": "https://github.com/Mrppkk.png?size=96",
-        "points": 12.3,
-        "prs": 1,
-        "reviews": 0,
-        "reviewPoints": 0,
-        "firstMerge": "2026-12-05T01:30:45Z",
-        "list": [
-          {
-            "repo": "victory-native",
-            "number": 253,
-            "size": 5.3,
-            "difficulty": 5,
-            "evidence": 2,
-            "total": 12.3
-          }
-        ]
-      },
-      {
-        "rank": 28,
         "login": "Jhon-Ross",
         "avatar": "https://github.com/Jhon-Ross.png?size=96",
-        "points": 11.7,
-        "prs": 2,
+        "points": 12.7,
+        "prs": 3,
         "reviews": 0,
         "reviewPoints": 0,
         "firstMerge": "2026-12-05T04:35:50Z",
@@ -4087,6 +4067,34 @@
             "difficulty": 4,
             "evidence": 1,
             "total": 5.3
+          },
+          {
+            "repo": "porto",
+            "number": 615,
+            "size": 0,
+            "difficulty": null,
+            "evidence": null,
+            "total": 1
+          }
+        ]
+      },
+      {
+        "rank": 28,
+        "login": "Mrppkk",
+        "avatar": "https://github.com/Mrppkk.png?size=96",
+        "points": 12.3,
+        "prs": 1,
+        "reviews": 0,
+        "reviewPoints": 0,
+        "firstMerge": "2026-12-05T01:30:45Z",
+        "list": [
+          {
+            "repo": "victory-native",
+            "number": 253,
+            "size": 5.3,
+            "difficulty": 5,
+            "evidence": 2,
+            "total": 12.3
           }
         ]
       },
