@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-12-06T05:08:57.954Z",
+  "syncedAt": "2026-12-06T06:01:09.859Z",
   "lastMerge": {
-    "at": "2026-12-06T05:08:16Z",
+    "at": "2026-12-06T05:59:06Z",
     "repo": "moesuito-dev/porto",
-    "number": 615
+    "number": 617
   },
   "trackCounts": {
     "bench": {
@@ -20,9 +20,9 @@
     },
     "poc": {
       "done": 11,
+      "in-progress": 6,
       "needs-maintainer": 2,
-      "blocked": 8,
-      "in-progress": 5
+      "blocked": 8
     },
     "core": {
       "done": 63,
@@ -271,6 +271,18 @@
       "gates": [],
       "feeds": [],
       "state": "blocked"
+    },
+    {
+      "id": "M26",
+      "track": "bench",
+      "stage": 0,
+      "status": "open",
+      "blockedBy": [
+        "M24"
+      ],
+      "gates": [],
+      "feeds": [],
+      "state": "open"
     },
     {
       "id": "E1",
@@ -884,7 +896,7 @@
       "stage": 2,
       "status": "open",
       "blockedBy": [
-        "M25"
+        "M24"
       ],
       "gates": [],
       "feeds": [],
@@ -896,7 +908,7 @@
       "stage": 2,
       "status": "open",
       "blockedBy": [
-        "M25"
+        "M24"
       ],
       "gates": [],
       "feeds": [],
@@ -920,7 +932,7 @@
       "stage": 2,
       "status": "open",
       "blockedBy": [
-        "M25"
+        "M24"
       ],
       "gates": [],
       "feeds": [],
@@ -932,11 +944,78 @@
       "stage": 2,
       "status": "open",
       "blockedBy": [
-        "M25"
+        "M24"
       ],
       "gates": [],
       "feeds": [],
       "state": "needs-maintainer"
+    },
+    {
+      "id": "V21a",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [
+        "M24"
+      ],
+      "gates": [],
+      "feeds": [],
+      "state": "open"
+    },
+    {
+      "id": "V21b",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [
+        "M24"
+      ],
+      "gates": [],
+      "feeds": [
+        "G5"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "V21c",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [
+        "M24"
+      ],
+      "gates": [],
+      "feeds": [
+        "G5"
+      ],
+      "state": "in-progress"
+    },
+    {
+      "id": "V21d",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [
+        "M24"
+      ],
+      "gates": [],
+      "feeds": [
+        "G5"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "V21e",
+      "track": "poc",
+      "stage": 2,
+      "status": "open",
+      "blockedBy": [
+        "V21d",
+        "M25"
+      ],
+      "gates": [],
+      "feeds": [],
+      "state": "open"
     },
     {
       "id": "N0",
@@ -1195,7 +1274,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-06T05:08:57.953Z",
+    "generatedAt": "2026-12-06T06:01:09.858Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -3060,7 +3139,7 @@
         "avatar": "https://github.com/julianu37.png?size=96",
         "points": 81.2,
         "prs": 3,
-        "reviews": 66,
+        "reviews": 67,
         "reviewPoints": 60,
         "firstMerge": "2026-12-05T10:45:04Z",
         "list": [
