@@ -1,32 +1,31 @@
 {
-  "syncedAt": "2026-12-06T08:41:01.222Z",
+  "syncedAt": "2026-12-06T09:32:11.460Z",
   "lastMerge": {
-    "at": "2026-12-06T06:40:11Z",
+    "at": "2026-12-06T09:27:17Z",
     "repo": "moesuito-dev/porto",
-    "number": 624
+    "number": 632
   },
   "trackCounts": {
     "bench": {
-      "done": 36,
-      "in-progress": 9,
-      "needs-maintainer": 1
+      "done": 37,
+      "in-progress": 3,
+      "needs-maintainer": 1,
+      "blocked": 1
     },
     "study": {
-      "done": 44,
-      "in-progress": 7,
+      "done": 45,
+      "in-progress": 3,
       "blocked": 1
     },
     "poc": {
-      "done": 11,
-      "in-progress": 14,
-      "blocked": 6,
-      "needs-maintainer": 1
+      "done": 12,
+      "in-progress": 10,
+      "blocked": 2
     },
     "core": {
-      "done": 63,
-      "in-progress": 10,
-      "blocked": 14,
-      "needs-maintainer": 1
+      "done": 68,
+      "in-progress": 4,
+      "blocked": 2
     }
   },
   "tasks": [
@@ -69,18 +68,6 @@
       "gates": [],
       "feeds": [],
       "state": "done"
-    },
-    {
-      "id": "M5",
-      "track": "bench",
-      "stage": 0,
-      "status": "open",
-      "blockedBy": [],
-      "gates": [],
-      "feeds": [
-        "G8"
-      ],
-      "state": "in-progress"
     },
     {
       "id": "M6",
@@ -173,18 +160,6 @@
       "state": "done"
     },
     {
-      "id": "M14",
-      "track": "bench",
-      "stage": 0,
-      "status": "open",
-      "blockedBy": [],
-      "gates": [],
-      "feeds": [
-        "G8"
-      ],
-      "state": "in-progress"
-    },
-    {
       "id": "M15",
       "track": "bench",
       "stage": 0,
@@ -205,18 +180,6 @@
         "G9"
       ],
       "state": "done"
-    },
-    {
-      "id": "M17",
-      "track": "bench",
-      "stage": 0,
-      "status": "open",
-      "blockedBy": [],
-      "gates": [],
-      "feeds": [
-        "G8"
-      ],
-      "state": "in-progress"
     },
     {
       "id": "M18",
@@ -517,16 +480,6 @@
       "state": "done"
     },
     {
-      "id": "E12f",
-      "track": "study",
-      "stage": 1,
-      "status": "open",
-      "blockedBy": [],
-      "gates": [],
-      "feeds": [],
-      "state": "in-progress"
-    },
-    {
       "id": "E13",
       "track": "study",
       "stage": 1,
@@ -542,20 +495,22 @@
       "id": "E14",
       "track": "study",
       "stage": 1,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [
         "R3"
       ],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "E15",
       "track": "study",
       "stage": 1,
       "status": "open",
-      "blockedBy": [],
+      "blockedBy": [
+        "M24"
+      ],
       "gates": [],
       "feeds": [],
       "state": "in-progress"
@@ -586,7 +541,7 @@
       "stage": 4,
       "status": "open",
       "blockedBy": [
-        "N8"
+        "V21e"
       ],
       "gates": [],
       "feeds": [],
@@ -672,21 +627,6 @@
       "state": "done"
     },
     {
-      "id": "V3",
-      "track": "poc",
-      "stage": 2,
-      "status": "open",
-      "blockedBy": [
-        "V2",
-        "E5"
-      ],
-      "gates": [],
-      "feeds": [
-        "G4"
-      ],
-      "state": "in-progress"
-    },
-    {
       "id": "V4",
       "track": "poc",
       "stage": 2,
@@ -743,73 +683,6 @@
       "state": "done"
     },
     {
-      "id": "V7b",
-      "track": "poc",
-      "stage": 2,
-      "status": "open",
-      "blockedBy": [
-        "E12d"
-      ],
-      "gates": [],
-      "feeds": [
-        "G6"
-      ],
-      "state": "in-progress"
-    },
-    {
-      "id": "V7c-1",
-      "track": "poc",
-      "stage": 2,
-      "status": "open",
-      "blockedBy": [],
-      "gates": [],
-      "feeds": [
-        "G6"
-      ],
-      "state": "in-progress"
-    },
-    {
-      "id": "V7c-2",
-      "track": "poc",
-      "stage": 2,
-      "status": "open",
-      "blockedBy": [],
-      "gates": [],
-      "feeds": [
-        "G6"
-      ],
-      "state": "blocked"
-    },
-    {
-      "id": "V7d",
-      "track": "poc",
-      "stage": 2,
-      "status": "open",
-      "blockedBy": [
-        "V7c-1"
-      ],
-      "gates": [],
-      "feeds": [
-        "G6"
-      ],
-      "state": "blocked"
-    },
-    {
-      "id": "V8",
-      "track": "poc",
-      "stage": 2,
-      "status": "open",
-      "blockedBy": [
-        "M7",
-        "E16"
-      ],
-      "gates": [],
-      "feeds": [
-        "G7"
-      ],
-      "state": "in-progress"
-    },
-    {
       "id": "V9",
       "track": "poc",
       "stage": 2,
@@ -845,28 +718,13 @@
       "id": "V12",
       "track": "poc",
       "stage": 2,
-      "status": "open",
+      "status": "done",
       "blockedBy": [
         "V9"
       ],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
-    },
-    {
-      "id": "V13",
-      "track": "poc",
-      "stage": 2,
-      "status": "open",
-      "blockedBy": [],
-      "gates": [
-        "G3",
-        "G5"
-      ],
-      "feeds": [
-        "G9"
-      ],
-      "state": "blocked"
+      "state": "done"
     },
     {
       "id": "V14",
@@ -877,16 +735,6 @@
       "gates": [],
       "feeds": [],
       "state": "done"
-    },
-    {
-      "id": "V15",
-      "track": "poc",
-      "stage": 2,
-      "status": "open",
-      "blockedBy": [],
-      "gates": [],
-      "feeds": [],
-      "state": "blocked"
     },
     {
       "id": "V16",
@@ -1016,187 +864,64 @@
       "state": "blocked"
     },
     {
-      "id": "N0",
-      "track": "core",
-      "stage": 3,
-      "status": "open",
-      "blockedBy": [],
-      "gates": [
-        "G1",
-        "G2",
-        "G3",
-        "G4",
-        "G5",
-        "G8"
-      ],
-      "feeds": [],
-      "state": "needs-maintainer"
-    },
-    {
-      "id": "N1",
-      "track": "core",
-      "stage": 3,
+      "id": "V22",
+      "track": "poc",
+      "stage": 2,
       "status": "open",
       "blockedBy": [
-        "N0"
+        "M24"
       ],
       "gates": [],
       "feeds": [],
-      "state": "blocked"
+      "state": "in-progress"
     },
     {
-      "id": "N2",
-      "track": "core",
-      "stage": 3,
+      "id": "V23",
+      "track": "poc",
+      "stage": 2,
       "status": "open",
       "blockedBy": [
-        "N0"
+        "M24"
       ],
       "gates": [],
       "feeds": [],
-      "state": "blocked"
-    },
-    {
-      "id": "N3",
-      "track": "core",
-      "stage": 3,
-      "status": "open",
-      "blockedBy": [
-        "N2"
-      ],
-      "gates": [],
-      "feeds": [],
-      "state": "blocked"
-    },
-    {
-      "id": "N3b",
-      "track": "core",
-      "stage": 3,
-      "status": "open",
-      "blockedBy": [
-        "N2"
-      ],
-      "gates": [],
-      "feeds": [],
-      "state": "blocked"
-    },
-    {
-      "id": "N4",
-      "track": "core",
-      "stage": 3,
-      "status": "open",
-      "blockedBy": [
-        "N3",
-        "E3",
-        "E11",
-        "M10",
-        "M11"
-      ],
-      "gates": [
-        "G6",
-        "G9"
-      ],
-      "feeds": [],
-      "state": "blocked"
-    },
-    {
-      "id": "N5",
-      "track": "core",
-      "stage": 3,
-      "status": "open",
-      "blockedBy": [
-        "N4",
-        "E16"
-      ],
-      "gates": [
-        "G7"
-      ],
-      "feeds": [],
-      "state": "blocked"
-    },
-    {
-      "id": "N6",
-      "track": "core",
-      "stage": 3,
-      "status": "open",
-      "blockedBy": [
-        "N5"
-      ],
-      "gates": [
-        "G2"
-      ],
-      "feeds": [],
-      "state": "blocked"
-    },
-    {
-      "id": "N7",
-      "track": "core",
-      "stage": 3,
-      "status": "open",
-      "blockedBy": [
-        "N5",
-        "E4",
-        "E5"
-      ],
-      "gates": [],
-      "feeds": [],
-      "state": "blocked"
-    },
-    {
-      "id": "N8",
-      "track": "core",
-      "stage": 3,
-      "status": "open",
-      "blockedBy": [
-        "N6",
-        "N7"
-      ],
-      "gates": [],
-      "feeds": [],
-      "state": "blocked"
+      "state": "in-progress"
     },
     {
       "id": "N9",
       "track": "core",
       "stage": 3,
-      "status": "open",
-      "blockedBy": [
-        "N4"
-      ],
+      "status": "done",
+      "blockedBy": [],
       "gates": [
         "G6"
       ],
       "feeds": [],
-      "state": "blocked"
+      "state": "done"
     },
     {
       "id": "N10",
       "track": "core",
       "stage": 4,
-      "status": "open",
-      "blockedBy": [
-        "N2",
-        "V11"
-      ],
+      "status": "done",
+      "blockedBy": [],
       "gates": [
         "R1",
         "R2",
         "R3"
       ],
       "feeds": [],
-      "state": "blocked"
+      "state": "done"
     },
     {
       "id": "N11",
       "track": "core",
       "stage": 4,
-      "status": "open",
-      "blockedBy": [
-        "N8"
-      ],
+      "status": "done",
+      "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "blocked"
+      "state": "done"
     },
     {
       "id": "N12",
@@ -1248,7 +973,7 @@
     },
     {
       "id": "G7",
-      "state": "in progress"
+      "state": "not started"
     },
     {
       "id": "G8",
@@ -1272,7 +997,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-06T08:41:01.220Z",
+    "generatedAt": "2026-12-06T09:32:11.458Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -3135,9 +2860,9 @@
         "rank": 12,
         "login": "julianu37",
         "avatar": "https://github.com/julianu37.png?size=96",
-        "points": 81.2,
-        "prs": 3,
-        "reviews": 69,
+        "points": 83.2,
+        "prs": 5,
+        "reviews": 71,
         "reviewPoints": 60,
         "firstMerge": "2026-12-05T10:45:04Z",
         "list": [
@@ -3164,6 +2889,22 @@
             "difficulty": 2,
             "evidence": 1,
             "total": 3.2
+          },
+          {
+            "repo": "porto",
+            "number": 626,
+            "size": 0.1,
+            "difficulty": null,
+            "evidence": null,
+            "total": 1
+          },
+          {
+            "repo": "porto",
+            "number": 628,
+            "size": 0,
+            "difficulty": null,
+            "evidence": null,
+            "total": 1
           }
         ]
       },
