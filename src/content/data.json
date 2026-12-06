@@ -1,28 +1,29 @@
 {
-  "syncedAt": "2026-12-06T06:11:07.744Z",
+  "syncedAt": "2026-12-06T06:42:34.052Z",
   "lastMerge": {
-    "at": "2026-12-06T06:10:34Z",
+    "at": "2026-12-06T06:40:11Z",
     "repo": "moesuito-dev/porto",
-    "number": 623
+    "number": 624
   },
   "trackCounts": {
     "bench": {
-      "done": 35,
-      "blocked": 2,
+      "done": 36,
+      "free": 1,
       "in-progress": 8,
       "needs-maintainer": 1
     },
     "study": {
       "done": 44,
-      "blocked": 2,
+      "free": 2,
       "in-progress": 5,
-      "free": 1
+      "blocked": 1
     },
     "poc": {
       "done": 11,
-      "blocked": 12,
+      "blocked": 6,
+      "free": 7,
       "in-progress": 6,
-      "needs-maintainer": 2
+      "needs-maintainer": 1
     },
     "core": {
       "done": 63,
@@ -254,11 +255,11 @@
       "id": "M24",
       "track": "bench",
       "stage": 0,
-      "status": "open",
+      "status": "done",
       "blockedBy": [],
       "gates": [],
       "feeds": [],
-      "state": "in-progress"
+      "state": "done"
     },
     {
       "id": "M25",
@@ -270,7 +271,7 @@
       ],
       "gates": [],
       "feeds": [],
-      "state": "blocked"
+      "state": "in-progress"
     },
     {
       "id": "M26",
@@ -282,7 +283,7 @@
       ],
       "gates": [],
       "feeds": [],
-      "state": "blocked"
+      "state": "free"
     },
     {
       "id": "E1",
@@ -644,7 +645,7 @@
       ],
       "gates": [],
       "feeds": [],
-      "state": "blocked"
+      "state": "free"
     },
     {
       "id": "V1",
@@ -900,7 +901,7 @@
       ],
       "gates": [],
       "feeds": [],
-      "state": "blocked"
+      "state": "free"
     },
     {
       "id": "V17",
@@ -912,7 +913,7 @@
       ],
       "gates": [],
       "feeds": [],
-      "state": "blocked"
+      "state": "free"
     },
     {
       "id": "V18",
@@ -936,7 +937,7 @@
       ],
       "gates": [],
       "feeds": [],
-      "state": "blocked"
+      "state": "free"
     },
     {
       "id": "V20",
@@ -948,7 +949,7 @@
       ],
       "gates": [],
       "feeds": [],
-      "state": "needs-maintainer"
+      "state": "free"
     },
     {
       "id": "V21a",
@@ -960,7 +961,7 @@
       ],
       "gates": [],
       "feeds": [],
-      "state": "blocked"
+      "state": "free"
     },
     {
       "id": "V21b",
@@ -974,7 +975,7 @@
       "feeds": [
         "G5"
       ],
-      "state": "blocked"
+      "state": "free"
     },
     {
       "id": "V21c",
@@ -1002,7 +1003,7 @@
       "feeds": [
         "G5"
       ],
-      "state": "blocked"
+      "state": "free"
     },
     {
       "id": "V21e",
@@ -1274,7 +1275,7 @@
     }
   ],
   "ranking": {
-    "generatedAt": "2026-12-06T06:11:07.743Z",
+    "generatedAt": "2026-12-06T06:42:34.050Z",
     "repos": [
       "moesuito-dev/porto",
       "moesuito-dev/victory-native",
@@ -3139,7 +3140,7 @@
         "avatar": "https://github.com/julianu37.png?size=96",
         "points": 81.2,
         "prs": 3,
-        "reviews": 68,
+        "reviews": 69,
         "reviewPoints": 60,
         "firstMerge": "2026-12-05T10:45:04Z",
         "list": [
