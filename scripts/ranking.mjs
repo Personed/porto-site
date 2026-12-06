@@ -5,12 +5,15 @@
 //   - difficulty 0-10 and tests and evidence 0-4, graded by AI without seeing the author.
 // Paperwork (difficulty 0 or 1): all of a person's paperwork merged in one week (Monday to Sunday, UTC) is worth 1 point.
 // Reviews of someone else's merged pull request are worth 0, 1 or 3 points, once per pull request.
+// One-point reviews of difficulty 0/1 pull requests share one point per reviewer and week. Reviews
+// graded as correctness, or worth 3 points, are exempt from that cap.
 // Ties: whoever had a pull request merged first. Excluded: moesuito (the maintainer; the agents also
 // open pull requests with that account) and bots.
 //
 // The grades live outside every repository (their reasons may describe private work):
 //   scores.csv   repo,number,difficulty,evidence,reason
-//   reviews.csv  repo,number,reviewer,points,reason
+//   reviews.csv  repo,number,reviewer,points,reason[,category] — category `correctness` exempts a review
+//   from the paperwork-review cap; older rows without it follow the conservative capped default.
 // in $RANKING_DIR, or in `ranking/` next to the porto checkout. Only the numbers are read. Without the
 // files, the grades already published in data.json are reused.
 //
@@ -77,6 +80,11 @@ export function parseCsv(text) {
  */
 export function rank(prs, { sizes, grades, reviewPoints, reviewSums = null }) {
   const people = new Map()
+  const reviewCredits = []
+  const parseReviewCredit = (value) =>
+    typeof value === 'number'
+      ? { points: value, correctness: false } // tests and older callers have no category
+      : { points: value?.points ?? 0, correctness: value?.correctness === true }
   const person = (login) => {
     if (!people.has(login)) people.set(login, { login, first: null, list: [], reviews: 0, reviewPoints: 0 })
     return people.get(login)
@@ -84,12 +92,12 @@ export function rank(prs, { sizes, grades, reviewPoints, reviewSums = null }) {
   for (const pr of prs) {
     const id = `${pr.repo}#${pr.number}`
     const authorLogin = pr.author?.login ?? ''
+    const grade = grades.get(id)
     if (!excluded(pr.author)) {
       const p = person(authorLogin)
       const merged = pr.mergedAt ?? ''
       if (merged && (p.first === null || merged < p.first)) p.first = merged
       const size = sizes.get(id) ?? 0
-      const grade = grades.get(id)
       p.list.push({
         repo: pr.repo,
         number: pr.number,
@@ -107,7 +115,13 @@ export function rank(prs, { sizes, grades, reviewPoints, reviewSums = null }) {
     for (const login of reviewers) {
       const p = person(login)
       p.reviews++
-      p.reviewPoints += reviewPoints.get(`${id} ${login}`) ?? 0
+      reviewCredits.push({
+        login,
+        id,
+        merged: pr.mergedAt ?? '',
+        difficulty: grade?.difficulty ?? null,
+        ...parseReviewCredit(reviewPoints.get(`${id} ${login}`)),
+      })
     }
   }
   // Paperwork counts once per person and week: the first one merged takes the point, the others are worth 0.
@@ -121,6 +135,19 @@ export function rank(prs, { sizes, grades, reviewPoints, reviewSums = null }) {
       }
       delete x.merged
     }
+  }
+  // One-point reviews of paperwork share one point per reviewer and week. Correctness reviews and
+  // reviews worth more than one point are exempt: they are the behavior the incentive is meant to keep.
+  const paperworkReviewWeeks = new Map()
+  for (const credit of reviewCredits.sort((a, b) => cmp(a.merged, b.merged) || cmp(a.id, b.id))) {
+    let counted = credit.points
+    if (!credit.correctness && credit.points > 0 && credit.points <= 1 && credit.difficulty !== null && credit.difficulty <= 1) {
+      const key = `${credit.login} ${weekOf(credit.merged)}`
+      const used = paperworkReviewWeeks.get(key) ?? 0
+      counted = Math.min(credit.points, Math.max(0, 1 - used))
+      paperworkReviewWeeks.set(key, used + counted)
+    }
+    person(credit.login).reviewPoints += counted
   }
   if (reviewSums) for (const p of people.values()) p.reviewPoints = reviewSums.get(p.login) ?? 0
   const rows = [...people.values()]
@@ -186,7 +213,10 @@ export function contributorRanking({ previous = null, porto }) {
   const reviewFile = join(dir, 'reviews.csv')
   if (existsSync(reviewFile)) {
     for (const r of parseCsv(readFileSync(reviewFile, 'utf8'))) {
-      reviewPoints.set(`${r.repo}#${r.number} ${r.reviewer}`, clamp(Number(r.points), 0, 3))
+      reviewPoints.set(`${r.repo}#${r.number} ${r.reviewer}`, {
+        points: clamp(Number(r.points), 0, 3),
+        correctness: (r.category ?? '').trim().toLowerCase() === 'correctness',
+      })
     }
   }
   // Review grades are not listed one by one in data.json: without the file, keep each person's published sum.

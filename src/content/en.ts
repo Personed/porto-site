@@ -81,7 +81,7 @@ export const en: Content = {
       '**Paperwork:** all the pull requests of difficulty 0 or 1 that a person merged in the same week are worth **1 point in all** (Monday to Sunday, UTC).',
       '**Tests and evidence, 0 to 4:** from nothing that can be checked to several runs in the game, with the numbers published.',
       '**The same game runs count once:** when the code and its record come in separate pull requests, the points for the runs go to the one that published the numbers first.',
-      "**Reviewing someone else's pull request:** 3 points if the review found a real technical error that was fixed. A review with substance, or one that only found a broken link, wording or a detail, is worth 1. An empty approval earns nothing.",
+      "**Reviewing someone else's pull request:** 3 points if the review found a real technical error that was fixed. A review with substance, or one that only found a broken link, wording or a detail, is worth 1. An empty approval earns nothing. One-point reviews of difficulty 0 or 1 pull requests share the same weekly 1-point cap as paperwork; reviews graded as correctness are exempt.",
       '**Blind grades:** difficulty, evidence and reviews are graded by **Claude Opus 5.5**, an AI that does not see who the author is. The reason for each grade is private, and anyone who asks for their own grade gets the reason. If someone contests a grade, the maintainer decides.',
       '**Ties:** whoever had a pull request merged first goes ahead.',
       '**Not listed:** the maintainer (the agents also open pull requests with that account) and bots.',

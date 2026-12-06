@@ -85,6 +85,127 @@ test('a review of someone else\'s merged pull request scores once per pull reque
   assert.equal(reviewer.points, 3)
 })
 
+test('one-point reviews of paperwork share one point per reviewer and week', () => {
+  const pr = (number, difficulty, mergedAt) => ({
+    repo: 'porto',
+    number,
+    author: { login: `author${number}`, is_bot: false },
+    mergedAt,
+    reviews: [{ author: { login: 'reviewer', is_bot: false } }],
+  })
+  const rows = rank(
+    [
+      pr(1, 1, '2026-12-01T10:00:00Z'),
+      pr(2, 0, '2026-12-03T10:00:00Z'),
+      pr(3, 1, '2026-12-08T10:00:00Z'),
+    ],
+    {
+      sizes: new Map(),
+      grades: new Map([
+        ['porto#1', { difficulty: 1, evidence: 1 }],
+        ['porto#2', { difficulty: 0, evidence: 1 }],
+        ['porto#3', { difficulty: 1, evidence: 1 }],
+      ]),
+      reviewPoints: new Map([
+        ['porto#1 reviewer', 1],
+        ['porto#2 reviewer', 1],
+        ['porto#3 reviewer', 1],
+      ]),
+    },
+  )
+  assert.equal(rows.find((r) => r.login === 'reviewer').reviewPoints, 2)
+})
+
+test('the paperwork review cap does not swallow correctness reviews or harder pull requests', () => {
+  const pr = (number, mergedAt) => ({
+    repo: 'larp',
+    number,
+    author: { login: `author${number}`, is_bot: false },
+    mergedAt,
+    reviews: [{ author: { login: 'reviewer', is_bot: false } }],
+  })
+  const rows = rank([pr(1, '2026-12-01T10:00:00Z'), pr(2, '2026-12-02T10:00:00Z'), pr(3, '2026-12-03T10:00:00Z')], {
+    sizes: new Map(),
+    grades: new Map([
+      ['larp#1', { difficulty: 1, evidence: 1 }],
+      ['larp#2', { difficulty: 1, evidence: 1 }],
+      ['larp#3', { difficulty: 2, evidence: 1 }],
+    ]),
+    reviewPoints: new Map([
+      ['larp#1 reviewer', 3], // reserved for a real technical error that was fixed
+      ['larp#2 reviewer', 1],
+      ['larp#3 reviewer', 1],
+    ]),
+  })
+  assert.equal(rows.find((r) => r.login === 'reviewer').reviewPoints, 5)
+})
+
+test('a correctness review of paperwork does not consume the weekly detail-review point', () => {
+  const pr = (number, mergedAt) => ({
+    repo: 'porto',
+    number,
+    author: { login: `author${number}`, is_bot: false },
+    mergedAt,
+    reviews: [{ author: { login: 'reviewer', is_bot: false } }],
+  })
+  const rows = rank([pr(1, '2026-12-01T10:00:00Z'), pr(2, '2026-12-02T10:00:00Z')], {
+    sizes: new Map(),
+    grades: new Map([
+      ['porto#1', { difficulty: 1, evidence: 1 }],
+      ['porto#2', { difficulty: 1, evidence: 1 }],
+    ]),
+    reviewPoints: new Map([
+      ['porto#1 reviewer', { points: 1, correctness: true }],
+      ['porto#2 reviewer', { points: 1, correctness: false }],
+    ]),
+  })
+  assert.equal(rows.find((r) => r.login === 'reviewer').reviewPoints, 2)
+})
+
+test('a zero-point paperwork review does not consume the weekly review point', () => {
+  const pr = (number, mergedAt) => ({
+    repo: 'porto',
+    number,
+    author: { login: `author${number}`, is_bot: false },
+    mergedAt,
+    reviews: [{ author: { login: 'reviewer', is_bot: false } }],
+  })
+  const rows = rank([pr(1, '2026-12-01T10:00:00Z'), pr(2, '2026-12-02T10:00:00Z')], {
+    sizes: new Map(),
+    grades: new Map([
+      ['porto#1', { difficulty: 1, evidence: 1 }],
+      ['porto#2', { difficulty: 1, evidence: 1 }],
+    ]),
+    reviewPoints: new Map([
+      ['porto#1 reviewer', 0],
+      ['porto#2 reviewer', 1],
+    ]),
+  })
+  assert.equal(rows.find((r) => r.login === 'reviewer').reviewPoints, 1)
+})
+
+
+test('published review sums are preserved when the review grade file is unavailable', () => {
+  const rows = rank(
+    [
+      {
+        repo: 'porto',
+        number: 1,
+        author: { login: 'author', is_bot: false },
+        mergedAt: '2026-12-01T10:00:00Z',
+        reviews: [{ author: { login: 'reviewer', is_bot: false } }],
+      },
+    ],
+    {
+      sizes: new Map(),
+      grades: new Map([['porto#1', { difficulty: 1, evidence: 1 }]]),
+      reviewPoints: new Map(),
+      reviewSums: new Map([['reviewer', 42]]),
+    },
+  )
+  assert.equal(rows.find((r) => r.login === 'reviewer').reviewPoints, 42)
+})
+
 test('weekOf keys on the Monday of the week, in UTC', () => {
   assert.equal(weekOf('2026-12-06T23:00:00Z'), '2026-11-30') // a Sunday belongs to the week that started before
   assert.equal(weekOf('2026-12-07T00:00:00Z'), '2026-12-07')
