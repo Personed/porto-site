@@ -226,7 +226,17 @@ function Page() {
 
   return (
     <>
-      <a href="#content" className="sr-only z-50 rounded-lg bg-accent px-4 py-2 font-semibold text-accent-ink focus:not-sr-only focus:fixed focus:left-4 focus:top-4">
+      <a
+        href="#content"
+        onClick={(event) => {
+          const content = document.getElementById('content')
+          if (!content) return
+          event.preventDefault()
+          content.focus({ preventScroll: true })
+          content.scrollIntoView({ block: 'start' })
+        }}
+        className="sr-only z-50 rounded-lg bg-accent px-4 py-2 font-semibold text-accent-ink focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
+      >
         {c.meta.skip}
       </a>
 

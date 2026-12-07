@@ -30,17 +30,21 @@ test.describe('hash routing', () => {
     await expect(page).toHaveURL(/\/porto-site\/\?lang=en#gates$/)
   })
 
-  test('the skip link keeps Ranking and focuses the main landmark', async ({ page }) => {
-    await open(page, '?lang=en#ranking')
-    await expect(page.getByRole('heading', { level: 1, name: RANKING })).toBeVisible()
+  for (const { hash, heading } of [{ hash: 'ranking', heading: RANKING }, { hash: 'gates', heading: ADVANCED }]) {
+    test(`the skip link focuses the main landmark and preserves #${hash}`, async ({ page }) => {
+      await open(page, `?lang=en#${hash}`)
+      await expect(page.getByRole('heading', { level: 1, name: heading })).toBeVisible()
 
-    await page.keyboard.press('Tab')
-    await page.keyboard.press('Enter')
+      const skip = page.getByRole('link', { name: 'Skip to content' })
+      await skip.focus()
+      await skip.press('Enter')
 
-    await expect(page).toHaveURL(/#content$/)
-    await expect(page.getByRole('heading', { level: 1, name: RANKING })).toBeVisible()
-    await expect(page.locator('#content')).toBeFocused()
-  })
+      await expect(page.locator('#content')).toBeFocused()
+      await expect(page).toHaveURL((url) => url.search === '?lang=en' && url.hash === `#${hash}`)
+      await page.reload()
+      await expect(page.getByRole('heading', { level: 1, name: heading })).toBeVisible()
+    })
+  }
 
   test('an Advanced section hash opens Advanced from Ranking', async ({ page }) => {
     await open(page, '?lang=en#ranking')
