@@ -24,15 +24,15 @@ export function isAdvancedSectionId(id: string): id is AdvancedSectionId {
 export type Tab = 'simple' | 'advanced' | 'ranking'
 export const tabIds: Tab[] = ['simple', 'advanced', 'ranking']
 
-/** Only these hashes switch tab; every other hash keeps the current tab. */
+/** Empty hashes open Simple. Unknown anchors keep the current tab. */
 export function tabFromHash(hash = window.location.hash): Tab | null {
   const h = hash.startsWith('#') ? hash : `#${hash}`
-  if (h === '#advanced' || h === '#avancado') return 'advanced'
+  if (h === '#') return 'simple'
+  if (h === '#advanced' || h === '#avancado' || isAdvancedSectionId(h.slice(1))) return 'advanced'
   if (h === '#ranking') return 'ranking'
   return null
 }
 
-/** Cold load: a tab hash wins; a known Advanced section id opens Advanced. */
 export function initialTab(): Tab {
-  return tabFromHash() ?? (isAdvancedSectionId(window.location.hash.slice(1)) ? 'advanced' : 'simple')
+  return tabFromHash() ?? 'simple'
 }
