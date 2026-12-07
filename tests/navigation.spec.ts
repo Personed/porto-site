@@ -52,6 +52,23 @@ test.describe('hash routing', () => {
     await expect(page.locator('#gates')).toBeInViewport()
   })
 
+  test('browser history restores Simple and the Advanced section', async ({ page }) => {
+    await open(page, '?lang=en')
+    await expect(page.getByRole('heading', { level: 1, name: SIMPLE })).toBeVisible()
+
+    await page.evaluate(() => { window.location.hash = '#gates' })
+    await expect(page.getByRole('heading', { level: 1, name: ADVANCED })).toBeVisible()
+
+    await page.goBack()
+    await expect(page).toHaveURL(/\?lang=en$/)
+    await expect(page.getByRole('heading', { level: 1, name: SIMPLE })).toBeVisible()
+
+    await page.goForward()
+    await expect(page).toHaveURL(/\?lang=en#gates$/)
+    await expect(page.getByRole('heading', { level: 1, name: ADVANCED })).toBeVisible()
+    await expect(page.locator('#gates')).toBeInViewport()
+  })
+
   test('ArrowRight, Home and End move between tabs', async ({ page }) => {
     await open(page, '?lang=en')
     await expect(page.getByRole('heading', { level: 1, name: SIMPLE })).toBeVisible()
